@@ -72,7 +72,7 @@ Java supports two types of polymorphism:
 ---
 
 
-##23. Compile-Time Polymorphism (Method Overloading)
+## 2. Compile-Time Polymorphism (Method Overloading)
 
 **Compile-time polymorphism** occurs when a class has multiple methods with the same name but different parameter lists.
 
