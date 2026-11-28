@@ -68,7 +68,6 @@ Java supports two types of polymorphism:
   * The JVM determines which overridden method to execute based on the actual object.
   * *Example:* A subclass customizing `toString()` or `equals()`
 
-
 ---
 
 
@@ -125,14 +124,6 @@ Printing integer: 42
 Printing double: 3.14
 Printing string: Hello
 ```
-
-### Explanation
-
-| Method Call | Selected Method | Reason |
-|---|---|---|
-| `p.print(42)` | `print(int)` | Exact match |
-| `p.print(3.14)` | `print(double)` | Exact match |
-| `p.print("Hello")` | `print(String)` | Exact match |
 
 **Key Point:** Method overloading allows multiple methods to share the same name while accepting different parameters.
 
