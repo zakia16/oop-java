@@ -177,10 +177,11 @@ Teacher prepares for teaching.
 
 [▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Student%20student%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20Teacher%20teacher%20%3D%20new%20Teacher%28%29%3B%0A%0A%20%20%20%20%20%20%20%20student.startDay%28%29%3B%0A%20%20%20%20%20%20%20%20teacher.startDay%28%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Person%20%7B%0A%0A%20%20%20%20public%20void%20startDay%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Person%20starts%20the%20day.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Student%20extends%20Person%20%7B%0A%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20startDay%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20gets%20ready%20for%20class.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Teacher%20extends%20Person%20%7B%0A%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20startDay%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Teacher%20prepares%20for%20teaching.%22%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
-Now, remove the @Override keyword from the code. Do you see any difference???
-No. Because the program still compiles and prints the same thing.
+Now, remove the `@Override` keyword from the code. Do you see any difference???   
+No. Because the program still compiles and prints the same thing.   
 
 <img width="664" height="448" alt="image" src="https://github.com/user-attachments/assets/b6158a56-bc09-4d0c-88ae-880f8913924a" />
+*Source: Adapted from [Varsity Tutors — Method Overriding Lesson](https://www.varsitytutors.com/learner/subjects/java/lessons/method-overriding).*
 
 ---
 
