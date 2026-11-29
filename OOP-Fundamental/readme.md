@@ -457,13 +457,14 @@ public class Student {
     }
 }
 ```
+The most common use of the this keyword is to eliminate the confusion between class attributes and parameters with the same name (because a class attribute is shadowed by a method or constructor parameter). If you omit the keyword in the example above, the output would be "0" instead of "5".
 
-In `this.name = name;`:
-
-- `this.name` refers to the object's instance field.
-- `name` refers to the constructor parameter.
-
-This makes it clear which variable stores the object's data.
+`this` can also be used to:
+* Invoke current class constructor
+* Invoke current class method
+* Return the current class object
+* Pass an argument in the method call
+* Pass an argument in the constructor call
 
 Now that we understand how `this` refers to the current object, let's look at how Java variables store primitive values and refer to objects.
 
