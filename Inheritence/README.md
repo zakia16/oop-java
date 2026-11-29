@@ -392,7 +392,8 @@ class Student extends Person {
 I am a person.
 I am a student.
 ```
-
+[▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Student%20student%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20student.introduce%28%29%3B%20%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Person%20%7B%0A%20%20%20%20public%20void%20introduce%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22I%20am%20a%20person.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Student%20extends%20Person%20%7B%0A%20%20%20%20public%20void%20introduce%28%29%20%7B%0A%20%20%20%20%20%20%20%20super.introduce%28%29%3B%20//%20Calls%20the%20parent%20method%0A%20%20%20%20%20%20%20%20System.out.println%28%22I%20am%20a%20student.%22%29%3B%0A%20%20%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
+  
 
 ## 3. Types of Inheritance
 
