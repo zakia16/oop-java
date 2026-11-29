@@ -77,16 +77,6 @@ Java supports two types of polymorphism:
 
 Java determines which overloaded method to call during compilation based on the arguments provided.
 
-### How Method Overloading Works
-
-The compiler looks for the most appropriate matching method based on:
-
-1. **Exact Match:** The parameter types match the arguments.
-2. **Widening Conversion:** Java can automatically convert a smaller primitive type to a larger compatible type, such as `int` to `double`.
-3. **Other Conversions:** Java can also consider boxing, unboxing, and other applicable conversions.
-
-If the compiler cannot determine a valid, unambiguous method, it reports a compilation error.
-
 ### Example: Method Overloading
 
 ```java
