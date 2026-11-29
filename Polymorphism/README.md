@@ -66,6 +66,7 @@ Java supports two types of polymorphism:
   * Same method name, **same signature**
   * **Inheritance required?** Yes (subclass redefines a superclass method)
   * The JVM determines which overridden method to execute based on the actual object.
+  * We cannot override `final`, `static`, or `private` methods.
   * *Example:* A subclass customizing `toString()` or `equals()`
 
 ---
