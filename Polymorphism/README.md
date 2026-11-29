@@ -127,58 +127,53 @@ Java determines which overridden method to execute at runtime based on the actua
 
 This is also called **Dynamic Binding** or **Late Binding**.
 
-### Example: Method Overriding
+Think about how different members of a university class start their day when both Student and Teacher inherit a startDay() method from Person:
+* A Person has a general starting routine.
+* A Student overrides startDay() to reflect getting ready for class and study.
+* A Teacher overrides startDay() to reflect preparing lessons and teaching.
+Even though the method name is identical, each class defines how that action works for its own objects.
 
 ```java
-class Animal {
+class Person {
 
-    public void makeSound() {
-        System.out.println("Animal makes a sound.");
+    public void startDay() {
+        System.out.println("Person starts the day.");
     }
 }
 
-class Dog extends Animal {
+class Student extends Person {
 
     @Override
-    public void makeSound() {
-        System.out.println("Dog barks.");
+    public void startDay() {
+        System.out.println("Student gets ready for class.");
     }
 }
 
-class Cat extends Animal {
+class Teacher extends Person {
 
     @Override
-    public void makeSound() {
-        System.out.println("Cat meows.");
+    public void startDay() {
+        System.out.println("Teacher prepares for teaching.");
     }
 }
 
 public class Main {
     public static void main(String[] args) {
 
-        Dog dog = new Dog();
-        Cat cat = new Cat();
+        Student student = new Student();
+        Teacher teacher = new Teacher();
 
-        dog.makeSound();
-        cat.makeSound();
+        student.startDay();
+        teacher.startDay();
     }
 }
 ```
-
 **Output:**
 
 ```text
-Dog barks.
-Cat meows.
+Student gets ready for class.
+Teacher prepares for teaching.
 ```
-
-### Explanation
-
-- `Dog` and `Cat` inherit from `Animal`.
-- Both subclasses override the `makeSound()` method.
-- Each subclass provides its own implementation.
-
-The same method name produces different behaviors depending on the object.
 
 ---
 
