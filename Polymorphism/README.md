@@ -229,7 +229,7 @@ With @Override: The compiler stops immediately and points out that startday() do
 
 ---
 
-## 4. Upcasting and Dynamic Method Dispatch
+## 4. Upcasting 
 
 ### What Is Upcasting?
 
@@ -262,84 +262,11 @@ Although both variables are of type `Person`, Java executes the method belonging
 - `p2` refers to a `Teacher` object → executes `Teacher.startDay()`.
 
 This is **runtime polymorphism**: the same method call produces different behavior depending on the actual object.
-====================
+
+--
 
 
-For example:
-
-```java
-Animal myAnimal = new Dog();
-```
-
-Here:
-
-- `Animal` is the reference type.
-- `Dog` is the actual object type.
-- The `Dog` object is assigned to an `Animal` reference.
-
-This is allowed because a `Dog` is an `Animal`.
-
-### Understanding Dynamic Method Dispatch
-
-When an overridden method is called through a superclass reference, Java executes the method belonging to the actual object at runtime.
-
-This mechanism is called **Dynamic Method Dispatch**.
-
-```java
-class Animal {
-
-    public void makeSound() {
-        System.out.println("Animal makes a sound.");
-    }
-}
-
-class Dog extends Animal {
-
-    @Override
-    public void makeSound() {
-        System.out.println("Dog barks.");
-    }
-}
-
-class Cat extends Animal {
-
-    @Override
-    public void makeSound() {
-        System.out.println("Cat meows.");
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-
-        Animal animal1 = new Dog();
-        Animal animal2 = new Cat();
-
-        animal1.makeSound();
-        animal2.makeSound();
-    }
-}
-```
-
-**Output:**
-
-```text
-Dog barks.
-Cat meows.
-```
-
-### Important: Reference Type vs. Object Type
-
-| Term | Meaning |
-|---|---|
-| Reference Type | Determines which methods and fields can be accessed through the variable. |
-| Object Type | Determines which overridden instance method executes at runtime. |
-
-**Remember:** The reference type controls access, while the actual object type determines the overridden method that runs.
-
----
-
-## 5. Complete Code Example: Notification System
+## 4. More Example: Notification System
 
 This example combines **abstract classes, inheritance, method overriding, and runtime polymorphism**.
 
