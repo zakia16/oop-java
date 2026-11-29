@@ -203,9 +203,8 @@ class Student extends Person {
     }
 }
 ```
-With @Override: The compiler stops immediately and points out that startday() does not override a method from Person.  
-Without @Override: The code compiles cleanly, creates a brand-new startday() method on Student, and Person p = new Student(); p.startDay(); prints "Person starts the day." instead of "Student gets ready for class.".  
-
+With @Override: The compiler stops immediately and points out that startday() does not override a method from Person.    
+<img width="672" height="167" alt="image" src="https://github.com/user-attachments/assets/a3dc8f86-30a5-42eb-96c6-6712b1c89604" />
 
 ---
 
