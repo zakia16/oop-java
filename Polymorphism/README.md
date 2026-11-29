@@ -185,8 +185,6 @@ No. Because the program still compiles and prints the same thing.
 *Source: Adapted from [Varsity Tutors — Method Overriding Lesson](https://www.varsitytutors.com/learner/subjects/java/lessons/method-overriding).*
 
 
-<summary>Spot the Typo: Why @Override Catches Silent Bugs</summary>
-
 Suppose `Student` writes `startday()` (lowercase `d`) instead of `startDay()`:
 
 ```java
