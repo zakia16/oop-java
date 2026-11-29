@@ -119,20 +119,41 @@ Printing string: Hello
 **Key Point:** Method overloading allows multiple methods to share the same name while accepting different parameters.
 
 ---
-
 ## 3. Runtime Polymorphism (Method Overriding)
 
-**Runtime polymorphism** occurs when a subclass provides its own implementation of a method inherited from a superclass.
-
-Java determines which overridden method to execute at runtime based on the actual object.
+**Runtime polymorphism** occurs when a subclass provides its own implementation of an inherited method. Java determines which method to execute at runtime based on the actual object.
 
 This is also called **Dynamic Binding** or **Late Binding**.
 
-Think about how different members of a university class start their day when both Student and Teacher inherit a startDay() method from Person:
-* A Person has a general starting routine.
-* A Student overrides startDay() to reflect getting ready for class and study.
-* A Teacher overrides startDay() to reflect preparing lessons and teaching.
-Even though the method name is identical, each class defines how that action works for its own objects.
+### 1. Why Do We Need Method Overriding?
+
+Remember our `Person` class from the inheritance chapter? It contains common attributes such as `name`, `age`, and `address`, along with an `introduce()` method.
+
+Let's add a `startDay()` method:
+
+```java
+class Person {
+    protected String name;
+    protected int age;
+    protected String address;
+
+    public Person(String name, int age, String address) {
+        this.name = name;
+        this.age = age;
+        this.address = address;
+    }
+
+    public void introduce() {
+        System.out.println("My name is " + name);
+    }
+
+    public void startDay() {
+        System.out.println("Person starts the day.");
+    }
+}
+```
+
+A student and a teacher have different morning routines. Instead of creating different method names, such as `startDayAsStudent()` and `startDayAsTeacher()`, we can override the same `startDay()` method.
 
 ```java
 class Person {
@@ -175,6 +196,7 @@ public class Main {
 Student gets ready for class.
 Teacher prepares for teaching.
 ```
+Both subclasses use the same method name but provide their own implementation.
 
 [▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Student%20student%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20Teacher%20teacher%20%3D%20new%20Teacher%28%29%3B%0A%0A%20%20%20%20%20%20%20%20student.startDay%28%29%3B%0A%20%20%20%20%20%20%20%20teacher.startDay%28%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Person%20%7B%0A%0A%20%20%20%20public%20void%20startDay%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Person%20starts%20the%20day.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Student%20extends%20Person%20%7B%0A%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20startDay%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20gets%20ready%20for%20class.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Teacher%20extends%20Person%20%7B%0A%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20startDay%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Teacher%20prepares%20for%20teaching.%22%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
@@ -212,6 +234,32 @@ With @Override: The compiler stops immediately and points out that startday() do
 ### What Is Upcasting?
 
 **Upcasting** means assigning a subclass object to a superclass reference variable.
+
+We can assign subclass objects to superclass references using upcasting.
+
+public class Main {
+    public static void main(String[] args) {
+        Person p1 = new Student("Alice", 20, "San Angelo");
+        Person p2 = new Teacher("Mr. Smith", 40, "San Angelo");
+
+        p1.startDay();
+        p2.startDay();
+    }
+}
+
+Output:
+
+Student gets ready for class.
+Teacher prepares for teaching.
+
+Although both variables are of type Person, Java executes the method belonging to the actual object.
+
+p1 refers to a Student object → executes Student.startDay().
+
+p2 refers to a Teacher object → executes Teacher.startDay().
+
+This is runtime polymorphism: the same method call produces different behavior depending on the actual object.
+
 
 For example:
 
