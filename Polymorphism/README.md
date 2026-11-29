@@ -235,8 +235,9 @@ With @Override: The compiler stops immediately and points out that startday() do
 
 **Upcasting** means assigning a subclass object to a superclass reference variable.
 
-We can assign subclass objects to superclass references using upcasting.
+We can assign subclass objects to superclass references using **upcasting**.
 
+```java
 public class Main {
     public static void main(String[] args) {
         Person p1 = new Student("Alice", 20, "San Angelo");
@@ -246,19 +247,22 @@ public class Main {
         p2.startDay();
     }
 }
+```
 
-Output:
+**Output:**
 
+```text
 Student gets ready for class.
 Teacher prepares for teaching.
+```
 
-Although both variables are of type Person, Java executes the method belonging to the actual object.
+Although both variables are of type `Person`, Java executes the method belonging to the actual object.
 
-p1 refers to a Student object → executes Student.startDay().
+- `p1` refers to a `Student` object → executes `Student.startDay()`.
+- `p2` refers to a `Teacher` object → executes `Teacher.startDay()`.
 
-p2 refers to a Teacher object → executes Teacher.startDay().
-
-This is runtime polymorphism: the same method call produces different behavior depending on the actual object.
+This is **runtime polymorphism**: the same method call produces different behavior depending on the actual object.
+====================
 
 
 For example:
