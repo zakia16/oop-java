@@ -54,7 +54,7 @@ The same method call can produce different behaviors for different objects.
 
 Java supports two types of polymorphism:
 
-<img width="1000" height="642" alt="image" src="https://github.com/user-attachments/assets/884a99ba-595c-4f21-aeee-9501dc49386c" />
+<img width="1000" height="542" alt="image" src="https://github.com/user-attachments/assets/884a99ba-595c-4f21-aeee-9501dc49386c" />
 
 
 * **Method Overloading (Compile-Time / Static Polymorphism):**
