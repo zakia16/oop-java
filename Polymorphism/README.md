@@ -184,6 +184,29 @@ No. Because the program still compiles and prints the same thing.
 
 *Source: Adapted from [Varsity Tutors — Method Overriding Lesson](https://www.varsitytutors.com/learner/subjects/java/lessons/method-overriding).*
 
+<details>
+<summary>Spot the Typo: Why @Override Catches Silent Bugs</summary>
+
+Suppose `Student` writes `startday()` (lowercase `d`) instead of `startDay()`:
+
+```java
+class Person {
+    public void startDay() {
+        System.out.println("Person starts the day.");
+    }
+}
+
+class Student extends Person {
+    @Override
+    public void startday() { // Compile error! Does not override Person.startDay()
+        System.out.println("Student gets ready for class.");
+    }
+}
+```
+With @Override: The compiler stops immediately and points out that startday() does not override a method from Person.  
+Without @Override: The code compiles cleanly, creates a brand-new startday() method on Student, and Person p = new Student(); p.startDay(); prints "Person starts the day." instead of "Student gets ready for class.".  
+
+
 ---
 
 ## 4. Upcasting and Dynamic Method Dispatch
