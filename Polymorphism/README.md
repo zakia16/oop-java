@@ -181,6 +181,7 @@ Now, remove the `@Override` keyword from the code. Do you see any difference???
 No. Because the program still compiles and prints the same thing.   
 
 <img width="664" height="448" alt="image" src="https://github.com/user-attachments/assets/b6158a56-bc09-4d0c-88ae-880f8913924a" />
+
 *Source: Adapted from [Varsity Tutors — Method Overriding Lesson](https://www.varsitytutors.com/learner/subjects/java/lessons/method-overriding).*
 
 ---
