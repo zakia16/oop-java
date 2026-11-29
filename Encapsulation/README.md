@@ -83,19 +83,20 @@ BankAccount.java
 ```java
 public class BankAccount {
 
-    double balance;
+    private double balance;
 
     public BankAccount(double balance) {
-      this.balance = balance;
+        this.balance = balance;
     }
+
     // Deposit money
     public void deposit(double amount) {
-        balance += amount;
+        this.balance += amount;
     }
 
     // Display balance
     public void displayBalance() {
-        System.out.println("Balance: $" + balance);
+        System.out.println("Balance: $" + this.balance);
     }
 }
 ```
@@ -152,39 +153,34 @@ The following example demonstrates how encapsulation protects a bank account's b
 ```java
 public class BankAccount {
 
-    // Private field: Direct access is restricted
     private double balance;
 
-    // Constructor
     public BankAccount(double initialBalance) {
         if (initialBalance >= 0) {
             this.balance = initialBalance;
         }
     }
 
-    // Deposit money
     public void deposit(double amount) {
         if (amount > 0) {
-            balance += amount;
+            this.balance += amount;
             System.out.println("Deposited: $" + amount);
         } else {
             System.out.println("Deposit amount must be positive.");
         }
     }
 
-    // Withdraw money
     public void withdraw(double amount) {
-        if (amount > 0 && amount <= balance) {
-            balance -= amount;
+        if (amount > 0 && amount <= this.balance) {
+            this.balance -= amount;
             System.out.println("Withdrew: $" + amount);
         } else {
             System.out.println("Invalid withdrawal amount or insufficient funds.");
         }
     }
 
-    // Getter: Read the current balance
     public double getBalance() {
-        return balance;
+        return this.balance;
     }
 }
 ```
