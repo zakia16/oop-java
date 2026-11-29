@@ -395,7 +395,8 @@ Imagine you are building a student registration system. Not every student has th
 - Sometimes, we know the student's name and ID, but their GPA is not available.
 - Sometimes, we have all the information, including the GPA.
 
-Do we need to create a different class for each situation? No!   
+Do we need to create a different class for each situation? 
+No!
 Java allows a class to have **multiple constructors with different parameter lists**. This is called **constructor overloading**.
 
 Let's update our `Student` class:
@@ -457,7 +458,12 @@ public class Student {
     }
 }
 ```
-The most common use of the this keyword is to eliminate the confusion between class attributes and parameters with the same name (because a class attribute is shadowed by a method or constructor parameter). If you omit the keyword in the example above, the output would be "0" instead of "5".
+The most common use of the this keyword is to eliminate the confusion between class attributes and parameters with the same name (because a class attribute is shadowed by a method or constructor parameter).  
+What would happen if you omit the `this` keyword in the example below ??? 
+
+[▶ Visualize this Java code step-by-step in Python Tutor, remove the this keyword and see what happens](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20//%20Create%20two%20separate%20Student%20objects%0A%20%20%20%20%20%20%20%20Student%20student1%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20Student%20student2%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Assign%20data%20to%20student1's%20fields%0A%20%20%20%20%20%20%20%20student1.name%20%3D%20%22Alex%22%3B%0A%20%20%20%20%20%20%20%20student1.studentId%20%3D%201001%3B%0A%20%20%20%20%20%20%20%20student1.gpa%20%3D%203.85%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Assign%20data%20to%20student2's%20fields%20independently%0A%20%20%20%20%20%20%20%20student2.name%20%3D%20%22Sam%22%3B%0A%20%20%20%20%20%20%20%20student2.studentId%20%3D%201002%3B%0A%20%20%20%20%20%20%20%20student2.gpa%20%3D%203.20%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Print%20out%20names%20to%20show%20they%20maintain%20independent%20values%0A%20%20%20%20%20%20%20%20System.out.println%28student1.name%29%3B%20//%20Prints%20Alex%0A%20%20%20%20%20%20%20%20System.out.println%28student2.name%29%3B%20//%20Prints%20Sam%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Student%20%7B%0A%20%20%20%20String%20name%3B%0A%20%20%20%20int%20studentId%3B%0A%20%20%20%20double%20gpa%3B%0A%20%20%20%20%0A%20%20%20%20public%20boolean%20isHonorRoll%28%29%20%7B%0A%20%20%20%20%20%20%20%20return%20gpa%20%3E%3D%203.5%3B%0A%20%20%20%20%7D%0A%20%20%20%20%0A%20%20%20%20public%20void%20displayProfile%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Name%3A%20%22%20%2B%20name%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20ID%3A%20%22%20%2B%20studentId%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22GPA%3A%20%22%20%2B%20gpa%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Honor%20Roll%3A%20%22%20%2B%20isHonorRoll%28%29%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java)
+
+Answer: The output would be "0" instead of "11".
 
 `this` can also be used to:
 * Invoke current class constructor
