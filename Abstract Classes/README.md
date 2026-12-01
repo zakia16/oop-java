@@ -92,7 +92,12 @@ abstract class ClassName {
 
 **Example:**
 
-[▶ Lets make the Cat class as an 'abstract' class and see what happens](https://pythontutor.com/visualize.html#code=public%20class%20Cat%20%7B%0A%20%20%20%20%0A%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+[▶ Lets make the Cat class as an `abstract` class and see what happens](https://pythontutor.com/visualize.html#code=public%20class%20Cat%20%7B%0A%20%20%20%20%0A%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+
+But why should I make the Cat class `abstract`?
+
+[▶ Let's see an example that makes more sense](https://pythontutor.com/visualize.html#code=public%20abstract%20class%20Animal%20%7B%0A%20%20%20%20int%20age%3B%0A%20%20%20%20String%20name%3B%0A%7D%0A%0Apublic%20class%20Cat%20extends%20Animal%7B%20%20%20%0A%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+
 
 ```java
 // Abstract class
@@ -113,16 +118,6 @@ public abstract class Vehicle {
     public abstract void start();
 }
 ```
-
-### Understanding the Example
-
-| Component | Purpose |
-|---|---|
-| `abstract class Vehicle` | Declares an abstract class. |
-| `brand` | A field shared by subclasses. |
-| `Vehicle()` | Constructor that initializes the brand. |
-| `turnOnEngine()` | A concrete method with an implementation. |
-| `start()` | An abstract method without a body. |
 
 **Important:** You cannot create an object directly from an abstract class.
 
