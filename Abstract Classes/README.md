@@ -60,7 +60,7 @@ For example:
 - An `Animal` class represents different animals, but each animal makes a different sound.
 - A `Shape` class represents different shapes, but each shape calculates its area differently.
 
-How can we define common features while allowing each child class to provide its own implementation?
+**How can we define common features while allowing each child class to provide its own implementation?**
 
 Java provides **abstraction** to solve this problem.
 
