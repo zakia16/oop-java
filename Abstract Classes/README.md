@@ -197,7 +197,7 @@ But wait! Can't we just remove the `abstract` method from our `Animal` class? Wi
 
 [▶ Let's  try!](https://pythontutor.com/visualize.html#code=public%20abstract%20class%20Animal%20%7B%0A%20%20%20%20int%20age%3B%0A%20%20%20%20String%20name%3B%0A%7D%0A%0Apublic%20class%20Cat%20extends%20Animal%7B%20%20%20%0A%20%20%20%20//%20Regular%20method%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Cat%20meows.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20myCat.makeSound%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
-Yes! The code still works. And it prints:
+Yes! The code still compiles and outputs:
 
 **Output:**
 
@@ -205,7 +205,8 @@ Yes! The code still works. And it prints:
 Cat meows.
 ```
 
-An abstract class helps organize and enforce what its subclasses must have or do. For example, the `Animal` class can require every animal subclass to implement a `makeSound()` method.
+However, declaring makeSound() as abstract in Animal **enforces** that every concrete subclass provides its own implementation rather than leaving it optional.
+An abstract class helps organize and enforce what its subclasses must have or do. 
 
 
 ## 4. Rules of Abstract Classes
