@@ -27,12 +27,9 @@ OOP is built on four fundamental principles:
 </p>
 
 
-
 ---
 
 ## 1. Introduction to Abstraction
-
-In this module, we will focus on **Abstraction** and learn how Java uses abstract classes to implement it.
 
 **Real-world example: Driving a Car**
 
@@ -73,6 +70,7 @@ Java supports abstraction through two mechanisms:
 
 We will focus on abstract classes in this chapter and study **interfaces** in a later module (module 10).
 
+
 ## 2. What Is an Abstract Class?
 
 An **abstract class** is a class declared with the `abstract` keyword. It cannot be instantiated directly, but it can be used as a parent class for other classes.
@@ -101,32 +99,27 @@ But why should I make the Cat class `abstract`?
 
 ```java
 // Abstract class
-public abstract class Vehicle {
+public abstract class Animal {
+    int age;
+    String name;
+}
 
-    protected String brand;
+// Concrete subclass
+public class Cat extends Animal {
+}
 
-    public Vehicle(String brand) {
-        this.brand = brand;
+public class MainClass {
+    public static void main(String[] args) {
+
+        // Allowed: Create an object of the subclass
+        Cat myCat = new Cat();
+
+        // Not allowed: Cannot instantiate an abstract class
+        // Animal myAnimal = new Animal();
     }
-
-    // Concrete method
-    public void turnOnEngine() {
-        System.out.println("The engine is running.");
-    }
-
-    // Abstract method
-    public abstract void start();
 }
 ```
 
-**Important:** You cannot create an object directly from an abstract class.
-
-```java
-// Not allowed
-Vehicle vehicle = new Vehicle("Toyota");
-```
-
-However, you can create objects of concrete subclasses that extend it.
 
 ## 3. Abstract Methods
 
