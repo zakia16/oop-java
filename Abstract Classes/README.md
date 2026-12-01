@@ -90,7 +90,7 @@ abstract class ClassName {
 
 **Example:**
 
-[▶ Lets make the Cat class as an `abstract` class and see what happens](https://pythontutor.com/visualize.html#code=public%20class%20Cat%20%7B%0A%20%20%20%20%0A%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+[▶ Let's make the Cat class as an `abstract` class and see what happens](https://pythontutor.com/visualize.html#code=public%20class%20Cat%20%7B%0A%20%20%20%20%0A%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 But why should I make the Cat class `abstract`?
 
@@ -193,7 +193,8 @@ Cat meows.
 
 ### Why Do We Need Abstract Methods?
 
-But wait! Can't we just remove the `abstract` method from our `Animal` class? Will our code still work?
+But wait! Can't we just remove the `abstract` method from our `Animal` class and keep makeSound() inside Cat? 
+Will our code still work?  
 
 [▶ Let's  try!](https://pythontutor.com/visualize.html#code=public%20abstract%20class%20Animal%20%7B%0A%20%20%20%20int%20age%3B%0A%20%20%20%20String%20name%3B%0A%7D%0A%0Apublic%20class%20Cat%20extends%20Animal%7B%20%20%20%0A%20%20%20%20//%20Regular%20method%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Cat%20meows.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20myCat.makeSound%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
@@ -205,8 +206,8 @@ Yes! The code still compiles and outputs:
 Cat meows.
 ```
 
-However, declaring makeSound() as abstract in Animal **enforces** that every concrete subclass provides its own implementation rather than leaving it optional.
-An abstract class helps organize and enforce what its subclasses must have or do. 
+However, declaring makeSound() as abstract in Animal **enforces** that every concrete subclass provides its own implementation rather than leaving it optional.  
+Just like an abstract class defines a shared structure, abstract methods enforce required behavior across subclasses.
 
 
 ## 4. Rules of Abstract Classes
@@ -223,7 +224,60 @@ Remember these important rules:
 8. An abstract class can extend another class, including another abstract class.
    
 
-## 5. Complete Code Example: Shape Hierarchy
+
+## 5. Constructors in Abstract Classes
+
+Abstract classes can have constructors, even though they cannot be instantiated directly.
+
+A constructor in an abstract class initializes fields that are inherited by its subclasses.
+
+**Example:**
+
+```java
+abstract class Animal {
+
+    protected String name;
+
+    public Animal(String name) {
+        this.name = name;
+    }
+}
+
+class Dog extends Animal {
+
+    public Dog(String name) {
+        super(name);
+    }
+
+    public void display() {
+        System.out.println("Dog name: " + name);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Dog dog = new Dog("Buddy");
+        dog.display();
+    }
+}
+```
+
+**Output:**
+
+```text
+Dog name: Buddy
+```
+
+The `Dog` constructor calls `super(name)` to initialize the `name` field through the parent class constructor.
+
+
+## 5. When to Use an Abstract Class?
+
+Use an abstract class when several related classes share common fields, methods, and behavior.
+For example, `Circle` and `Rectangle` can share a `Shape` parent class.
+
+## Complete Code Example: Shape Hierarchy
 
 Let's create an abstract `Shape` class with two subclasses: `Circle` and `Rectangle`.
 
@@ -335,51 +389,6 @@ Rectangle Area: 24.0
 
 **Key Idea:** The abstract `Shape` class defines what all shapes have in common, while each subclass provides its own implementation of `calculateArea()`.
 
-## 5. Constructors in Abstract Classes
-
-Abstract classes can have constructors, even though they cannot be instantiated directly.
-
-A constructor in an abstract class initializes fields that are inherited by its subclasses.
-
-**Example:**
-
-```java
-abstract class Animal {
-
-    protected String name;
-
-    public Animal(String name) {
-        this.name = name;
-    }
-}
-
-class Dog extends Animal {
-
-    public Dog(String name) {
-        super(name);
-    }
-
-    public void display() {
-        System.out.println("Dog name: " + name);
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-
-        Dog dog = new Dog("Buddy");
-        dog.display();
-    }
-}
-```
-
-**Output:**
-
-```text
-Dog name: Buddy
-```
-
-The `Dog` constructor calls `super(name)` to initialize the `name` field through the parent class constructor.
 
 ## 6. Benefits of Abstract Classes
 
@@ -390,27 +399,8 @@ The `Dog` constructor calls `super(name)` to initialize the `name` field through
 | Organization | Provides a common structure for related classes. |
 | Partial Abstraction | Combines abstract methods with fully implemented methods. |
 
-## 7. Abstract Classes vs. Interfaces
+--
 
-Java provides both abstract classes and interfaces to support abstraction.
-
-We will study interfaces in a later module. For now, understand their basic differences.
-
-| Feature | Abstract Class | Interface |
-|---|---|---|
-| Keyword | `abstract class` | `interface` |
-| Inheritance | A class can extend only one class. | A class can implement multiple interfaces. |
-| Fields | Can have instance fields. | Fields are automatically `public static final`. |
-| Constructors | Can have constructors. | Cannot have constructors. |
-| Methods | Can have abstract and concrete methods. | Can have abstract, default, and static methods. |
-
-### When to Use an Abstract Class?
-
-Use an abstract class when several related classes share common fields, methods, and behavior.
-
-For example, `Circle` and `Rectangle` can share a `Shape` parent class.
-
-**Note:** Interfaces can also contain implemented methods, such as `default` and `static` methods. Therefore, the traditional description of interfaces as providing "100% abstraction" is a simplification.
 
 ## 10. Quick Review
 
