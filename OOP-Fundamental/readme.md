@@ -151,6 +151,9 @@ Think about real-world objects, such as people and cars. Every object has:
 - **Behaviors (Methods):** Actions, such as a person walking or a car accelerating.
 
 It makes sense to organize related data and behaviors together.
+Example: Designing Amazon - Online Shopping System
+<img width="1024" height="1164" alt="image" src="https://github.com/user-attachments/assets/2c9098b4-b3e9-4ce5-81f5-c4e5975c5ad0" />
+
 
 ### 3.2 The Object-Oriented Approach
 
