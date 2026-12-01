@@ -153,31 +153,38 @@ abstract class Animal {
 }
 ```
 
-In this example:
-
-- `makeSound()` is abstract because it has no implementation.
-- `sleep()` is concrete because it has a method body.
-
 ### Implementing Abstract Methods
 
 A concrete subclass must provide an implementation for every inherited abstract method.
 
 ```java
-class Dog extends Animal {
+// Abstract parent class
+abstract class Animal {
 
-    @Override
-    public void makeSound() {
-        System.out.println("Dog barks.");
+    public abstract void makeSound();
+
+    public void sleep() {
+        System.out.println("Animal is sleeping.");
     }
 }
 
+// Cat subclass
+class Cat extends Animal {
+
+    @Override
+    public void makeSound() {
+        System.out.println("Cat meows.");
+    }
+}
+
+// Main class
 public class Main {
     public static void main(String[] args) {
 
-        Dog dog = new Dog();
+        Cat cat = new Cat();
 
-        dog.makeSound();
-        dog.sleep();
+        cat.makeSound();
+        cat.sleep();
     }
 }
 ```
@@ -185,7 +192,7 @@ public class Main {
 **Output:**
 
 ```text
-Dog barks.
+Cat meows.
 Animal is sleeping.
 ```
 
@@ -193,20 +200,9 @@ The `Dog` class provides its own implementation of `makeSound()`, while inheriti
 
 **Note:** If a subclass does not implement all inherited abstract methods, it must also be declared `abstract`.
 
-## 4. Abstract Classes vs. Regular Classes
+**Important:** An abstract class does not have to contain **abstract methods**. It can contain only regular methods and still be abstract.
 
-| Feature | Regular Class | Abstract Class |
-|---|---|---|
-| Instantiation | Can create objects using `new`. | Cannot be instantiated directly. |
-| Methods | Contains implemented methods. | Can contain abstract and concrete methods. |
-| Fields | Can contain fields. | Can contain fields. |
-| Constructors | Can have constructors. | Can have constructors. |
-| Inheritance | Can be extended. | Can be extended. |
-| Purpose | Creates usable objects. | Provides a common structure for subclasses. |
-
-**Important:** An abstract class does not have to contain abstract methods. It can contain only regular methods and still be abstract.
-
-## 5. Rules of Abstract Classes
+## 4. Rules of Abstract Classes
 
 Remember these important rules:
 
@@ -219,7 +215,7 @@ Remember these important rules:
 7. If a subclass does not implement all inherited abstract methods, it must also be declared `abstract`.
 8. An abstract class can extend another class, including another abstract class.
 
-## 6. Complete Code Example: Shape Hierarchy
+## 5. Complete Code Example: Shape Hierarchy
 
 Let's create an abstract `Shape` class with two subclasses: `Circle` and `Rectangle`.
 
@@ -331,7 +327,7 @@ Rectangle Area: 24.0
 
 **Key Idea:** The abstract `Shape` class defines what all shapes have in common, while each subclass provides its own implementation of `calculateArea()`.
 
-## 7. Constructors in Abstract Classes
+## 5. Constructors in Abstract Classes
 
 Abstract classes can have constructors, even though they cannot be instantiated directly.
 
@@ -377,7 +373,7 @@ Dog name: Buddy
 
 The `Dog` constructor calls `super(name)` to initialize the `name` field through the parent class constructor.
 
-## 8. Benefits of Abstract Classes
+## 6. Benefits of Abstract Classes
 
 | Benefit | Explanation |
 |---|---|
@@ -386,7 +382,7 @@ The `Dog` constructor calls `super(name)` to initialize the `name` field through
 | Organization | Provides a common structure for related classes. |
 | Partial Abstraction | Combines abstract methods with fully implemented methods. |
 
-## 9. Abstract Classes vs. Interfaces
+## 7. Abstract Classes vs. Interfaces
 
 Java provides both abstract classes and interfaces to support abstraction.
 
