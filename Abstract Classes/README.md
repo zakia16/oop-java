@@ -50,7 +50,7 @@ A person can drive a car using the steering wheel, brakes, and accelerator witho
 
 **Key Idea:** Focus on *what an object does*, rather than *how it works internally*.
 
-Sometimes, however, a parent class represents a concept that is **too general** to create objects directly.
+Sometimes, however, a parent class represents a concept that is **too general** to create objects directly.  These classes are used only for  modelling purposes.
 
 For example:
 
