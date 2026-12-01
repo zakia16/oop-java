@@ -158,7 +158,13 @@ A concrete subclass must provide an implementation for every inherited abstract 
 ```java
 // Abstract parent class
 abstract class Animal {
+    // Abstract method
     public abstract void makeSound();
+
+    // Concrete method
+    public void sleep() {
+        System.out.println("Animal is sleeping.");
+    }
 }
 
 // Cat subclass
@@ -184,11 +190,6 @@ public class Main {
 Cat meows.
 ```
 
-**Note:** 
-* A subclass must implement all inherited abstract methods. Otherwise, it must also be declared `abstract`.
-* An abstract class does not have to contain **abstract methods**. It can contain only regular methods and still be abstract.
-
-**Important:** An abstract class does not have to contain abstract methods. It can contain only regular methods and still be declared abstract.
 
 ### Why Do We Need Abstract Methods?
 
@@ -216,9 +217,10 @@ Remember these important rules:
 3. An abstract class can contain constructors, fields, and regular methods.
 4. An abstract method cannot have a method body.
 5. If a class contains an abstract method, the class must also be declared `abstract`.
-6. A concrete subclass must implement all inherited abstract methods.
-7. If a subclass does not implement all inherited abstract methods, it must also be declared `abstract`.
+6. A subclass must implement all inherited abstract methods. Otherwise, it must also be declared `abstract`.
+7. An abstract class does not have to contain **abstract methods**. It can contain only regular methods and still be declared `abstract`.
 8. An abstract class can extend another class, including another abstract class.
+   
 
 ## 5. Complete Code Example: Shape Hierarchy
 
