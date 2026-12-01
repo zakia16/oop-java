@@ -26,13 +26,13 @@ OOP is built on four fundamental principles:
   </sub>
 </p>
 
-In this module, we will focus on **Abstraction** and learn how Java uses abstract classes to implement it.
+
 
 ---
 
 ## 1. Introduction to Abstraction
 
-In previous modules, we explored inheritance and method overloading. We learned how classes can inherit fields and methods from other classes and customize their behavior.
+In this module, we will focus on **Abstraction** and learn how Java uses abstract classes to implement it.
 
 **Real-world example: Driving a Car**
 
@@ -53,7 +53,7 @@ A person can drive a car using the steering wheel, brakes, and accelerator witho
 
 **Key Idea:** Focus on *what an object does*, rather than *how it works internally*.
 
-Sometimes, however, a parent class represents a concept that is too general to create objects directly.
+Sometimes, however, a parent class represents a concept that is **too general** to create objects directly.
 
 For example:
 
@@ -91,6 +91,8 @@ abstract class ClassName {
 ```
 
 **Example:**
+
+[▶ Lets make the Cat class as an 'abstract' class and see what happens](https://pythontutor.com/visualize.html#code=public%20class%20Cat%20%7B%0A%20%20%20%20%0A%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 ```java
 // Abstract class
