@@ -32,17 +32,14 @@ OOP is built on four fundamental principles:
 
 ## 1. Introduction to Interfaces
 
-In the previous chapter, we learned about **abstract classes**, which allow us to define a common structure for related classes. Java also provides another mechanism for abstraction: **interfaces**.
+In the previous chapter, we learned about **abstract classes**, which allow us to define a common structure for related classes. Java also provides another mechanism for abstraction (hiding implementation details): **interfaces**.
 
 <img width="536" height="300" alt="image" src="https://github.com/user-attachments/assets/1ab40de9-ed08-4b0b-a836-ce8d59aedeea" />
 
-An **interface** in Java is a blueprint that defines a set of methods a class must implement.
-
-It specifies **what a class should do**, but generally does not define how the class performs those actions.
-
+An **interface** in Java is a blueprint that defines a set of methods a class must implement. It specifies **what a class should do**, but generally does not define how the class performs those actions.
 Think of an interface as a contract: any class that implements the interface agrees to provide implementations for its required methods.
 
-### Real-World Example: USB Connection
+### Real-World Example: USB Connection --------------------------
 
 A USB port provides a standard connection that different devices can use.
 
@@ -52,12 +49,7 @@ A USB port provides a standard connection that different devices can use.
 
 Different devices follow the same connection standard but perform different tasks.
 
-### Key Idea
-
-An interface defines a common set of behaviors, while each implementing class provides its own implementation.
-
 ---
-
 
 ## 2. Creating an Interface
 
@@ -67,20 +59,26 @@ Java uses the `interface` keyword to declare an interface.
 
 ```java
 interface InterfaceName {
-
-    // Abstract methods
-    void methodName();
+    // constant fields
+    // abstract methods
+    // default methods
+    // static methods
 }
 ```
+* InterfaceName: The name of the interface.
+* Constant fields: Fields declared in an interface are implicitly public, static, and final.
+* Abstract methods: Methods without a body that must be implemented by the classes that implement the interface.
+* Default methods: Methods with a body that provide a default implementation.
+* Static methods: Methods with a body that belong to the interface class itself.
 
 A class uses the `implements` keyword to implement an interface.
+
 
 ### Example: Animal Interface
 
 ```java
-interface Animal {
-
-    void makeSound();
+interface AnimalStuff {
+    void eat();
 }
 
 class Dog implements Animal {
