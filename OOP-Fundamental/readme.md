@@ -548,32 +548,32 @@ Understanding how Java variables store values and refer to objects helps prevent
 
 Now that we understand object references, let's see how Java compares objects.
 
-Consider two String objects containing the same text:
+Consider two `Student` objects with exactly the same information:
 
 ```java
-String name1 = new String("Alex");
-String name2 = new String("Alex");
+Student s1 = new Student("Alex", 1001, 3.85);
+Student s2 = new Student("Alex", 1001, 3.85);
 
-System.out.println(name1 == name2);
-System.out.println(name1.equals(name2));
+System.out.println(s1 == s2);
+System.out.println(s1.equals(s2));
 ```
 
 **Output:**
 ```text
 false
-true
+false
 ```
 
 **Why?**
 
 - `==` checks whether two reference variables point to the **same object in memory**.
-- `.equals()` compares the **contents** of two objects, when the class provides an appropriate implementation.
+- `.equals()` also compares object references by default because the `Student` class has not overridden the `equals()` method inherited from Java's `Object` class.
 
-Although `name1` and `name2` contain the same text, they refer to two different String objects.
+Although both objects contain the same student information, they are two separate objects in memory.
 
-**Important:** The default implementation of `.equals()` in the `Object` class behaves like `==`. Classes such as `String` override `.equals()` to compare their contents.
+**Important:** Classes such as `String` override `.equals()` to compare their contents. For a custom class such as `Student`, we must override `.equals()` if we want to compare objects based on their fields.
 
-**Key Takeaway:** Use `==` to compare primitive values or check whether two references point to the same object. Use `.equals()` when you want to compare object contents and the class provides the appropriate implementation.
+Use `==` to compare primitive values or check whether two references point to the same object. Use `.equals()` to compare object contents when the class provides an appropriate implementation.
 
 Another important part of writing maintainable Java code is following consistent naming conventions.
  
