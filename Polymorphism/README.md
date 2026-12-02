@@ -341,10 +341,18 @@ public class Main {
         notifications[2] = new PushNotification("UserDevice_X99");
 
         // Runtime polymorphism
+        // it's a for-each" loop in Java
         for (Notification n : notifications) {
             n.send();
             System.out.println("-----------------------------------");
         }
+        // Instead of using for-each" loop we can also write Standard for Loop
+        /*
+        for (int i = 0; i < notifications.length; i++) {
+          notifications[i].send();
+          System.out.println("-----------------------------------");
+        }
+        */
     }
 }
 ```
