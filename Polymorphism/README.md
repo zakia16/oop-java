@@ -349,8 +349,8 @@ public class Main {
         // Instead of using for-each" loop we can also write Standard for Loop
         /*
         for (int i = 0; i < notifications.length; i++) {
-          notifications[i].send();
-          System.out.println("-----------------------------------");
+            notifications[i].send();
+            System.out.println("-----------------------------------");
         }
         */
     }
