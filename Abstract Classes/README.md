@@ -100,8 +100,7 @@ But why should I make the Cat class `abstract`?
 ```java
 // Abstract class
 public abstract class Animal {
-    int age;
-    String name;
+
 }
 
 // Concrete subclass
