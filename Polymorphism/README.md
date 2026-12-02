@@ -360,19 +360,6 @@ Sending Push Notification to device: UserDevice_X99
 -----------------------------------
 ```
 
-### Understanding the Code
-
-| Code | Explanation |
-|---|---|
-| `abstract class Notification` | Defines a common parent class. |
-| `protected String recipient` | Stores the notification recipient. |
-| `public abstract void send()` | Requires subclasses to implement `send()`. |
-| `extends Notification` | Creates a subclass that inherits from `Notification`. |
-| `super(recipient)` | Calls the parent-class constructor. |
-| `@Override` | Indicates that a subclass overrides the inherited method. |
-| `Notification[]` | Creates an array that stores references to different notification objects. |
-| `n.send()` | Executes the appropriate overridden method at runtime. |
-
 ### How Runtime Polymorphism Works
 
 1. The `Notification` class defines the common `send()` method.
