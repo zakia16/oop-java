@@ -277,13 +277,11 @@ The `Dog` constructor calls `super(name)` to initialize the `name` field through
 Use an abstract class when several related classes share common fields, methods, and behavior.
 For example, `Circle` and `Rectangle` can share a `Shape` parent class.
 
-## Complete Code Example: Shape Hierarchy
+### Complete Code Example: Shape Hierarchy
 
 Let's create an abstract `Shape` class with two subclasses: `Circle` and `Rectangle`.
-
 Each shape has a color, but each calculates its area differently.
 
-### Complete Java Program
 
 Save the following code in a file named `Main.java`.
 
