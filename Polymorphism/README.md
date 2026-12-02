@@ -266,13 +266,14 @@ This is **runtime polymorphism**: the same method call produces different behavi
 --
 
 
-## 4. More Example: Notification System
+## 4. More Example
 
-HomeWork:  (https://pythontutor.com/visualize.html#code=class%20Animal%20%7B%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Animal%20makes%20a%20sound.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Dog%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Woof!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Cat%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Meow!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Bird%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tweet!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Animal%20dog%20%3D%20new%20Dog%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20bird%20%3D%20new%20Bird%28%29%3B%0A%0A%20%20%20%20%20%20%20%20dog.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20cat.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20bird.makeSound%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+HomeWork:  
+[▶ Visualize this Java code](https://pythontutor.com/visualize.html#code=class%20Animal%20%7B%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Animal%20makes%20a%20sound.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Dog%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Woof!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Cat%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Meow!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Bird%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tweet!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Animal%20dog%20%3D%20new%20Dog%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20bird%20%3D%20new%20Bird%28%29%3B%0A%0A%20%20%20%20%20%20%20%20dog.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20cat.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20bird.makeSound%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 This example combines **abstract classes, inheritance, method overriding, and runtime polymorphism**.
 
-### Complete Code
+### Notification System:
 
 Save the following code in a file named `Main.java`.
 
