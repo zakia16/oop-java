@@ -558,7 +558,10 @@ Student s3 = s2;
 // Comparing references
 System.out.println(s1 == s2);
 System.out.println(s3 == s2);
+
+// Comparing objects using equals()
 System.out.println(s1.equals(s2));
+System.out.println(s3.equals(s2));
 ```
 
 **Output:**
@@ -566,9 +569,10 @@ System.out.println(s1.equals(s2));
 false
 true
 false
+true
 ```
 
-[▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Student%20s1%20%3D%20new%20Student%28%22Alex%22,%201001,%203.85%29%3B%0A%20%20%20%20%20%20%20%20Student%20s2%20%3D%20new%20Student%28%22Alex%22,%201001,%203.85%29%3B%0A%20%20%20%20%20%20%20%20Student%20s3%20%3D%20s2%3B%0A%0A%20%20%20%20%20%20%20%20System.out.println%28s1%20%3D%3D%20s2%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28s3%20%3D%3D%20s2%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28s1.equals%28s2%29%29%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Student%20%7B%0A%20%20%20%20String%20name%3B%0A%20%20%20%20int%20studentId%3B%0A%20%20%20%20double%20gpa%3B%0A%0A%20%20%20%20public%20Student%28String%20name,%20int%20studentId,%20double%20gpa%29%20%7B%0A%20%20%20%20%20%20%20%20this.name%20%3D%20name%3B%0A%20%20%20%20%20%20%20%20this.studentId%20%3D%20studentId%3B%0A%20%20%20%20%20%20%20%20this.gpa%20%3D%20gpa%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+[▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Student%20s1%20%3D%20new%20Student%28%22Alex%22,%201001,%203.85%29%3B%0A%20%20%20%20%20%20%20%20Student%20s2%20%3D%20new%20Student%28%22Alex%22,%201001,%203.85%29%3B%0A%20%20%20%20%20%20%20%20Student%20s3%20%3D%20s2%3B%0A%0A%20%20%20%20%20%20%20%20System.out.println%28s1%20%3D%3D%20s2%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28s3%20%3D%3D%20s2%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28s1.equals%28s2%29%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28s3.equals%28s2%29%29%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Student%20%7B%0A%20%20%20%20String%20name%3B%0A%20%20%20%20int%20studentId%3B%0A%20%20%20%20double%20gpa%3B%0A%0A%20%20%20%20public%20Student%28String%20name,%20int%20studentId,%20double%20gpa%29%20%7B%0A%20%20%20%20%20%20%20%20this.name%20%3D%20name%3B%0A%20%20%20%20%20%20%20%20this.studentId%20%3D%20studentId%3B%0A%20%20%20%20%20%20%20%20this.gpa%20%3D%20gpa%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 **Why?**
 
