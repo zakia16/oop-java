@@ -542,6 +542,39 @@ Both variables refer to the same object. Changing the object's fields through on
 [▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Student%20s1%20%3D%20new%20Student%28%22Alex%22,%201001,%203.85%29%3B%0A%20%20%20%20%20%20%20%20Student%20s2%20%3D%20s1%3B%0A%0A%20%20%20%20%20%20%20%20s2.name%20%3D%20%22Jordan%22%3B%0A%0A%20%20%20%20%20%20%20%20System.out.println%28s1.name%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Student%20%7B%0A%20%20%20%20String%20name%3B%0A%20%20%20%20int%20studentId%3B%0A%20%20%20%20double%20gpa%3B%0A%0A%20%20%20%20public%20Student%28String%20name,%20int%20studentId,%20double%20gpa%29%20%7B%0A%20%20%20%20%20%20%20%20this.name%20%3D%20name%3B%0A%20%20%20%20%20%20%20%20this.studentId%20%3D%20studentId%3B%0A%20%20%20%20%20%20%20%20this.gpa%20%3D%20gpa%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java)
 
 Understanding how Java variables store values and refer to objects helps prevent accidental shared-state bugs when passing or copying references.   
+
+
+### Comparing Objects (`==` vs. `.equals()`)
+
+Now that we understand object references, let's see how Java compares objects.
+
+Consider two String objects containing the same text:
+
+```java
+String name1 = new String("Alex");
+String name2 = new String("Alex");
+
+System.out.println(name1 == name2);
+System.out.println(name1.equals(name2));
+```
+
+**Output:**
+```text
+false
+true
+```
+
+**Why?**
+
+- `==` checks whether two reference variables point to the **same object in memory**.
+- `.equals()` compares the **contents** of two objects, when the class provides an appropriate implementation.
+
+Although `name1` and `name2` contain the same text, they refer to two different String objects.
+
+**Important:** The default implementation of `.equals()` in the `Object` class behaves like `==`. Classes such as `String` override `.equals()` to compare their contents.
+
+**Key Takeaway:** Use `==` to compare primitive values or check whether two references point to the same object. Use `.equals()` when you want to compare object contents and the class provides the appropriate implementation.
+
 Another important part of writing maintainable Java code is following consistent naming conventions.
  
 ## 3.9 Java Naming Conventions
