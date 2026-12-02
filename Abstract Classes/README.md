@@ -65,8 +65,8 @@ Java provides **abstraction** to solve this problem.
 
 Java supports abstraction through two mechanisms:
 
-1. **Abstract Classes:** Can combine abstract methods with fully implemented methods.
-2. **Interfaces:** Define a contract that implementing classes must follow.
+<img width="536" height="300" alt="image" src="https://github.com/user-attachments/assets/1ab40de9-ed08-4b0b-a836-ce8d59aedeea" />
+
 
 We will focus on abstract classes in this chapter and study **interfaces** in a later module (module 10).
 
