@@ -81,10 +81,10 @@ Abstract classes provide a common structure for related subclasses.
 
 ```java
 abstract class ClassName {
-    // Fields
-    // Constructors
-    // Abstract methods
-    // Regular methods
+    // Fields: instance variables shared by subclasses
+    // Constructors: called by subclasses using super()
+    // Abstract methods: No body, must be implemented by child classes
+    // Concrete (regular) method: Has a full body and implementation
 }
 ```
 
