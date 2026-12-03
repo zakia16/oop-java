@@ -231,6 +231,7 @@ Here, the student's ID is assigned through the constructor and cannot be reassig
 **Note**: `private` and `final` have different purposes. `private` controls access, while `final` prevents reassignment.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/936c704d-35b9-45a4-a39d-ab6d6d0b7c00" />
+
 <sub>Infographic created with assistance from OpenAI ChatGPT (2026).</sub>
 
 
@@ -369,7 +370,8 @@ public class Calculator {
 
 Notice that we called `add()` using the class name `Calculator`. We did not need to create a `Calculator` object.
 
-<img width="572" height="627" alt="image" src="https://github.com/user-attachments/assets/062244c4-0df4-499f-aacc-c3fc7ee36017" />     
+<img width="572" height="627" alt="image" src="https://github.com/user-attachments/assets/062244c4-0df4-499f-aacc-c3fc7ee36017" />  
+
 <sub>Infographic created with assistance from OpenAI ChatGPT (2026).</sub>
 
 ---
