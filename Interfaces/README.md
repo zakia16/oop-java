@@ -462,20 +462,8 @@ public class Main {
 
 **Important:** Interface variables must be initialized when declared because they are automatically `final`.
 
----
-
-## 4. Quick Review
-
-| Keyword | Meaning |
-|---|---|
-| `final` variable | Cannot be reassigned |
-| `final` method | Cannot be overridden |
-| `final` class | Cannot be extended |
-| `static` variable | Belongs to the class, not individual objects |
-| Interface variable | Automatically `public static final` |
-
 **Key takeaway:** The `final` keyword prevents changes, while `static` makes a variable or method belong to the class itself. Java automatically applies both to variables declared inside an interface.
-===============================
+--
 
 ### Example 2: Interface Constants
 
