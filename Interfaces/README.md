@@ -134,6 +134,12 @@ Explanation
 
 Before learning interface constants, let's understand two important Java keywords: `final` and `static`.
 
+![Java final and static keywords](images/java-final-static.png)
+
+<sub>Infographic created with assistance from OpenAI ChatGPT (2026).</sub>
+
+---
+
 ## 1. The `final` Keyword
 
 The `final` keyword prevents something from being changed. Its meaning depends on where it is used.
