@@ -134,37 +134,29 @@ Explanation
 Interface variables are implicitly `public static final` (constants). (Rule 6)
 
 ```java
-interface Vehicle {
-    int MAX_SPEED;  // Error: variable must be initialized
+
+interface AnimalStuff {
+    int DAILY_FOOD_IN_GRAMS; // Error: variable must be initialized
+    void eat();   
 }
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println(Vehicle.MAX_SPEED);
+        System.out.println(AnimalStuff.DAILY_FOOD_IN_GRAMS);
     }
 }
 ```
 
-WE got an error because the following declarations are equivalent:
+**Solution:**
 
 ```java
-int MAX_SPEED = 120;
-```
-
-```java
-public static final int MAX_SPEED = 120;
-```
-
-*Solution:*
-
-```java
-interface Vehicle {
-    int MAX_SPEED = 120;  // Error resolved
+interface AnimalStuff {
+    int DAILY_FOOD_IN_GRAMS = 350;  // Error resolved
 }
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println(Vehicle.MAX_SPEED);
+        System.out.println(AnimalStuff.DAILY_FOOD_IN_GRAMS);
     }
 }
 ```
@@ -172,8 +164,19 @@ public class Main {
 **Output:**
 
 ```text
-120
+350
 ```
+
+WE get an error because the following declarations are equivalent:
+
+```java
+int DAILY_FOOD_IN_GRAMS = 350;
+```
+
+```java
+public static final int DAILY_FOOD_IN_GRAMS = 350;
+```
+**Important:** Interface constants must be initialized when declared, and their values cannot be changed afterward.
 
 ---
 
