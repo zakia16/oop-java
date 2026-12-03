@@ -129,6 +129,89 @@ Explanation
 
 ---
 
+
+# Understanding `final` and `static` in Java
+
+Before learning interface constants, let's understand two important Java keywords: `final` and `static`.
+
+## 1. The `final` Keyword
+
+The `final` keyword prevents something from being changed. Its meaning depends on where it is used.
+
+### A. `final` with Variables
+
+A `final` variable cannot be reassigned after its first assignment.
+
+```java
+final double PI = 3.14159;
+
+PI = 12.34;  // Error: cannot change a final variable
+```
+
+**Think of it this way:** A `final` variable is like a locked value. Once assigned, you cannot change it.
+
+<details>
+<summary>Show another example</summary>
+
+```java
+final int MAX_ATTEMPTS = 3;
+
+System.out.println(MAX_ATTEMPTS);
+
+// MAX_ATTEMPTS = 5;  // Error
+```
+
+</details>
+
+**Naming convention:** Constants are usually written using all uppercase letters, with underscores between words.
+
+Examples: `MAX_SPEED`, `PI`, `MAX_ATTEMPTS`.
+
+### B. `final` with Methods
+
+A `final` method cannot be overridden by a child class.
+
+Remember: In our inheritance chapter, we learned that a child class can override a method inherited from its parent class.
+
+Using `final` prevents this.
+
+```java
+class Animal {
+
+    public final void eat() {
+        System.out.println("Animal is eating");
+    }
+}
+
+class Cat extends Animal {
+
+    // Cannot override the final eat() method
+}
+```
+
+**Remember:** A `final` method cannot be overridden by a child class.
+
+### C. `final` with Classes
+
+A `final` class cannot be extended. This means no other class can inherit from it.
+
+```java
+final class Animal {
+    
+}
+
+// Error: Cannot extend a final class
+class Cat extends Animal {
+
+}
+```
+
+**Remember:** A `final` class cannot have child classes.
+
+### D. `final` with Instance Variables
+
+A `final` instance variable can be assigned a value when declared or inside the constructor. Once
+
 ### Example 2: Interface Constants
 
 Interface variables are implicitly `public static final` (constants). (Rule 6)
@@ -182,7 +265,7 @@ public static final int DAILY_FOOD_IN_GRAMS = 350;
 **Important:** Interface constants must be initialized when declared, and their values cannot be changed afterward.
 
 
-=============CS1337_slides_w12-2_final_static.pdf
+
 
 ---
 
