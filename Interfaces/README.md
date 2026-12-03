@@ -181,6 +181,9 @@ public static final int DAILY_FOOD_IN_GRAMS = 350;
 ```
 **Important:** Interface constants must be initialized when declared, and their values cannot be changed afterward.
 
+
+=============CS1337_slides_w12-2_final_static.pdf
+
 ---
 
 ## 4. Implementing Multiple Interfaces
