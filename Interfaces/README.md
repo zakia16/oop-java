@@ -102,16 +102,14 @@ public class Main {
 Catfood.
 ```
 
-[▶ Let's make the Cat class as an `abstract` class and see what happens](https://pythontutor.com/visualize.html#code=interface%20AnimalStuff%20%7B%0A%20%20%20%20void%20eat%28%29%3B%0A%7D%0A%0Aclass%20Cat%20implements%20AnimalStuff%20%7B%0A%20%20%20%20public%20void%20eat%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Catfood.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20AnimalStuff%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20cat.eat%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+[▶ Visualize the Code](https://pythontutor.com/visualize.html#code=interface%20AnimalStuff%20%7B%0A%20%20%20%20void%20eat%28%29%3B%0A%7D%0A%0Aclass%20Cat%20implements%20AnimalStuff%20%7B%0A%20%20%20%20public%20void%20eat%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Catfood.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20AnimalStuff%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20cat.eat%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
-### Explanation
-
-- `interface Animal` declares an interface.
-- `makeSound()` defines a method the implementing class must provide.
-- `implements Animal` means `Dog` agrees to follow the interface.
-- `@Override` indicates that `Dog` provides its implementation of `makeSound()`.
-
-**Important:** Interface methods without a body are implicitly `public abstract`. Therefore, the implementing method must be declared `public`.
+Explanation
+- interface AnimalStuff declares an interface named AnimalStuff.
+- eat() defines a method that the implementing class must provide.
+- implements AnimalStuff means Cat agrees to follow the interface.
+- @Override indicates that Cat provides its implementation of the eat() method.
+- In an interface: void eat(); (Java automatically makes it public abstract). In the implementing class: public void eat() (you must write public).
 
 ---
 
