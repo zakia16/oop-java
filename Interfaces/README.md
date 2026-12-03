@@ -293,7 +293,7 @@ Sara
 **Why does this happen?**
 
 [▶ Let's Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20Student%20%7B%0A%20%20%20%20static%20String%20name%3B%0A%0A%20%20%20%20public%20String%20getName%28%29%20%7B%0A%20%20%20%20%20%20%20%20return%20this.name%3B%0A%20%20%20%20%7D%0A%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Student%20s1%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20Student%20s2%20%3D%20new%20Student%28%29%3B%0A%0A%20%20%20%20%20%20%20%20s1.name%20%3D%20%22Ali%22%3B%0A%20%20%20%20%20%20%20%20s2.name%20%3D%20%22Sara%22%3B%0A%0A%20%20%20%20%20%20%20%20System.out.println%28s1.getName%28%29%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
-```
+
 
 ### **Example: Using a Static Variable to Count Objects**
 
@@ -338,6 +338,7 @@ Total students: 3
 - The `studentCount` variable is `static`, so it is shared by all student objects.
 - Every time a new `Student` object is created, the constructor increases `studentCount` by one.
 - After creating three objects, the total count is `3`.
+  
 
 ### **B. Static Methods (Class Methods)**
 
@@ -346,20 +347,18 @@ A method declared with `static` belongs to the class rather than an individual o
 - A static method can be called using the class name without creating an object.
 - A static method can directly access other static variables and static methods.
 - A static method cannot directly access instance variables or instance methods because those belong to individual objects.
-- A static method cannot use `this` because it does not belong to an individual object.
+- A static method cannot use `this` because `this` refers to an individual object..
 
 ### **Example: Calling a Static Method**
 
 ```java
 public class Calculator {
-
     public static int add(int a, int b) {
         return a + b;
     }
 
     public static void main(String[] args) {
         int result = Calculator.add(10, 20);
-
         System.out.println(result);
     }
 }
