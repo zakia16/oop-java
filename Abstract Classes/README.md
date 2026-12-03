@@ -386,6 +386,116 @@ Rectangle Area: 24.0
 
 **Key Idea:** The abstract `Shape` class defines what all shapes have in common, while each subclass provides its own implementation of `calculateArea()`.
 
+## More Example
+
+This example combines **abstract classes, inheritance, method overriding, and runtime polymorphism**.
+
+### Notification System:
+
+Save the following code in a file named `Main.java`.
+
+```java
+// Abstract Superclass
+abstract class Notification {
+
+    protected String recipient;
+
+    public Notification(String recipient) {
+        this.recipient = recipient;
+    }
+
+    public abstract void send();
+}
+
+// Subclass 1: Email
+class EmailNotification extends Notification {
+
+    public EmailNotification(String recipient) {
+        super(recipient);
+    }
+
+    @Override
+    public void send() {
+        System.out.println("Sending EMAIL to " + recipient);
+    }
+}
+
+// Subclass 2: SMS
+class SMSNotification extends Notification {
+
+    public SMSNotification(String recipient) {
+        super(recipient);
+    }
+
+    @Override
+    public void send() {
+        System.out.println("Sending SMS text message to " + recipient);
+    }
+}
+
+// Subclass 3: Push Notification
+class PushNotification extends Notification {
+
+    public PushNotification(String recipient) {
+        super(recipient);
+    }
+
+    @Override
+    public void send() {
+        System.out.println("Sending Push Notification to device: " + recipient);
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Array of parent-class references
+        Notification[] notifications = new Notification[3];
+
+        notifications[0] = new EmailNotification("student@angelo.edu");
+        notifications[1] = new SMSNotification("555-0199");
+        notifications[2] = new PushNotification("UserDevice_X99");
+
+        // Runtime polymorphism
+        // it's a for-each" loop in Java
+        for (Notification n : notifications) {
+            n.send();
+            System.out.println("-----------------------------------");
+        }
+        // Instead of using for-each" loop we can also write Standard for Loop
+        /*
+        for (int i = 0; i < notifications.length; i++) {
+            notifications[i].send();
+            System.out.println("-----------------------------------");
+        }
+        */
+    }
+}
+```
+
+### Output
+
+```text
+Sending EMAIL to student@angelo.edu
+-----------------------------------
+Sending SMS text message to 555-0199
+-----------------------------------
+Sending Push Notification to device: UserDevice_X99
+-----------------------------------
+```
+
+### How the code Works
+
+1. The `Notification` class defines the common `send()` method.
+2. Each subclass provides its own implementation.
+3. The array stores different notification objects using the same parent reference type.
+4. The `for` loop calls `send()` on each object.
+5. Java executes the correct subclass implementation at runtime.
+
+
+---
+
 
 ## 6. Benefits of Abstract Classes
 
