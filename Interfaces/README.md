@@ -206,9 +206,6 @@ class Cat extends Animal {
 ```
 
 
-
-**Remember:** A `final` class cannot have child classes.
-
 ### D. `final` with Instance Variables
 
 A `final` instance variable can be assigned a value when declared or inside the constructor. Once
