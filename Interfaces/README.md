@@ -208,7 +208,152 @@ class Cat extends Animal {
 
 ### D. `final` with Instance Variables
 
-A `final` instance variable can be assigned a value when declared or inside the constructor. Once
+A `final` instance variable can be assigned a value when declared or inside the constructor. Once assigned, its value cannot be changed.
+
+```java
+public class Student {
+
+    private final int ID;
+
+    public Student(int id) {
+        this.ID = id;
+    }
+}
+```
+Here, the student's ID is assigned through the constructor and cannot be reassigned afterward.
+**Note**: `private` and `final` have different purposes. `private` controls access, while `final` prevents reassignment.
+
+---
+
+## 2. The `static` Keyword
+
+The `static` keyword means that a variable or method belongs to the class itself rather than to individual objects.
+
+For example, suppose all students attend the same university. Instead of storing the university name separately for every student, we can declare it as `static`.
+
+```java
+class Student {
+
+    static String university = "Angelo State University";
+
+}
+```
+
+We can access the variable directly using the class name:
+
+```java
+public class Main {
+
+    public static void main(String[] args) {
+
+        System.out.println(Student.university);
+    }
+}
+```
+
+**Output:**
+
+```text
+Angelo State University
+```
+
+Notice that we do not need to create a `Student` object to access the static variable.
+
+**Remember:**
+- `static` means the variable belongs to the class.
+- We can access it using the class name.
+- We do not need to create an object to access it.
+
+---
+
+## 3. Interface Constants
+
+Now let's connect what we learned about `final` and `static` to interfaces.
+
+Variables declared inside an interface are automatically:
+
+- `public`
+- `static`
+- `final`
+
+This means interface variables are constants. They must be initialized when declared, and their values cannot be changed.
+
+### Example: Interface Constants
+
+**Incorrect code:**
+
+```java
+interface AnimalStuff {
+    int DAILY_FOOD_IN_GRAMS; // Error: variable must be initialized
+    void eat();
+}
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println(AnimalStuff.DAILY_FOOD_IN_GRAMS);
+    }
+}
+```
+
+**Why does this cause an error?**
+
+Interface variables are automatically `public static final`. Since `final` variables must be initialized when declared, `DAILY_FOOD_IN_GRAMS` must be assigned a value.
+
+The following declarations are equivalent:
+
+```java
+int DAILY_FOOD_IN_GRAMS = 350;
+```
+
+```java
+public static final int DAILY_FOOD_IN_GRAMS = 350;
+```
+
+**Solution:**
+
+```java
+interface AnimalStuff {
+    int DAILY_FOOD_IN_GRAMS = 350;
+    void eat();
+}
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println(AnimalStuff.DAILY_FOOD_IN_GRAMS);
+    }
+}
+```
+
+**Output:**
+
+```text
+350
+```
+
+### Explanation
+
+- `DAILY_FOOD_IN_GRAMS` is a constant with a value of `350`.
+- `public` means it can be accessed from outside the interface.
+- `static` means it belongs to the interface itself.
+- `final` means its value cannot be changed.
+- `AnimalStuff.DAILY_FOOD_IN_GRAMS` accesses the constant directly using the interface name.
+
+**Important:** Interface variables must be initialized when declared because they are automatically `final`.
+
+---
+
+## 4. Quick Review
+
+| Keyword | Meaning |
+|---|---|
+| `final` variable | Cannot be reassigned |
+| `final` method | Cannot be overridden |
+| `final` class | Cannot be extended |
+| `static` variable | Belongs to the class, not individual objects |
+| Interface variable | Automatically `public static final` |
+
+**Key takeaway:** The `final` keyword prevents changes, while `static` makes a variable or method belong to the class itself. Java automatically applies both to variables declared inside an interface.
+===============================
 
 ### Example 2: Interface Constants
 
