@@ -293,12 +293,6 @@ Sara
 **Why does this happen?**
 
 [▶ Let's Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20Student%20%7B%0A%20%20%20%20static%20String%20name%3B%0A%0A%20%20%20%20public%20String%20getName%28%29%20%7B%0A%20%20%20%20%20%20%20%20return%20this.name%3B%0A%20%20%20%20%7D%0A%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Student%20s1%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20Student%20s2%20%3D%20new%20Student%28%29%3B%0A%0A%20%20%20%20%20%20%20%20s1.name%20%3D%20%22Ali%22%3B%0A%20%20%20%20%20%20%20%20s2.name%20%3D%20%22Sara%22%3B%0A%0A%20%20%20%20%20%20%20%20System.out.println%28s1.getName%28%29%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
-
-
-**Important:** Although Java allows accessing a static variable through an object, the recommended way is to use the class name:
-
-```java
-Student.name = "Sara";
 ```
 
 ### **Example: Using a Static Variable to Count Objects**
