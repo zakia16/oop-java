@@ -230,13 +230,11 @@ public class Student {
 Here, the student's ID is assigned through the constructor and cannot be reassigned afterward.
 **Note**: `private` and `final` have different purposes. `private` controls access, while `final` prevents reassignment.
 
-
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/936c704d-35b9-45a4-a39d-ab6d6d0b7c00" />
-
 <sub>Infographic created with assistance from OpenAI ChatGPT (2026).</sub>
+
+
 ---
-
-
 ## **2. The `static` Keyword**
 
 We have already used `static` in the `main()` method:
