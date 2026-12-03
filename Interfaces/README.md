@@ -137,6 +137,7 @@ Interface variables are implicitly `public static final` (constants). (Rule 6)
 
 interface AnimalStuff {
     int DAILY_FOOD_IN_GRAMS; // Error: variable must be initialized
+    int age;                  // Error: variable must be initialized 
     void eat();   
 }
 
@@ -152,6 +153,7 @@ public class Main {
 ```java
 interface AnimalStuff {
     int DAILY_FOOD_IN_GRAMS = 350;  // Error resolved
+    int age = 2;                    // Error resolved, but this isn't a meaningful variable: not every cat has the same age. 
     void eat();
 }
 
