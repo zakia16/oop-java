@@ -276,7 +276,6 @@ public class Student {
 
         s1.name = "Ali";
         s2.name = "Sara";
-
         System.out.println(s1.getName());
     }
 }
@@ -369,6 +368,9 @@ public class Calculator {
 ```
 
 Notice that we called `add()` using the class name `Calculator`. We did not need to create a `Calculator` object.
+
+<img width="572" height="627" alt="image" src="https://github.com/user-attachments/assets/062244c4-0df4-499f-aacc-c3fc7ee36017" />
+<sub>Infographic created with assistance from OpenAI ChatGPT (2026).</sub>
 
 ---
 
