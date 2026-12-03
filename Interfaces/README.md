@@ -134,7 +134,8 @@ Explanation
 
 Before learning interface constants, let's understand two important Java keywords: `final` and `static`.
 
-![Java final and static keywords](images/java-final-static.png)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/cb3f3cc9-1c6b-4640-aa07-8ce0d4521b2f" />
+
 
 <sub>Infographic created with assistance from OpenAI ChatGPT (2026).</sub>
 
