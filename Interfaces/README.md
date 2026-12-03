@@ -109,7 +109,6 @@ Explanation
 - eat() defines a method that the implementing class must provide.
 - implements AnimalStuff means Cat agrees to follow the interface.
 - @Override indicates that Cat provides its implementation of the eat() method.
-- In an interface: void eat(); (Java automatically makes it public abstract). In the implementing class: public void eat() (you must write public).
 
 ---
 
