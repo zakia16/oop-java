@@ -72,9 +72,26 @@ interface InterfaceName {
 * Static methods: Methods with a body that belong to the interface class itself.
 
 A class uses the `implements` keyword to implement an interface.
+---
 
+## 3. Important Rules of Interfaces
 
-### Example: Animal Interface
+Java interfaces follow several important rules:
+
+1. An interface is declared using the `interface` keyword.
+2. An interface cannot be instantiated directly.
+3. A class uses `implements` to implement an interface.
+4. A class must implement all inherited abstract methods unless the class is declared `abstract`.
+5. Interface abstract methods are implicitly `public abstract`.
+6. Interface variables are implicitly `public static final` (constants).
+7. Interfaces do not have constructors.
+8. A class can implement multiple interfaces.
+9. An interface can extend multiple interfaces.
+
+--
+
+## Examples
+### Example 1: Basic Interface
 
 ```java
 interface AnimalStuff {
@@ -112,34 +129,41 @@ Explanation
 
 ---
 
-## 3. Important Rules of Interfaces
+### Example 2: Interface Constants
 
-Java interfaces follow several important rules:
-
-1. An interface is declared using the `interface` keyword.
-2. An interface cannot be instantiated directly.
-3. A class uses `implements` to implement an interface.
-4. A class must implement all inherited abstract methods unless the class is declared `abstract`.
-5. Interface abstract methods are implicitly `public abstract`.
-6. Interface variables are implicitly `public static final` (constants).
-7. Interfaces do not have constructors.
-8. A class can implement multiple interfaces.
-9. An interface can extend multiple interfaces.
-
-### Example: Interface Constants
-
-Variables declared in an interface are automatically constants.
+Interface variables are implicitly `public static final` (constants). (Rule 6)
 
 ```java
 interface Vehicle {
-
-    int MAX_SPEED = 120;
+    int MAX_SPEED;  // Error: variable must be initialized
 }
 
 public class Main {
-
     public static void main(String[] args) {
+        System.out.println(Vehicle.MAX_SPEED);
+    }
+}
+```
 
+WE got an error because the following declarations are equivalent:
+
+```java
+int MAX_SPEED = 120;
+```
+
+```java
+public static final int MAX_SPEED = 120;
+```
+
+*Solution:*
+
+```java
+interface Vehicle {
+    int MAX_SPEED = 120;  // Error: variable must be initialized
+}
+
+public class Main {
+    public static void main(String[] args) {
         System.out.println(Vehicle.MAX_SPEED);
     }
 }
@@ -150,18 +174,6 @@ public class Main {
 ```text
 120
 ```
-
-The following declarations are equivalent:
-
-```java
-int MAX_SPEED = 120;
-```
-
-```java
-public static final int MAX_SPEED = 120;
-```
-
-Because interface variables are constants, their values cannot be changed after initialization.
 
 ---
 
