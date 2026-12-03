@@ -152,6 +152,7 @@ public class Main {
 ```java
 interface AnimalStuff {
     int DAILY_FOOD_IN_GRAMS = 350;  // Error resolved
+    void eat();
 }
 
 public class Main {
