@@ -230,8 +230,7 @@ public class Student {
 Here, the student's ID is assigned through the constructor and cannot be reassigned afterward.
 **Note**: `private` and `final` have different purposes. `private` controls access, while `final` prevents reassignment.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9022877f-6dcf-4627-b761-b309634ac266" />
-
+<img width="1264" height="842" alt="image" src="https://github.com/user-attachments/assets/9ea897da-ef74-41c3-8c01-a71b5ef95c4a" />
 
 <sub>Infographic created with assistance from OpenAI ChatGPT (2026).</sub>
 
