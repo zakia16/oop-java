@@ -200,8 +200,7 @@ class Animal {
 
 class Cat extends Animal {
     // Cannot override the final eat() method 
-    @Override                //Error: eat() in Cat cannot override eat() in Animal
-  overridden method is final
+    @Override             //Error: eat() in Cat cannot override eat() in Animal overridden method is final
     public final void eat() {
         System.out.println("Animal is eating");
     }
