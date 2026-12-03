@@ -212,14 +212,17 @@ A `final` instance variable can be assigned a value when declared or inside the 
 
 ```java
 public class Student {
-
     private final int ID;
-
     public Student(int id) {
         this.ID = id;
+        this.ID = id + 2; // Error: variable ID might already have been assigned
+    }
+    public void changeId(){
+        this.ID = 1234;   // Error: cannot assign a value to final variable ID
     }
 }
 ```
+
 Here, the student's ID is assigned through the constructor and cannot be reassigned afterward.
 **Note**: `private` and `final` have different purposes. `private` controls access, while `final` prevents reassignment.
 
@@ -243,9 +246,7 @@ We can access the variable directly using the class name:
 
 ```java
 public class Main {
-
     public static void main(String[] args) {
-
         System.out.println(Student.university);
     }
 }
