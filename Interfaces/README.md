@@ -370,7 +370,7 @@ public class Calculator {
 
 Notice that we called `add()` using the class name `Calculator`. We did not need to create a `Calculator` object.
 
-<img width="572" height="627" alt="image" src="https://github.com/user-attachments/assets/062244c4-0df4-499f-aacc-c3fc7ee36017" />  
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/c53bded2-d8a9-4733-8ab8-0736a635c41f" />
 
 <sub>Infographic created with assistance from OpenAI ChatGPT (2026).</sub>
 
