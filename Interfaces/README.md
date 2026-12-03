@@ -159,7 +159,7 @@ public static final int MAX_SPEED = 120;
 
 ```java
 interface Vehicle {
-    int MAX_SPEED = 120;  // Error: variable must be initialized
+    int MAX_SPEED = 120;  // Error resolved
 }
 
 public class Main {
