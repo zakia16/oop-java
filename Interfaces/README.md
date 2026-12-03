@@ -167,7 +167,23 @@ System.out.println(MAX_ATTEMPTS);
 
 Examples: `MAX_SPEED`, `PI`, `MAX_ATTEMPTS`.
 
-### B. `final` with Methods
+### B. `final` with Classes
+
+A `final` class cannot be extended. This means no other class can inherit from it.
+
+```java
+final class Animal {
+    
+}
+
+// Error: Cannot extend a final class
+class Cat extends Animal {
+
+}
+```
+
+
+### C. `final` with Methods
 
 A `final` method cannot be overridden by a child class.
 
@@ -190,20 +206,6 @@ class Cat extends Animal {
 ```
 
 
-### C. `final` with Classes
-
-A `final` class cannot be extended. This means no other class can inherit from it.
-
-```java
-final class Animal {
-    
-}
-
-// Error: Cannot extend a final class
-class Cat extends Animal {
-
-}
-```
 
 **Remember:** A `final` class cannot have child classes.
 
