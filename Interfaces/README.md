@@ -236,26 +236,50 @@ Here, the student's ID is assigned through the constructor and cannot be reassig
 
 ---
 
-## 2. The `static` Keyword
 
-The `static` keyword means that a variable or method belongs to the class itself rather than to individual objects.
+## **2. The `static` Keyword**
 
-For example, suppose all students attend the same university. Instead of storing the university name separately for every student, we can declare it as `static`.
+We have already used `static` in the `main()` method:
 
 ```java
-class Student {
-
-    static String university = "Angelo State University";
-
-}
+public static void main(String[] args)
 ```
 
-We can access the variable directly using the class name:
+But what does `static` actually mean?
+
+- The keyword `static` tells Java that something belongs to the **class**, not to an individual object.
+- A `static` method belongs to the class rather than individual objects.
+- A `static` variable is shared by all objects of that class.
+
+### **A. Static Variables (Class Variables)**
+
+A `static` variable is also called a **class variable** because it belongs to the class itself.
+
+- A class variable is shared by all objects of that class.
+- All objects access the same variable rather than having separate copies.
+- We can access it using `ClassName.variableName` instead of `this.variableName`.
+- It is useful for storing information shared by all objects, such as an object counter.
+
+### **Example: Unexpected Behavior of a Static Variable**
+
+Look at the following example:
 
 ```java
-public class Main {
+public class Student {
+    static String name;
+
+    public String getName() {
+        return this.name;
+    }
+
     public static void main(String[] args) {
-        System.out.println(Student.university);
+        Student s1 = new Student();
+        Student s2 = new Student();
+
+        s1.name = "Ali";
+        s2.name = "Sara";
+
+        System.out.println(s1.getName());
     }
 }
 ```
@@ -263,15 +287,114 @@ public class Main {
 **Output:**
 
 ```text
-Angelo State University
+Sara
 ```
 
-Notice that we do not need to create a `Student` object to access the static variable.
+**Why does this happen?**
 
-**Remember:**
-- `static` means the variable belongs to the class.
-- We can access it using the class name.
-- We do not need to create an object to access it.
+- The variable `name` is declared as `static`, so it belongs to the `Student` class.
+- Both `s1` and `s2` share the same `name` variable.
+- When `s1.name` is assigned `"Ali"`, the shared variable contains `"Ali"`.
+- When `s2.name` is assigned `"Sara"`, it replaces the previous value.
+- Therefore, `s1.getName()` also returns `"Sara"`.
+
+**Important:** Although Java allows accessing a static variable through an object, the recommended way is to use the class name:
+
+```java
+Student.name = "Sara";
+```
+
+### **Example: Using a Static Variable to Count Objects**
+
+A common use of a static variable is to keep track of how many objects have been created.
+
+```java
+public class Student {
+    String name;
+    static int studentCount = 0;
+
+    public Student(String name) {
+        this.name = name;
+        Student.studentCount++;
+    }
+
+    public static void main(String[] args) {
+        Student s1 = new Student("Ali");
+        Student s2 = new Student("Sara");
+        Student s3 = new Student("John");
+
+        System.out.println(s1.name);
+        System.out.println(s2.name);
+        System.out.println(s3.name);
+
+        System.out.println("Total students: " + Student.studentCount);
+    }
+}
+```
+
+**Output:**
+
+```text
+Ali
+Sara
+John
+Total students: 3
+```
+
+**How does it work?**
+
+- Each student object has its own `name` variable.
+- The `studentCount` variable is `static`, so it is shared by all student objects.
+- Every time a new `Student` object is created, the constructor increases `studentCount` by one.
+- After creating three objects, the total count is `3`.
+
+### **B. Static Methods (Class Methods)**
+
+A method declared with `static` belongs to the class rather than an individual object.
+
+- A static method can be called using the class name without creating an object.
+- A static method can directly access other static variables and static methods.
+- A static method cannot directly access instance variables or instance methods because those belong to individual objects.
+- A static method cannot use `this` because it does not belong to an individual object.
+
+### **Example: Calling a Static Method**
+
+```java
+public class Calculator {
+
+    public static int add(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        int result = Calculator.add(10, 20);
+
+        System.out.println(result);
+    }
+}
+```
+
+**Output:**
+
+```text
+30
+```
+
+Notice that we called `add()` using the class name `Calculator`. We did not need to create a `Calculator` object.
+
+---
+
+## **3. Summary: `final` vs. `static`**
+
+| Keyword | Purpose |
+|---|---|
+| `final` variable | Prevents the variable from being reassigned. |
+| `final` method | Prevents a method from being overridden. |
+| `final` class | Prevents a class from being extended. |
+| `static` variable | Creates a variable shared by all objects of a class. |
+| `static` method | Creates a method that belongs to the class rather than an individual object. |
+
+**Remember:** `static` and `final` can also be used together. For example, interface variables in Java are implicitly `public static final`. This means they are shared class-level constants whose values cannot be reassigned.
 
 ---
 
