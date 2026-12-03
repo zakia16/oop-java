@@ -189,7 +189,6 @@ class Cat extends Animal {
 }
 ```
 
-**Remember:** A `final` method cannot be overridden by a child class.
 
 ### C. `final` with Classes
 
