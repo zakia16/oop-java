@@ -1,4 +1,3 @@
-https://users.cs.utah.edu/~germain/PPS/Topics/interfaces.html
 
 ## Object-Oriented Programming (OOP) Review
 
@@ -39,49 +38,37 @@ In the previous chapter, we learned about **abstract classes**, which allow us t
 An **interface** in Java is a blueprint that defines a set of methods a class must implement. It specifies **what a class should do**, but generally does not define how the class performs those actions.
 Think of an interface as a contract: any class that implements the interface agrees to provide implementations for its required methods.
 
-### Real-World Example: USB Connection --------------------------
 
-A USB port provides a standard connection that different devices can use.
+## 2. Creating & Implementing an Interface
 
-- A keyboard uses the connection to send input.
-- A mouse uses the connection to send movement information.
-- A printer uses the connection to receive printing instructions.
-
-Different devices follow the same connection standard but perform different tasks.
-
----
-
-## 2. Creating an Interface
-
-Java uses the `interface` keyword to declare an interface.
+Java uses the `interface` keyword to declare an interface. A class uses the `implements` keyword to implement an interface.
 
 ### Syntax
 
 ```java
 interface InterfaceName {
-    // constant fields: Fields declared in an interface are implicitly public, static, and final.
-    // abstract methods: Methods without a body that must be implemented by the classes that implement the interface.
-    // default methods: Methods with a body that provide a default implementation.
-    // static methods: Methods with a body that belong to the interface class itself
+    // constant fields: Fields declared in an interface are implicitly public, static, and final (must be initialized).
+    // abstract methods: no body; must be implemented by non-abstract implementing classes
+    // default methods: have a body; provide a default implementation.
+    // static methods: have a body; belong to the interface itself, not an instance
 }
 ```
-A class uses the `implements` keyword to implement an interface.
 
 ---
 
-## 3. Important Rules of Interfaces
+Key Rules of Interfaces
 
 Java interfaces follow several important rules:
 
 1. An interface is declared using the `interface` keyword.
-2. An interface cannot be instantiated directly.
+2. Cannot be instantiated directly (new MyInterface() is invalid).
 3. A class uses `implements` to implement an interface.
 4. A class must implement all inherited abstract methods unless the class is declared `abstract`.
 5. Interface abstract methods are implicitly `public abstract`.
 6. Interface variables are implicitly `public static final` (constants).
 7. Interfaces do not have constructors.
-8. A class can implement multiple interfaces.
-9. An interface can extend multiple interfaces.
+8. A class can implement multiple interfaces (`class Bat implements Flyer, Mammal`).
+9. An interface can extend multiple interfaces (`interface FlyingMammal extends Flyer, Mammal`).
 
 --
 
