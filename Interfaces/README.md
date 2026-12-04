@@ -105,6 +105,7 @@ public class Main {
         cat.eat();
     }
 }
+// Note:  This code works fine without @Override because @Override is optional when implementing an interface method.
 ```
 
 **Output:**
