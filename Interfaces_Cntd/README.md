@@ -130,15 +130,25 @@ public static final int DAILY_FOOD_IN_GRAMS = 350;
 
 ---
 
-### Example 3: Interface with Default Method
+### Example 3: Interface with Default Method and Static Method
 
 A `default` method has a body and provides a default implementation that implementing classes can inherit or override.
+A `static` method belongs to the interface itself and is called using the interface name.
+
 
 ```java
 interface Animal {
+    // Abstract method
     void makeSound();
+
+    // Default method: inherited by implementing classes unless overridden
     default void sleep() {
         System.out.println("Animal is sleeping.");
+    }
+
+    // Static method: belongs to the interface itself, called via Animal.info()
+    static void info() {
+        System.out.println("Animals are living organisms.");
     }
 }
 
@@ -151,9 +161,11 @@ class Dog implements Animal {
 
 public class Main {
     public static void main(String[] args) {
+        Animal.info(); // Called on the interface, not on an instance
+
         Dog dog = new Dog();
         dog.makeSound();
-        dog.sleep();
+        dog.sleep();   // Inherited default method
     }
 }
 ```
@@ -165,32 +177,7 @@ Dog barks.
 Animal is sleeping.
 ```
 
-### Example 3: Interface with Static Method
-
-A `static` method belongs to the interface itself and is called using the interface name.
-
-```java
-interface Calculator {
-    static int add(int a, int b) {
-        return a + b;
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-        int result = Calculator.add(10, 5);
-        System.out.println("Result: " + result);
-    }
-}
-```
-
-**Output:**
-
-```text
-Result: 15
-```
-
-**Note:** Default and static methods are useful features of modern Java interfaces. Private helper methods are also supported in interfaces starting with Java 9.
+**Note:** Default and static methods are useful features of modern Java interfaces. 
 
 ---
 
