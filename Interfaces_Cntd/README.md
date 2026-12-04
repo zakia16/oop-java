@@ -56,9 +56,8 @@ interface InterfaceName {
 Before continuing, let's look at some limitations of inheritance and how Java interfaces help address them.
 
 <p align="center">
-  <img width="1536" height="1024" alt="Limitations of inheritance and how interfaces enable multiple inheritance in Java" src="https://github.com/user-attachments/assets/7e7897dd-1ff9-46e4-b6f6-c38b1365f994" />
+  <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4b315d9c-c913-4441-ae30-c8253a6316c3" />
 </p>
-
 
 
 One important advantage of interfaces is that a Java class can implement **multiple interfaces**.
