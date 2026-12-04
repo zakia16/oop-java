@@ -61,14 +61,13 @@ Key Rules of Interfaces
 Java interfaces follow several important rules:
 
 1. An interface is declared using the `interface` keyword.
-2. Cannot be instantiated directly (new MyInterface() is invalid).
-3. A class uses `implements` to implement an interface.
-4. A class must implement all inherited abstract methods unless the class is declared `abstract`.
-5. Interface abstract methods are implicitly `public abstract`.
-6. Interface variables are implicitly `public static final` (constants).
-7. Interfaces do not have constructors.
-8. A class can implement multiple interfaces (`class Bat implements Flyer, Mammal`).
-9. An interface can extend multiple interfaces (`interface FlyingMammal extends Flyer, Mammal`).
+2. A class uses `implements` to implement an interface.
+3. Cannot be instantiated directly (new MyInterface() is invalid).
+4. A class must implement all inherited abstract methods unless the class is declared `abstract`. Note: Interface abstract methods are implicitly `public abstract`.
+5. Interface variables are implicitly `public static final` (constants).
+6. Interfaces do not have constructors.
+7. A class can implement multiple interfaces (`class Bat implements Flyer, Mammal`).
+8. An interface can extend multiple interfaces (`interface FlyingMammal extends Flyer, Mammal`).
 
 --
 
@@ -447,7 +446,7 @@ Notice that we called `add()` using the class name `Calculator`. We did not need
 
 ### Example 3: Constant Fields
 
-Interface variables are implicitly `public static final` (constants). (Rule 6)
+Interface variables are implicitly `public static final` (constants). (Rule 5)
 
 ```java
 
