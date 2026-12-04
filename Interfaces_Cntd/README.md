@@ -108,51 +108,55 @@ Playing music.
 **Key Point:** A class can implement as many interfaces as needed, allowing it to support different behaviors.
 
 ---
-
 ### Example 5: Interface Inheritance
 
 An interface can inherit from another interface using the `extends` keyword.
-Unlike classes, an interface can extend multiple interfaces.
 
-### Example
+Unlike classes, an interface can extend **multiple interfaces**.
+
+### Example: Smart Device
+
+We already created `Camera` and `Phone` interfaces. Now, let's create a new interface called `SmartDevice` that extends both.
 
 ```java
-interface Animal {
-    void eat();
+interface Camera {
+    void takePicture();
 }
 
-interface Trainable {
-    void sit();
+interface Phone {
+    void makeCall();
 }
 
-// Pet extends BOTH Animal and Trainable
-interface Pet extends Animal, Trainable {
-    void play();
+// SmartDevice inherits methods from BOTH interfaces
+interface SmartDevice extends Camera, Phone {
+    void connectToInternet();
 }
 
-class Dog implements Pet {
+class Smartphone implements SmartDevice {
+
     @Override
-    public void eat() {
-        System.out.println("Dog is eating.");
+    public void takePicture() {
+        System.out.println("Taking a picture.");
     }
 
     @Override
-    public void sit() {
-        System.out.println("Dog is sitting.");
+    public void makeCall() {
+        System.out.println("Making a phone call.");
     }
 
     @Override
-    public void play() {
-        System.out.println("Dog is playing.");
+    public void connectToInternet() {
+        System.out.println("Connecting to the internet.");
     }
 }
 
 public class Main {
     public static void main(String[] args) {
-        Dog dog = new Dog();
-        dog.eat();
-        dog.sit();
-        dog.play();
+        Smartphone phone = new Smartphone();
+
+        phone.takePicture();
+        phone.makeCall();
+        phone.connectToInternet();
     }
 }
 ```
@@ -160,10 +164,15 @@ public class Main {
 **Output:**
 
 ```text
-Dog is eating.
-Dog is sitting.
-Dog is playing.
+Taking a picture.
+Making a phone call.
+Connecting to the internet.
 ```
+
+**How does it work?**
+
+- `SmartDevice extends Camera, Phone` → Inherits methods from both interfaces.
+- `Smartphone implements SmartDevice` → Must implement all three abstract methods, including the inherited methods.
 
 **Important:** A class that implements a child interface must implement all inherited abstract methods unless it is declared `abstract`.
 
