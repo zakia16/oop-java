@@ -146,6 +146,57 @@ https://pythontutor.com/visualize.html#code=//Example%3A%20Payment%20System%0Ain
 
 ---
 
+### Example 3: Interface with Default Method and Static Method
+
+A `default` method has a body and provides a default implementation that implementing classes can inherit or override.
+A `static` method belongs to the interface itself and is called using the interface name.
+
+
+```java
+interface Animal {
+    // Abstract method
+    void eat();
+
+    // Default method: inherited by implementing classes unless overridden
+    default void sleep() {
+        System.out.println("Animal is sleeping.");
+    }
+
+    // Static method: belongs to the interface itself, called via Animal.info()
+    static void info() {
+        System.out.println("Animals are living organisms.");
+    }
+}
+
+class Dog implements Animal {
+    @Override
+    public void makeSound() {
+        System.out.println("Dog barks.");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Animal.info(); // Called on the interface, not on an instance
+
+        Dog dog = new Dog();
+        dog.makeSound();
+        dog.sleep();   // Inherited default method
+    }
+}
+```
+
+**Output:**
+
+```text
+Dog barks.
+Animal is sleeping.
+```
+
+**Note:** Default and static methods are useful features of modern Java interfaces. 
+
+--
+
 
 # Understanding `final` and `static` in Java
 
