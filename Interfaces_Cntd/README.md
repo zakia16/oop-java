@@ -229,17 +229,14 @@ Unlike classes, an interface can extend multiple interfaces.
 
 ```java
 interface Animal {
-
     void eat();
 }
 
 interface Pet extends Animal {
-
     void play();
 }
 
 class Dog implements Pet {
-
     @Override
     public void eat() {
         System.out.println("Dog is eating.");
@@ -252,9 +249,7 @@ class Dog implements Pet {
 }
 
 public class Main {
-
     public static void main(String[] args) {
-
         Dog dog = new Dog();
 
         dog.eat();
@@ -281,70 +276,6 @@ Dog is playing.
 
 ---
 
-## 6. Interfaces and Polymorphism
-
-Interfaces can also be used to achieve runtime polymorphism.
-
-An interface reference can refer to any object whose class implements that interface.
-
-### Example: Payment System
-
-```java
-interface Payment {
-
-    void pay(double amount);
-}
-
-class CreditCard implements Payment {
-
-    @Override
-    public void pay(double amount) {
-        System.out.println("Paid $" + amount + " using Credit Card.");
-    }
-}
-
-class PayPal implements Payment {
-
-    @Override
-    public void pay(double amount) {
-        System.out.println("Paid $" + amount + " using PayPal.");
-    }
-}
-
-public class Main {
-
-    public static void main(String[] args) {
-
-        Payment payment1 = new CreditCard();
-        Payment payment2 = new PayPal();
-
-        payment1.pay(100.00);
-        payment2.pay(50.00);
-    }
-}
-```
-
-**Output:**
-
-```text
-Paid $100.0 using Credit Card.
-Paid $50.0 using PayPal.
-```
-
-### Explanation
-
-- `Payment` defines a common method called `pay()`.
-- `CreditCard` and `PayPal` implement the interface differently.
-- Both objects can be referenced using the `Payment` type.
-- Java executes the appropriate overridden method at runtime.
-
-**Key Idea:** Interfaces support polymorphism by allowing different classes to be used through the same interface reference.
-
----
-
-
-
----
 
 ## 8. Abstract Classes vs. Interfaces
 
@@ -377,43 +308,8 @@ Both abstract classes and interfaces support abstraction, but they serve differe
 
 ## 9. Quick Review
 
-**1. What is an interface in Java?**
 
-<details>
-<summary>Show Answer</summary>
-
-An interface is a blueprint that defines methods a class agrees to implement.
-
-</details>
-
-**2. Which keyword is used to declare an interface?**
-
-<details>
-<summary>Show Answer</summary>
-
-The `interface` keyword.
-
-</details>
-
-**3. Which keyword does a class use to implement an interface?**
-
-<details>
-<summary>Show Answer</summary>
-
-The `implements` keyword.
-
-</details>
-
-**4. Can an interface be instantiated directly?**
-
-<details>
-<summary>Show Answer</summary>
-
-No. An interface cannot be instantiated directly. A class must implement it before its objects can be created.
-
-</details>
-
-**5. Can a class implement multiple interfaces?**
+**1. Can a class implement multiple interfaces?**
 
 <details>
 <summary>Show Answer</summary>
@@ -429,7 +325,7 @@ class Smartphone implements Camera, MusicPlayer {
 
 </details>
 
-**6. Can an interface extend another interface?**
+**2. Can an interface extend another interface?**
 
 <details>
 <summary>Show Answer</summary>
@@ -438,16 +334,8 @@ Yes. An interface can extend one or multiple interfaces using the `extends` keyw
 
 </details>
 
-**7. What happens if a class does not implement all inherited abstract methods?**
 
-<details>
-<summary>Show Answer</summary>
-
-The class must be declared `abstract`. Otherwise, Java reports a compilation error.
-
-</details>
-
-**8. What is the difference between an abstract class and an interface?**
+**3. What is the difference between an abstract class and an interface?**
 
 <details>
 <summary>Show Answer</summary>
@@ -456,23 +344,6 @@ An abstract class can contain instance variables, constructors, and implemented 
 
 </details>
 
-**9. Can interfaces contain methods with implementations?**
-
-<details>
-<summary>Show Answer</summary>
-
-Yes. Interfaces can contain `default` and `static` methods with implementations. They can also contain private helper methods.
-
-</details>
-
-**10. How do interfaces support polymorphism?**
-
-<details>
-<summary>Show Answer</summary>
-
-An interface reference can refer to objects of different classes that implement the same interface. Each class can provide its own implementation of the interface methods.
-
-</details>
 
 ---
 - [Oracle Java Tutorials – Implementing an Interface](https://docs.oracle.com/javase/tutorial/java/IandI/usinginterface.html)
