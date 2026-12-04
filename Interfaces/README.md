@@ -66,6 +66,7 @@ interface InterfaceName {
 }
 ```
 A class uses the `implements` keyword to implement an interface.
+
 ---
 
 ## 3. Important Rules of Interfaces
