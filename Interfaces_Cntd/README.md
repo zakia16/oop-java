@@ -47,8 +47,8 @@ interface InterfaceName {
 ### Example 1: Basic Interface
 
 ```java
-// abstract methods
 interface AnimalStuff {
+    // abstract methods
     void eat();
 }
 
@@ -72,8 +72,6 @@ public class Main {
 ```text
 Catfood.
 ```
-
-[▶ Visualize the Code](https://pythontutor.com/visualize.html#code=interface%20AnimalStuff%20%7B%0A%20%20%20%20void%20eat%28%29%3B%0A%7D%0A%0Aclass%20Cat%20implements%20AnimalStuff%20%7B%0A%20%20%20%20public%20void%20eat%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Catfood.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20AnimalStuff%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20cat.eat%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 ---
 
@@ -117,18 +115,6 @@ public class Main {
 ```text
 350
 ```
-
-WE get an error because the following declarations are equivalent:
-
-```java
-int DAILY_FOOD_IN_GRAMS = 350;
-```
-
-```java
-public static final int DAILY_FOOD_IN_GRAMS = 350;
-```
-**Important:** Interface constants must be initialized when declared, and their values cannot be changed afterward.
-
 ---
 
 ### Example 3: Interface with Default Method and Static Method
