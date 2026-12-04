@@ -399,7 +399,8 @@ I am a student.
 
 The following diagram illustrates the five common types of inheritance.
 
-<img width="1042" height="745" alt="image" src="https://github.com/user-attachments/assets/0f511a15-2999-47e1-9e68-fcbcf0feb57a" />
+<img width="1108" height="764" alt="image" src="https://github.com/user-attachments/assets/5a8686f3-b9c1-4911-b317-0bb966ec7be9" />
+
 <p align="center">
   <sub>
     Image source: Adapted from
