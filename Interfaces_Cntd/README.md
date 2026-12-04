@@ -47,6 +47,7 @@ interface InterfaceName {
 ### Example 1: Basic Interface
 
 ```java
+// abstract methods
 interface AnimalStuff {
     void eat();
 }
@@ -181,31 +182,26 @@ Animal is sleeping.
 
 ---
 
-## 4. Implementing Multiple Interfaces
+### Example 4: Implementing Multiple Interfaces
 
 One important advantage of interfaces is that a Java class can implement **multiple interfaces**.
-
 Unlike classes, Java does not allow a class to extend multiple classes. However, it allows a class to implement multiple interfaces.
 
 ### Example: Smartphone
 
 A smartphone can perform several functions, such as taking pictures and playing music.
-
 We can represent these behaviors using separate interfaces.
 
 ```java
 interface Camera {
-
     void takePicture();
 }
 
 interface MusicPlayer {
-
     void playMusic();
 }
 
 class Smartphone implements Camera, MusicPlayer {
-
     @Override
     public void takePicture() {
         System.out.println("Taking a picture.");
@@ -219,7 +215,6 @@ class Smartphone implements Camera, MusicPlayer {
 
 public class Main {
     public static void main(String[] args) {
-
         Smartphone phone = new Smartphone();
 
         phone.takePicture();
@@ -234,17 +229,6 @@ public class Main {
 Taking a picture.
 Playing music.
 ```
-
-### Explanation
-
-| Code | Explanation |
-|---|---|
-| `interface Camera` | Defines camera behavior. |
-| `interface MusicPlayer` | Defines music player behavior. |
-| `implements Camera, MusicPlayer` | Allows the class to implement both interfaces. |
-| `takePicture()` | Implements the camera method. |
-| `playMusic()` | Implements the music player method. |
-
 **Key Point:** A class can implement as many interfaces as needed, allowing it to support different behaviors.
 
 ---
