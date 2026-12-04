@@ -134,6 +134,15 @@ Explanation
 - implements AnimalStuff means Cat agrees to follow the interface.
 - @Override indicates that Cat provides its implementation of the eat() method.
 
+<details>
+<summary>Example: Payment System</summary>
+
+[▶ Visualize the Code](
+https://pythontutor.com/visualize.html#code=//Example%3A%20Payment%20System%0Ainterface%20Payment%20%7B%0A%20%20%20%20void%20pay%28double%20amount%29%3B%0A%7D%0A%0Aclass%20CreditCard%20implements%20Payment%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20pay%28double%20amount%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Paid%20%24%22%20%2B%20amount%20%2B%20%22%20using%20Credit%20Card.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20PayPal%20implements%20Payment%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20pay%28double%20amount%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Paid%20%24%22%20%2B%20amount%20%2B%20%22%20using%20PayPal.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20Payment%20payment1%20%3D%20new%20CreditCard%28%29%3B%0A%20%20%20%20%20%20%20%20Payment%20payment2%20%3D%20new%20PayPal%28%29%3B%0A%0A%20%20%20%20%20%20%20%20payment1.pay%28100.00%29%3B%0A%20%20%20%20%20%20%20%20payment2.pay%2850.00%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+
+</details>
+
+
 ---
 
 
