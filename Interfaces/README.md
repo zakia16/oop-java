@@ -146,7 +146,7 @@ https://pythontutor.com/visualize.html#code=//Example%3A%20Payment%20System%0Ain
 
 ---
 
-### Example 3: Interface with Default Method and Static Method
+### Example 2: Interface with Default Method and Static Method
 
 A `default` method has a body and provides a default implementation that implementing classes can inherit or override.
 A `static` method belongs to the interface itself and is called using the interface name.
@@ -458,7 +458,7 @@ Notice that we called `add()` using the class name `Calculator`. We did not need
 
 ---
 
-### Example 2: Constant Fields
+### Example 3: Constant Fields
 
 Interface variables are implicitly `public static final` (constants). (Rule 6)
 
