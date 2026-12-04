@@ -284,16 +284,8 @@ Dog is playing.
 
 Both abstract classes and interfaces support abstraction, but they serve different purposes.
 
-| Feature | Abstract Class | Interface |
-|---|---|---|
-| Declaration | `abstract class` | `interface` |
-| Inheritance Keyword | `extends` | `implements` (for classes) |
-| Multiple Inheritance | A class can extend only one class | A class can implement multiple interfaces |
-| Variables | Can have instance variables | Variables are constants (`public static final`) |
-| Constructors | Can have constructors | Cannot have constructors |
-| Abstract Methods | Can contain abstract methods | Can contain abstract methods |
-| Implemented Methods | Can contain regular methods | Can contain `default` and `static` methods |
-| Purpose | Share common state and behavior | Define a contract for classes |
+<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/ff450191-fa2e-48f0-8a1b-fbd4a8c90cb1" />
+
 
 ### When Should You Use Each?
 
