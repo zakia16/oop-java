@@ -65,58 +65,9 @@ Java doesn't let a class extend multiple classes, but it allows a class to imple
 
 ### Example: Smartphone
 
-A smartphone can perform several functions, such as taking pictures and playing music.
-We can represent these behaviors using separate interfaces.
+### Example 4: Implementing Multiple Interfaces
 
-```java
-interface Camera {
-    void takePicture();
-}
-
-interface MusicPlayer {
-    void playMusic();
-}
-
-class Smartphone implements Camera, MusicPlayer {
-    @Override
-    public void takePicture() {
-        System.out.println("Taking a picture.");
-    }
-
-    @Override
-    public void playMusic() {
-        System.out.println("Playing music.");
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-        Smartphone phone = new Smartphone();
-
-        phone.takePicture();
-        phone.playMusic();
-    }
-}
-```
-
-**Output:**
-
-```text
-Taking a picture.
-Playing music.
-```
-**Key Point:** A class can implement as many interfaces as needed, allowing it to support different behaviors.
-
----
-### Example 5: Interface Inheritance
-
-An interface can inherit from another interface using the `extends` keyword.
-
-Unlike classes, an interface can extend **multiple interfaces**.
-
-### Example: Smart Device
-
-We already created `Camera` and `Phone` interfaces. Now, let's create a new interface called `SmartDevice` that extends both.
+A smartphone can perform different functions, such as taking pictures and making phone calls. We can represent these behaviors using separate interfaces.
 
 ```java
 interface Camera {
@@ -127,7 +78,60 @@ interface Phone {
     void makeCall();
 }
 
-// SmartDevice inherits methods from BOTH interfaces
+class Smartphone implements Camera, Phone {
+
+    @Override
+    public void takePicture() {
+        System.out.println("Taking a picture.");
+    }
+
+    @Override
+    public void makeCall() {
+        System.out.println("Making a phone call.");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Smartphone phone = new Smartphone();
+
+        phone.takePicture();
+        phone.makeCall();
+    }
+}
+```
+
+**Output:**
+
+```text
+Taking a picture.
+Making a phone call.
+```
+
+**Key Point:** A class can implement multiple interfaces, allowing it to support different behaviors.
+
+---
+
+### Example 5: Interface Inheritance
+
+An interface can inherit from another interface using the `extends` keyword.
+
+Unlike classes, an interface can extend **multiple interfaces**.
+
+### Example: Smart Device
+
+We already created the `Camera` and `Phone` interfaces. Now, let's create a new interface called `SmartDevice` that extends both.
+
+```java
+interface Camera {
+    void takePicture();
+}
+
+interface Phone {
+    void makeCall();
+}
+
+// SmartDevice extends BOTH interfaces
 interface SmartDevice extends Camera, Phone {
     void connectToInternet();
 }
