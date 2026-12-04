@@ -30,6 +30,19 @@ OOP is built on four fundamental principles:
 
 ## 1. Interfaces Cntd.
 
+Let's recall the syntax of an interface
+
+### Syntax
+
+```java
+interface InterfaceName {
+    // constant fields: Fields declared in an interface are implicitly public, static, and final.
+    // abstract methods: Methods without a body that must be implemented by the classes that implement the interface.
+    // default methods: Methods with a body that provide a default implementation.
+    // static methods: Methods with a body that belong to the interface class itself
+}
+```
+
 ## Examples
 ### Example 1: Basic Interface
 
@@ -59,11 +72,23 @@ public class Main {
 Catfood.
 ```
 
+**Let's see if you can guess!**
+
+What type of method is `void eat();`?
+
+<details>
+<summary>Show Answer</summary>
+
+Exactly! It is an **abstract method** because it has no method body.
+
+</details>
+
+
 [▶ Visualize the Code](https://pythontutor.com/visualize.html#code=interface%20AnimalStuff%20%7B%0A%20%20%20%20void%20eat%28%29%3B%0A%7D%0A%0Aclass%20Cat%20implements%20AnimalStuff%20%7B%0A%20%20%20%20public%20void%20eat%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Catfood.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20AnimalStuff%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20cat.eat%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 ---
 
-### Example 2: Interface Constants
+### Example 2: Constant Fields
 
 Interface variables are implicitly `public static final` (constants). (Rule 6)
 
