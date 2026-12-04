@@ -171,7 +171,7 @@ Animal is sleeping.
 ### Example 4: Implementing Multiple Interfaces
 
 One important advantage of interfaces is that a Java class can implement **multiple interfaces**.
-Unlike classes, Java does not allow a class to extend multiple classes. However, it allows a class to implement multiple interfaces.
+Java doesn't let a class extend multiple classes, but it allows a class to implement multiple interfaces.
 
 ### Example: Smartphone
 
@@ -219,10 +219,9 @@ Playing music.
 
 ---
 
-## 5. Interface Inheritance
+### Example 5: Interface Inheritance
 
 An interface can inherit from another interface using the `extends` keyword.
-
 Unlike classes, an interface can extend multiple interfaces.
 
 ### Example
@@ -232,7 +231,12 @@ interface Animal {
     void eat();
 }
 
-interface Pet extends Animal {
+interface Trainable {
+    void sit();
+}
+
+// Pet extends BOTH Animal and Trainable
+interface Pet extends Animal, Trainable {
     void play();
 }
 
@@ -240,6 +244,11 @@ class Dog implements Pet {
     @Override
     public void eat() {
         System.out.println("Dog is eating.");
+    }
+
+    @Override
+    public void sit() {
+        System.out.println("Dog is sitting.");
     }
 
     @Override
@@ -251,8 +260,8 @@ class Dog implements Pet {
 public class Main {
     public static void main(String[] args) {
         Dog dog = new Dog();
-
         dog.eat();
+        dog.sit();
         dog.play();
     }
 }
@@ -262,15 +271,9 @@ public class Main {
 
 ```text
 Dog is eating.
+Dog is sitting.
 Dog is playing.
 ```
-
-### Explanation
-
-- `Animal` defines the `eat()` method.
-- `Pet` extends `Animal` and adds the `play()` method.
-- `Dog` implements `Pet`.
-- Because `Pet` inherits from `Animal`, `Dog` must implement both methods.
 
 **Important:** A class that implements a child interface must implement all inherited abstract methods unless it is declared `abstract`.
 
@@ -306,7 +309,7 @@ Both abstract classes and interfaces support abstraction, but they serve differe
 
 ---
 
-## 9. Quick Review
+## Quick Review
 
 
 **1. Can a class implement multiple interfaces?**
