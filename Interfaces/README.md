@@ -59,18 +59,12 @@ Java uses the `interface` keyword to declare an interface.
 
 ```java
 interface InterfaceName {
-    // constant fields
-    // abstract methods
-    // default methods
-    // static methods
+    // constant fields: Fields declared in an interface are implicitly public, static, and final.
+    // abstract methods: Methods without a body that must be implemented by the classes that implement the interface.
+    // default methods: Methods with a body that provide a default implementation.
+    // static methods: Methods with a body that belong to the interface class itself
 }
 ```
-* InterfaceName: The name of the interface.
-* Constant fields: Fields declared in an interface are implicitly public, static, and final.
-* Abstract methods: Methods without a body that must be implemented by the classes that implement the interface.
-* Default methods: Methods with a body that provide a default implementation.
-* Static methods: Methods with a body that belong to the interface class itself.
-
 A class uses the `implements` keyword to implement an interface.
 ---
 
@@ -390,7 +384,7 @@ Notice that we called `add()` using the class name `Calculator`. We did not need
 
 ---
 
-### Example 2: Interface Constants
+### Example 2: Constant Fields
 
 Interface variables are implicitly `public static final` (constants). (Rule 6)
 
