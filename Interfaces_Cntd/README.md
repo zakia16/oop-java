@@ -43,7 +43,8 @@ interface InterfaceName {
 }
 ```
 
-## Examples
+## Earlier Topics (Covered Previously)
+
 ### Example 1: Basic Interface (Covered in last module)
 
 ### Example 2: Constant Fields (Covered in last module)
