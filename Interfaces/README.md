@@ -56,7 +56,7 @@ interface InterfaceName {
 
 ---
 
-Key Rules of Interfaces
+### Key Rules of Interfaces
 
 Java interfaces follow several important rules:
 
