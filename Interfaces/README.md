@@ -130,6 +130,11 @@ There are some important differences between them. Let's look at the comparison 
 
 <img width="822" height="177" alt="Abstract class and interface comparison" src="https://github.com/user-attachments/assets/b6910281-7919-4bf6-93b2-c30535e3817d" />
 
+
+<img width="810" height="205" alt="image" src="https://github.com/user-attachments/assets/62956b2b-85f7-4188-8a03-bd73a3066bc8" />
+
+
+
 <details>
 <summary>More Example: Payment System</summary>
 
