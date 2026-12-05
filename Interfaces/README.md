@@ -366,11 +366,11 @@ public class Student {
         Student s2 = new Student("Sara");
         Student s3 = new Student("John");
 
-        System.out.println(s1.name);
-        System.out.println(s2.name);
-        System.out.println(s3.name);
+        System.out.println("Student 1: " + s1.name);
+        System.out.println("Student 2: " + s2.name);
+        System.out.println("Student 3: " + s3.name);
 
-        System.out.println("Total students: " + Student.studentCount);
+        System.out.println("Total students created: " + Student.studentCount);
     }
 }
 ```
@@ -378,10 +378,10 @@ public class Student {
 **Output:**
 
 ```text
-Ali
-Sara
-John
-Total students: 3
+Student 1: Ali
+Student 2: Sara
+Student 3: John
+Total students created: 3
 ```
 
 **How does it work?**
