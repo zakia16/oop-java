@@ -70,6 +70,8 @@ Java supports abstraction through two mechanisms:
 
 We will focus on abstract classes in this chapter and study **interfaces** in a later module (module 10).
 
+---
+
 
 ## 2. What Is an Abstract Class?
 
@@ -87,6 +89,20 @@ abstract class ClassName {
     // Concrete (regular) method: Has a full body and implementation
 }
 ```
+
+### Key Rules of Abstract Classes
+
+Java Abstract Classes follow several important rules:
+
+1. An abstract class must use the `abstract` keyword.
+2. An abstract class cannot be instantiated directly.
+3. An abstract class can contain constructors, fields, and regular methods.
+4. An abstract method cannot have a method body.
+5. If a class contains an abstract method, the class must also be declared `abstract`.
+6. A subclass must implement all inherited abstract methods. Otherwise, it must also be declared `abstract`.
+7. An abstract class does not have to contain **abstract methods**. It can contain only regular methods and still be declared `abstract`.
+8. An abstract class can extend another class, including another abstract class.
+   
 
 **Example:**
 
@@ -116,6 +132,7 @@ public class MainClass {
     }
 }
 ```
+---
 
 
 ## 3. Abstract Methods
@@ -147,61 +164,30 @@ Since we don't know which animal's sound to display in the parent class, we decl
 https://pythontutor.com/visualize.html#code=abstract%20class%20Animal%20%7B%0A%20%20%20%20abstract%20public%20void%20makeSound%28%29%3B%0A%7D%0A%0Aclass%20Dog%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Woof!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Cat%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Meow!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Bird%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tweet!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Animal%20dog%20%3D%20new%20Dog%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20bird%20%3D%20new%20Bird%28%29%3B%0A%0A%20%20%20%20%20%20%20%20dog.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20cat.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20bird.makeSound%28%29%3B%0A%20%20%20%20%7D%0A%7D%0A&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 
-
 ### Why Do We Need Abstract Methods?
 
-But wait! Can't we just remove the `abstract` method from our `Animal` class and keep makeSound() inside Cat? 
-Will our code still work?  
-
-[▶ Let's  try!](https://pythontutor.com/visualize.html#code=public%20abstract%20class%20Animal%20%7B%0A%20%20%20%20int%20age%3B%0A%20%20%20%20String%20name%3B%0A%7D%0A%0Apublic%20class%20Cat%20extends%20Animal%7B%20%20%20%0A%20%20%20%20//%20Regular%20method%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Cat%20meows.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20%20%20%20%20Cat%20myCat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20myCat.makeSound%28%29%3B%0A%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
-
-Yes! The code still compiles and outputs:
-
-**Output:**
-
-```text
-Cat meows.
-```
-
-However, declaring makeSound() as abstract in Animal **enforces** that every concrete subclass provides its own implementation rather than leaving it optional.  
+Declaring makeSound() as abstract in Animal **enforces** that every concrete subclass provides its own implementation rather than leaving it optional.  
 Just like an abstract class defines a shared structure, abstract methods enforce required behavior across subclasses.
 
-
-## 4. Rules of Abstract Classes
-
-Remember these important rules:
-
-1. An abstract class must use the `abstract` keyword.
-2. An abstract class cannot be instantiated directly.
-3. An abstract class can contain constructors, fields, and regular methods.
-4. An abstract method cannot have a method body.
-5. If a class contains an abstract method, the class must also be declared `abstract`.
-6. A subclass must implement all inherited abstract methods. Otherwise, it must also be declared `abstract`.
-7. An abstract class does not have to contain **abstract methods**. It can contain only regular methods and still be declared `abstract`.
-8. An abstract class can extend another class, including another abstract class.
-   
+---
 
 
-## 5. Constructors in Abstract Classes
+## 4. Constructors in Abstract Classes
 
 Abstract classes can have constructors, even though they cannot be instantiated directly.
-
 A constructor in an abstract class initializes fields that are inherited by its subclasses.
 
 **Example:**
 
 ```java
 abstract class Animal {
-
     protected String name;
-
     public Animal(String name) {
         this.name = name;
     }
 }
 
 class Dog extends Animal {
-
     public Dog(String name) {
         super(name);
     }
@@ -213,7 +199,6 @@ class Dog extends Animal {
 
 public class Main {
     public static void main(String[] args) {
-
         Dog dog = new Dog("Buddy");
         dog.display();
     }
@@ -245,9 +230,7 @@ Save the following code in a file named `Main.java`.
 ```java
 // Abstract Superclass
 abstract class Shape {
-
     protected String color;
-
     public Shape(String color) {
         this.color = color;
     }
@@ -299,7 +282,6 @@ class Rectangle extends Shape {
 public class Main {
 
     public static void main(String[] args) {
-
         // Cannot instantiate an abstract class
         // Shape s = new Shape("Red");
 
