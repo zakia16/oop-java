@@ -133,6 +133,9 @@ There are some important differences between them. Let's look at the comparison 
 
 <img width="810" height="205" alt="image" src="https://github.com/user-attachments/assets/62956b2b-85f7-4188-8a03-bd73a3066bc8" />
 
+<img width="1748" height="900" alt="image" src="https://github.com/user-attachments/assets/6366b098-1d59-423c-924e-f4834071ab04" />
+
+
 
 [▶ Visualize the Code](https://pythontutor.com/visualize.html#code=interface%20Camera%20%7B%0A%20%20%20%20void%20takePicture%28%29%3B%0A%7D%0A%0Ainterface%20Phone%20%7B%0A%20%20%20%20void%20makeCall%28%29%3B%0A%7D%0A%0Aclass%20Smartphone%20implements%20Camera,%20Phone%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20takePicture%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Taking%20a%20picture.%22%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeCall%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Making%20a%20phone%20call.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Smartphone%20phone%20%3D%20new%20Smartphone%28%29%3B%0A%0A%20%20%20%20%20%20%20%20phone.takePicture%28%29%3B%0A%20%20%20%20%20%20%20%20phone.makeCall%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
