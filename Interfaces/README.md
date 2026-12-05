@@ -74,41 +74,23 @@ Java interfaces follow several important rules:
 ## Examples
 ### Example 1: Basic Interface
 
-```java
-interface AnimalStuff {
-    void eat();
-}
+Recall the problem from Abstract Class:
 
-class Cat implements AnimalStuff {
-    @Override
-    public void eat() {
-        System.out.println("Catfood.");
-    }
-}
 
-public class Main {
-    public static void main(String[] args) {
-        AnimalStuff cat = new Cat();
-        cat.eat();
-    }
-}
-// Note:  This code works fine without @Override because @Override is optional when implementing an interface method.
-```
+Now replace the `abstract class` with `interface`
+Then change the `extends` to `implements`
+Well done! You created the Interface!!
 
-**Output:**
+[▶ Complete Solution](https://pythontutor.com/visualize.html#code=interface%20Animal%20%7B%0A%20%20%20%20abstract%20public%20void%20makeSound%28%29%3B%0A%7D%0A%0Aclass%20Dog%20implements%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Woof!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Cat%20implements%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Meow!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Bird%20implements%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tweet!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Animal%20dog%20%3D%20new%20Dog%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20bird%20%3D%20new%20Bird%28%29%3B%0A%0A%20%20%20%20%20%20%20%20dog.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20cat.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20bird.makeSound%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
-```text
-Catfood.
-```
 
 **Let's see if you can guess!**
-What type of method is `void eat();`?
+Remove the  `abstract public` from the `void makeSound();`
+Is your code still running?
 
 <details>
 <summary>Show Answer</summary>
-
-Exactly! It is an **abstract method** because it has no method body.
-
+Yes. Because Interface abstract methods are implicitly `public abstract`. 
 </details>
 
 
