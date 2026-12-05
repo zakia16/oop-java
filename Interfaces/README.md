@@ -120,6 +120,8 @@ Explanation
 - implements AnimalStuff means Cat agrees to follow the interface.
 - @Override indicates that Cat provides its implementation of the eat() method.
 
+<img width="822" height="177" alt="image" src="https://github.com/user-attachments/assets/b6910281-7919-4bf6-93b2-c30535e3817d" />
+
 
 <details>
 <summary> More Example: Payment System</summary>
