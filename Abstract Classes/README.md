@@ -134,25 +134,15 @@ public abstract void methodName();
 ```
 
 **Example:**
-Recall from the inheritance chapter we implemented this code:
+Recall the examples from our previous chapters:
 
 <img width="757" height="642" alt="image" src="https://github.com/user-attachments/assets/2104fc84-e300-47cf-896d-11e4e76e6007" />
 
+Since we don't know which animal's sound to display in the parent class, we declare makeSound() as an abstract method and let each subclass provide its own implementation.
 
-**We don't know what type of animal this is, so make it blank, and let each subclass define its own sound.**
+[▶ Let's visualize the code](
+https://pythontutor.com/visualize.html#code=abstract%20class%20Animal%20%7B%0A%20%20%20%20abstract%20public%20void%20makeSound%28%29%3B%0A%7D%0A%0Aclass%20Dog%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Woof!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Cat%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Meow!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Bird%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tweet!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Animal%20dog%20%3D%20new%20Dog%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20bird%20%3D%20new%20Bird%28%29%3B%0A%0A%20%20%20%20%20%20%20%20dog.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20cat.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20bird.makeSound%28%29%3B%0A%20%20%20%20%7D%0A%7D%0A&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
-
-```java
-abstract class Animal {
-    // Abstract method
-    public abstract void makeSound();  // Note: We don't know what type of animal this is, so we let each subclass define its own sound.
-
-    // Concrete method
-    public void sleep() {
-        System.out.println("Animal is sleeping.");
-    }
-}
-```
 
 ### Implementing Abstract Methods
 
