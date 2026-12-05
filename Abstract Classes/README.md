@@ -122,8 +122,6 @@ public class MainClass {
 
 An **abstract method** is a method declared without a body. It defines what a subclass must do, but does not specify how to do it.
 
-Abstract methods:
-
 - Use the `abstract` keyword.
 - Do not contain a method body.
 - End with a semicolon.
@@ -136,10 +134,16 @@ public abstract void methodName();
 ```
 
 **Example:**
+Recall from the inheritance chapter we implemented this code:
+
+<img width="757" height="642" alt="image" src="https://github.com/user-attachments/assets/2104fc84-e300-47cf-896d-11e4e76e6007" />
+
+
+**We don't know what type of animal this is, so make it blank, and let each subclass define its own sound.**
+
 
 ```java
 abstract class Animal {
-
     // Abstract method
     public abstract void makeSound();  // Note: We don't know what type of animal this is, so we let each subclass define its own sound.
 
