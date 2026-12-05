@@ -145,51 +145,8 @@ An interface is a good fit because it defines a common contract that different c
 
 </details>
 
-
-## Examples
-### Example 1: Basic Interface
-
-Recall the problem from Abstract Class:
-[▶ Click here to see the Code](
-https://pythontutor.com/visualize.html#code=abstract%20class%20Animal%20%7B%0A%20%20%20%20abstract%20public%20void%20makeSound%28%29%3B%0A%7D%0A%0Aclass%20Dog%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Woof!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Cat%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Meow!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Bird%20extends%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tweet!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Animal%20dog%20%3D%20new%20Dog%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20bird%20%3D%20new%20Bird%28%29%3B%0A%0A%20%20%20%20%20%20%20%20dog.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20cat.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20bird.makeSound%28%29%3B%0A%20%20%20%20%7D%0A%7D%0A&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
-
-
-Now replace the `abstract class` with `interface`
-Then change the `extends` to `implements`
-Well done! You created the Interface!!
-
-[▶ Complete Solution](https://pythontutor.com/visualize.html#code=interface%20Animal%20%7B%0A%20%20%20%20abstract%20public%20void%20makeSound%28%29%3B%0A%7D%0A%0Aclass%20Dog%20implements%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Woof!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Cat%20implements%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Meow!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20Bird%20implements%20Animal%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeSound%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tweet!%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Animal%20dog%20%3D%20new%20Dog%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20Animal%20bird%20%3D%20new%20Bird%28%29%3B%0A%0A%20%20%20%20%20%20%20%20dog.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20cat.makeSound%28%29%3B%0A%20%20%20%20%20%20%20%20bird.makeSound%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
-
-
-**Let's see if you can guess!**
-Remove the  `abstract public` from the `void makeSound();`
-Is your code still running?
-
-<details>
-<summary>Show Answer</summary>
-Yes. Because Interface abstract methods are implicitly `public abstract`. 
-</details>
-
-
-[▶ Visualize the Code](https://pythontutor.com/visualize.html#code=interface%20AnimalStuff%20%7B%0A%20%20%20%20void%20eat%28%29%3B%0A%7D%0A%0Aclass%20Cat%20implements%20AnimalStuff%20%7B%0A%20%20%20%20public%20void%20eat%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Catfood.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20AnimalStuff%20cat%20%3D%20new%20Cat%28%29%3B%0A%20%20%20%20%20%20%20%20cat.eat%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
-
-Why do we need an interface then? Aren't both the same?
-Not exactly.
-
-<img width="822" height="177" alt="image" src="https://github.com/user-attachments/assets/b6910281-7919-4bf6-93b2-c30535e3817d" />
-
-
-
-<details>
-<summary> Real-World Example: Payment System</summary>
-
-[▶ Visualize the Code](
-https://pythontutor.com/visualize.html#code=//Example%3A%20Payment%20System%0Ainterface%20Payment%20%7B%0A%20%20%20%20void%20pay%28double%20amount%29%3B%0A%7D%0A%0Aclass%20CreditCard%20implements%20Payment%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20pay%28double%20amount%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Paid%20%24%22%20%2B%20amount%20%2B%20%22%20using%20Credit%20Card.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20PayPal%20implements%20Payment%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20pay%28double%20amount%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Paid%20%24%22%20%2B%20amount%20%2B%20%22%20using%20PayPal.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20Payment%20payment1%20%3D%20new%20CreditCard%28%29%3B%0A%20%20%20%20%20%20%20%20Payment%20payment2%20%3D%20new%20PayPal%28%29%3B%0A%0A%20%20%20%20%20%20%20%20payment1.pay%28100.00%29%3B%0A%20%20%20%20%20%20%20%20payment2.pay%2850.00%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
-
-</details>
-
-
 ---
+
 
 ### Example 2: Interface with Default Method and Static Method
 
