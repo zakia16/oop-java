@@ -120,7 +120,7 @@ Why? Because interface methods without a body are implicitly `public` and `abstr
 </details>
 
 
-### So, why do we need interfaces?
+### So, What's the difference between abstract classes and interfaces?
 
 You might be thinking: If abstract classes and interfaces can both define methods that subclasses must implement, aren't they the same?
 
@@ -128,13 +128,22 @@ Not exactly!
 
 There are some important differences between them. Let's look at the comparison below.
 
+An abstract class is useful when classes are closely related and share common characteristics. It represents an "is-a" relationship. For example, a Dog is an Animal.
+
+An interface, on the other hand, defines a capability or behavior that different classes can have, even if they are not closely related. It represents a "can-do" relationship. For example, a Duck and a Car are very different, but both could have the ability to move.
+
 <img width="822" height="177" alt="Abstract class and interface comparison" src="https://github.com/user-attachments/assets/b6910281-7919-4bf6-93b2-c30535e3817d" />
 
 
+### Abstract Class vs. Interface: Inheritance
+
+Java allows a class to extend only one class (including an abstract class). However, a class can implement multiple interfaces.
+
 <img width="810" height="205" alt="image" src="https://github.com/user-attachments/assets/62956b2b-85f7-4188-8a03-bd73a3066bc8" />
 
-<img width="1748" height="900" alt="image" src="https://github.com/user-attachments/assets/6366b098-1d59-423c-924e-f4834071ab04" />
+Let's look at a code example to see the difference:
 
+<img width="1748" height="900" alt="image" src="https://github.com/user-attachments/assets/6366b098-1d59-423c-924e-f4834071ab04" />
 
 
 [▶ Visualize the Code](https://pythontutor.com/visualize.html#code=interface%20Camera%20%7B%0A%20%20%20%20void%20takePicture%28%29%3B%0A%7D%0A%0Ainterface%20Phone%20%7B%0A%20%20%20%20void%20makeCall%28%29%3B%0A%7D%0A%0Aclass%20Smartphone%20implements%20Camera,%20Phone%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20takePicture%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Taking%20a%20picture.%22%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeCall%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Making%20a%20phone%20call.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Smartphone%20phone%20%3D%20new%20Smartphone%28%29%3B%0A%0A%20%20%20%20%20%20%20%20phone.takePicture%28%29%3B%0A%20%20%20%20%20%20%20%20phone.makeCall%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
