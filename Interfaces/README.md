@@ -162,6 +162,12 @@ Here:
 * Smartphone must provide implementations for both methods.
 
 
+### Abstract Class vs. Interface: Inheritance
+
+<img width="1748" height="900" alt="image" src="https://github.com/user-attachments/assets/5b3a4247-365b-4292-9f70-0a007dd2f2ab" />
+
+
+
 
 <details>
 <summary>More Example: Payment System</summary>
