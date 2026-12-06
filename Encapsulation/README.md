@@ -117,7 +117,7 @@ public class Main {
 
 #### What Went Wrong?
 
-Imagine Bob looks at his friend's bank account and thinks:
+Imagine another **programmer** Bob looks at his friend's bank account and thinks:
 
 *"Your balance is looking a little low. Let me fix that for you!"*
 
@@ -203,6 +203,7 @@ public class Main {
 }
 ```
 > **Important:** A setter is not always necessary. Methods such as `deposit()` and `withdraw()` can provide controlled ways to modify private fields without allowing unrestricted changes.
+
 
 ### Key Components of Encapsulation
 
