@@ -167,12 +167,15 @@ In this example:
 
 Java does not allow a class to extend multiple classes (including abstract classes). However, Java allows an interface to extend multiple interfaces.
 
-<img width="1176" height="568" alt="image" src="https://github.com/user-attachments/assets/5b3a4247-365b-4292-9f70-0a007dd2f2ab" />
+<img width="1100" height="500" alt="image" src="https://github.com/user-attachments/assets/5b3a4247-365b-4292-9f70-0a007dd2f2ab" />
 
 
 Let's look at a code example to see the difference:
 
 <img width="1430" height="736" alt="image" src="https://github.com/user-attachments/assets/dbafd973-22e8-4b70-8370-cdd7c6a2e43c" />
+
+
+[▶ Visualize the Code](https://pythontutor.com/visualize.html#code=interface%20Camera%20%7B%0A%20%20%20%20void%20takePicture%28%29%3B%0A%7D%0A%0Ainterface%20Phone%20%7B%0A%20%20%20%20void%20makeCall%28%29%3B%0A%7D%0A%0A//%20An%20interface%20can%20extend%20multiple%20interfaces%0Ainterface%20SmartphoneFeatures%20extends%20Camera,%20Phone%20%7B%0A%7D%0A%0A//%20The%20class%20implements%20the%20combined%20interface%0Aclass%20Smartphone%20implements%20SmartphoneFeatures%20%7B%0A%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20takePicture%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Taking%20a%20picture.%22%29%3B%0A%20%20%20%20%7D%0A%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeCall%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Making%20a%20phone%20call.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20Smartphone%20phone%20%3D%20new%20Smartphone%28%29%3B%0A%0A%20%20%20%20%20%20%20%20phone.takePicture%28%29%3B%0A%20%20%20%20%20%20%20%20phone.makeCall%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 In this example:
 An interface (SmartphoneFeatures) can extend multiple interfaces (Camera and Phone). A class (Smartphone) can then implement the combined interface
