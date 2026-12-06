@@ -139,7 +139,7 @@ An interface, on the other hand, defines a capability or behavior that different
 
 Java allows a class to extend only one class (including an abstract class). However, a class can implement multiple interfaces.
 
-<img width="810" height="205" alt="image" src="https://github.com/user-attachments/assets/62956b2b-85f7-4188-8a03-bd73a3066bc8" />
+<img width="822" height="205" alt="image" src="https://github.com/user-attachments/assets/62956b2b-85f7-4188-8a03-bd73a3066bc8" />
 
 Let's look at a code example to see the difference:
 
