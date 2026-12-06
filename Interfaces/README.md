@@ -134,14 +134,15 @@ An abstract class is useful when classes are closely related and share common ch
 
 An interface, on the other hand, defines a capability or behavior that different classes can have, even if they are not closely related. It represents a "can-do" relationship. For example, a Duck and a Car are very different, but both could have the ability to move.
 
-<img width="822" height="177" alt="Abstract class and interface comparison" src="https://github.com/user-attachments/assets/b6910281-7919-4bf6-93b2-c30535e3817d" />
+
+<img width="1176" height="668" alt="image" src="https://github.com/user-attachments/assets/674b11f9-6576-4d18-9104-9da84541fa23" />
+
 
 
 ### Abstract Class vs. Interface: Inheritance
 
 Java allows a class to extend only one class (including an abstract class). However, a class can implement multiple interfaces.
 
-<img width="822" height="205" alt="image" src="https://github.com/user-attachments/assets/62956b2b-85f7-4188-8a03-bd73a3066bc8" />
 <img width="1176" height="668" alt="image" src="https://github.com/user-attachments/assets/a1021663-b770-447c-a4df-133197c5dd36" />
 
 
