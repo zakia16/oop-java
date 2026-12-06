@@ -128,7 +128,7 @@ Not exactly!
 
 There are some important differences between them. Let's look at the comparison below.
 
-### Abstract Class vs. Interface: Is-a and Can-do Relationships
+### 1. Abstract Class vs. Interface: Is-a and Can-do Relationships
 
 An abstract class is useful when classes are closely related and share common characteristics. It represents an "is-a" relationship. For example, a Dog is an Animal.
 
@@ -140,7 +140,7 @@ For example, a Duck and a Car are very different, but both could have the abilit
 
 
 
-### Abstract Class vs. Interface: Inheritance
+### 2. Abstract Class vs. Interface: Multiple Inheritance in Classes
 
 Java allows a class to extend only one class (including an abstract class). However, a class can implement multiple interfaces.
 
@@ -163,14 +163,19 @@ In this example:
 * Smartphone must provide implementations for both methods.
 
 
-### Abstract Class vs. Interface: Inheritance
+### 3. Abstract Class vs. Interface: Multiple Inheritance in Interfaces
+
+Java does not allow a class to extend multiple classes (including abstract classes). However, Java allows an interface to extend multiple interfaces.
 
 <img width="1748" height="900" alt="image" src="https://github.com/user-attachments/assets/5b3a4247-365b-4292-9f70-0a007dd2f2ab" />
 
 
+Let's look at a code example to see the difference:
+
 <img width="1430" height="736" alt="image" src="https://github.com/user-attachments/assets/dbafd973-22e8-4b70-8370-cdd7c6a2e43c" />
 
-
+In this example:
+An interface (SmartphoneFeatures) can extend multiple interfaces (Camera and Phone). A class (Smartphone) can then implement the combined interface
 
 
 
