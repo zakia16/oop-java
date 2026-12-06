@@ -586,8 +586,547 @@ Although both objects contain the same student information, they are two separat
 Use `==` to compare primitive values or check whether two references point to the same object. Use `.equals()` to compare object contents when the class provides an appropriate implementation.
 
 Another important part of writing maintainable Java code is following consistent naming conventions.
+
+## 3.9 Organizing Classes and Files in Java
+
+So far, we have written Java classes and created objects. In our examples, we often placed the `Student` class and the `Main` class in separate code blocks.
+
+But what happens when we build a larger program with many classes?
+
+Imagine building a **Student Management System**. It might contain:
+
+- `Student` – stores student information.
+- `Teacher` – stores teacher information.
+- `Course` – stores course information.
+- `Main` – runs the program.
+
+Should we put all these classes in one file?
+
+Java allows multiple classes in a single file, but organizing classes into separate files makes programs easier to read, maintain, and reuse.
+
+### 3.9.1 One Public Class per File
+
+In Java, a source file can contain multiple classes, but it can have **at most one public top-level class**.
+
+The filename must match the name of the public class, including capitalization.
+
+For example, if a class is named `Student`, its file must be named `Student.java`.
+
+**Student.java**
+
+```java
+public class Student {
+    String name;
+    int studentId;
+}
+```
+
+**Main.java**
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        Student student1 = new Student();
+
+        student1.name = "Alex";
+        student1.studentId = 1001;
+
+        System.out.println(student1.name);
+    }
+}
+```
+
+Here, we have two public classes, each stored in its own file.
+
+**Important rules:**
+
+- A public class must be declared in a file with the same name.
+- A Java file can contain only one public top-level class.
+- A file can contain additional non-public top-level classes.
+- Java is case-sensitive, so `Student.java` and `student.java` are different filenames.
+
+**What happens if the filename does not match?**
+
+For example, if we save the public `Student` class in `Person.java`, Java reports a compilation error.
+
+### 3.9.2 Creating Multiple Java Files
+
+Let's create a small Student Management System using separate Java files.
+
+Instead of putting everything into one file, we will create two files:
+
+```text
+StudentManagement/
+├── Student.java
+└── Main.java
+```
+
+**File 1: Student.java**
+
+```java
+public class Student {
+    String name;
+    int studentId;
+
+    public Student(String name, int studentId) {
+        this.name = name;
+        this.studentId = studentId;
+    }
+
+    public void displayInfo() {
+        System.out.println("Name: " + name);
+        System.out.println("Student ID: " + studentId);
+    }
+}
+```
+
+**File 2: Main.java**
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        Student student1 = new Student("Alex", 1001);
+        Student student2 = new Student("Sam", 1002);
+
+        student1.displayInfo();
+        student2.displayInfo();
+    }
+}
+```
+
+**Output:**
+
+```text
+Name: Alex
+Student ID: 1001
+Name: Sam
+Student ID: 1002
+```
+
+Notice that `Main.java` can create `Student` objects and call their methods even though the `Student` class is written in another file.
+
+Java compiles and uses both classes as part of the same project.
+
+**Key idea:** Each class has its own responsibility, and the classes work together to build the complete program.
+
+### 3.9.3 Understanding Project Folder Structure
+
+As programs become larger, we need a better way to organize files.
+
+For example, a Student Management System might contain several classes. We can organize these files inside a project folder.
+
+A typical Java project might look like this:
+
+```text
+StudentManagement/
+│
+├── src/
+│   ├── Main.java
+│   ├── Student.java
+│   ├── Teacher.java
+│   └── Course.java
+│
+└── out/
+```
+
+Let's understand the folders:
+
+| Folder/File | Purpose |
+|---|---|
+| `StudentManagement` | Main project folder |
+| `src` | Contains Java source code (`.java` files) |
+| `Main.java` | Contains the main method |
+| `Student.java` | Defines the Student class |
+| `Teacher.java` | Defines the Teacher class |
+| `Course.java` | Defines the Course class |
+| `out` | Stores compiled output in many IDE projects |
+
+**Important:** The `src` folder is a common convention used by Java IDEs. Java does not require every project to use a folder named `src`.
+
+When you create a Java project in IntelliJ IDEA or VS Code, you can organize your source files inside the source folder.
+
+### 3.9.4 Introduction to Packages
+
+Imagine that our Student Management System grows. We now have dozens of classes.
+
+Keeping every file directly inside the same folder can become difficult to manage.
+
+Java provides **packages** to group related classes together.
+
+A package is a way to organize related Java classes and interfaces.
+
+For example, we can organize our project like this:
+
+```text
+StudentManagement/
+│
+└── src/
+    ├── app/
+    │   └── Main.java
+    │
+    └── school/
+        ├── Student.java
+        ├── Teacher.java
+        └── Course.java
+```
+
+Here:
+
+- The `school` package contains classes related to the school.
+- The `app` package contains the main application.
+
+#### Declaring a Package
+
+To place a class inside a package, use the `package` keyword at the beginning of the Java file.
+
+**Student.java**
+
+```java
+package school;
+
+public class Student {
+    String name;
+    int studentId;
+
+    public Student(String name, int studentId) {
+        this.name = name;
+        this.studentId = studentId;
+    }
+
+    public void displayInfo() {
+        System.out.println("Name: " + name);
+        System.out.println("Student ID: " + studentId);
+    }
+}
+```
+
+The statement `package school;` tells Java that the `Student` class belongs to the `school` package.
+
+**Important package rules:**
+
+- The package declaration must be the first non-comment statement in the file.
+- Package names are conventionally written in lowercase.
+- The folder structure should match the package name.
+- Classes in the same package can use one another without an import statement.
+
+### 3.9.5 Import Statements
+
+Now, suppose our `Main` class is inside the `app` package, while the `Student` class is inside the `school` package.
+
+How can `Main` use the `Student` class?
+
+We use the `import` keyword.
+
+**Main.java**
+
+```java
+package app;
+
+// Import Student from the school package
+import school.Student;
+
+public class Main {
+    public static void main(String[] args) {
+        Student student1 = new Student("Alex", 1001);
+        student1.displayInfo();
+    }
+}
+```
+
+**Output:**
+
+```text
+Name: Alex
+Student ID: 1001
+```
+
+Let's understand the import statement:
+
+```java
+import school.Student;
+```
+
+- `school` is the package name.
+- `Student` is the class name.
+- The import statement allows us to refer to `Student` by its simple name instead of writing its full package name every time.
+
+#### Importing Multiple Classes
+
+Suppose we want to use both `Student` and `Teacher` from the `school` package.
+
+We can import them individually:
+
+```java
+import school.Student;
+import school.Teacher;
+```
+
+Or import all accessible types in the package using a wildcard (`*`):
+
+```java
+import school.*;
+```
+
+**Note:** The wildcard imports types directly inside that package. It does not automatically import classes from its subpackages.
+
+#### Using a Class Without an Import
+
+We can also use a class by writing its fully qualified name.
+
+For example:
+
+```java
+school.Student student1 =
+    new school.Student("Alex", 1001);
+```
+
+This works without an import statement, but it can make code harder to read when used repeatedly.
+
+### 3.9.6 Access Modifiers and Packages
+
+Recall from the Encapsulation chapter that Java provides access modifiers to control who can access fields, methods, and classes.
+
+Packages also affect accessibility.
+
+Consider these four access levels:
+
+| Access Modifier | Same Class | Same Package | Different Package (Subclass) | Different Package (Non-Subclass) |
+|---|---|---|---|---|
+| `private` | Yes | No | No | No |
+| Default (no modifier) | Yes | Yes | No | No |
+| `protected` | Yes | Yes | Yes* | No |
+| `public` | Yes | Yes | Yes | Yes |
+
+*Protected access in a different package is available to subclasses, subject to Java's inheritance access rules.*
+
+Let's look at a simple example.
+
+**Student.java**
+
+```java
+package school;
+
+public class Student {
+    public String name = "Alex";
+    private int studentId = 1001;
+
+    public void displayInfo() {
+        System.out.println(name);
+        System.out.println(studentId);
+    }
+}
+```
+
+**Main.java**
+
+```java
+package app;
+
+import school.Student;
+
+public class Main {
+    public static void main(String[] args) {
+        Student student1 = new Student();
+
+        // Allowed: name is public
+        System.out.println(student1.name);
+
+        // Not allowed: studentId is private
+        // System.out.println(student1.studentId);
+
+        // Allowed: displayInfo() is public
+        student1.displayInfo();
+    }
+}
+```
+
+**Output:**
+
+```text
+Alex
+Alex
+1001
+```
+
+Why?
+
+- `name` is public, so it can be accessed from another package.
+- `studentId` is private, so it can only be accessed directly inside the `Student` class.
+- `displayInfo()` is public, so the `Main` class can call it.
+
+This is another example of encapsulation: a class controls how its internal data can be accessed.
+
+**Remember:**
+
+- `private` protects members within their own class.
+- Default access (no modifier) allows access within the same package.
+- `protected` allows same-package access and certain subclass access.
+- `public` allows access wherever the class or member is otherwise accessible.
+
+### 3.9.7 Compiling and Running Multiple Java Files
+
+When a Java program contains multiple files, all required classes must be available during compilation and execution.
+
+If you are using IntelliJ IDEA or VS Code, the IDE usually handles compilation for you when you run the main class.
+
+You can also compile and run a simple project from the terminal.
+
+For example, if `Main.java` and `Student.java` are in the same folder:
+
+**Compile:**
+
+```bash
+javac Main.java Student.java
+```
+
+This generates `.class` files for the compiled classes.
+
+**Run:**
+
+```bash
+java Main
+```
+
+Notice that we use the class name `Main`, not `Main.java`, when running the program.
+
+For a project that uses packages, compile from the source directory:
+
+```bash
+javac -d out app/Main.java school/Student.java
+```
+
+Then run:
+
+```bash
+java -cp out app.Main
+```
+
+Here:
+
+- `-d out` tells Java where to place the compiled `.class` files.
+- `-cp out` tells Java where to find the compiled classes.
+- `app.Main` identifies the main class using its fully qualified name.
+
+Students do not need to memorize these commands immediately. The important idea is that Java uses the package structure to locate and organize compiled classes.
+
+## 3.10 Java Naming Conventions
+
+Another important part of writing maintainable Java code is following consistent naming conventions.
+
+Java naming conventions make programs easier to read and understand, especially when working with multiple classes and files.
+
+Here are the most common conventions:
+
+| Element | Convention | Example |
+|---|---|---|
+| Class names | PascalCase | `Student`, `BankAccount` |
+| Interface names | PascalCase | `Runnable`, `Payment` |
+| Method names | camelCase | `displayInfo()`, `calculateTotal()` |
+| Variable names | camelCase | `studentName`, `totalPrice` |
+| Constants | UPPER_SNAKE_CASE | `MAX_SIZE`, `PI` |
+| Package names | lowercase | `school`, `studentmanagement` |
+
+### Examples
+
+**Class names:**
+
+```java
+public class StudentManagement {
+}
+```
+
+Each word starts with a capital letter.
+
+**Method and variable names:**
+
+```java
+public class Student {
+    String studentName;
+
+    public void displayStudentInfo() {
+        System.out.println(studentName);
+    }
+}
+```
+
+The first word starts with a lowercase letter, and each following word starts with a capital letter.
+
+**Constants:**
+
+```java
+public class Student {
+    public static final double MAX_GPA = 4.0;
+}
+```
+
+Constants use uppercase letters with underscores between words.
+
+**Package names:**
+
+```java
+package studentmanagement;
+```
+
+Package names are conventionally lowercase.
+
+**Remember:** Java naming conventions are guidelines for writing readable code. They are not all compiler requirements.
+
+## 3.11 Chapter Summary
+
+In this chapter, we learned how Java organizes classes and objects into files and packages.
+
+| Concept | Description |
+|---|---|
+| Public class per file | A Java source file can contain at most one public top-level class. |
+| Multiple Java files | A project can contain multiple classes stored in separate `.java` files. |
+| Project structure | Organizes source files into folders. |
+| Packages | Group related classes and interfaces. |
+| `package` | Declares which package a class belongs to. |
+| `import` | Allows us to use classes from other packages by their simple names. |
+| Access modifiers | Control which classes and packages can access members. |
+| Naming conventions | Make Java code easier to read and maintain. |
+
+### Quick Review
+
+<details>
+<summary>1. Can a Java file contain more than one public class?</summary>
+
+No. A Java source file can contain at most one public top-level class.
+</details>
+
+<details>
+<summary>2. What must the filename match?</summary>
+
+The filename must match the name of the public top-level class, including capitalization.
+</details>
+
+<details>
+<summary>3. What is the purpose of a package?</summary>
+
+A package groups related classes and interfaces together.
+</details>
+
+<details>
+<summary>4. What keyword is used to access a class from another package?</summary>
+
+The `import` keyword.
+</details>
+
+<details>
+<summary>5. Can a class in another package directly access a private field?</summary>
+
+No. A private field can only be accessed directly within its declaring class.
+</details>
+
+<details>
+<summary>6. What is the difference between `Main.java` and `Main.class`?</summary>
+
+- `Main.java` contains the Java source code.
+- `Main.class` contains the compiled Java bytecode.
+</details>
+
  
-## 3.9 Java Naming Conventions
+## 3.10 Java Naming Conventions
 
 Java follows standard naming conventions to make code readable, consistent, and easier to maintain.
 
