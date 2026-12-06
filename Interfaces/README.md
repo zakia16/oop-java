@@ -136,7 +136,7 @@ An interface, on the other hand, defines a capability or behavior that different
 For example, a Duck and a Car are very different, but both could have the ability to move.
 
 
-<img width="1176" height="568" alt="image" src="https://github.com/user-attachments/assets/674b11f9-6576-4d18-9104-9da84541fa23" />
+<img width="1176" height="468" alt="image" src="https://github.com/user-attachments/assets/674b11f9-6576-4d18-9104-9da84541fa23" />
 
 
 
@@ -167,7 +167,7 @@ In this example:
 
 Java does not allow a class to extend multiple classes (including abstract classes). However, Java allows an interface to extend multiple interfaces.
 
-<img width="1748" height="568" alt="image" src="https://github.com/user-attachments/assets/5b3a4247-365b-4292-9f70-0a007dd2f2ab" />
+<img width="1176" height="568" alt="image" src="https://github.com/user-attachments/assets/5b3a4247-365b-4292-9f70-0a007dd2f2ab" />
 
 
 Let's look at a code example to see the difference:
