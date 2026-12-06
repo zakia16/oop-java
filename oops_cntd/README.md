@@ -32,9 +32,7 @@ student1.studentId = 1001;
 student1.gpa = 3.85;
 ```
 
-Notice that we need several statements to initialize one student.
-
-Imagine doing this for 100 students! That would require many extra lines of code.
+Imagine doing this for 100 students! That's a lot of extra code: 100 * 3 = 300 lines.
 
 Wouldn't it be easier if we could create an object and initialize all its fields in one step?
 
@@ -197,50 +195,6 @@ Sam
 3.2
 ```
 
-#### Java vs. Python: Constructors
-
-If you have learned Python, you may recognize the idea of initializing an object.
-
-In Python, we use the `__init__()` method:
-
-**Python:**
-
-```python
-class Student:
-    def __init__(self, name, studentId, gpa):
-        self.name = name
-        self.studentId = studentId
-        self.gpa = gpa
-
-student1 = Student("Alex", 1001, 3.85)
-```
-
-**Java:**
-
-```java
-public class Student {
-    String name;
-    int studentId;
-    double gpa;
-
-    public Student(String name, int studentId, double gpa) {
-        this.name = name;
-        this.studentId = studentId;
-        this.gpa = gpa;
-    }
-}
-
-Student student1 = new Student("Alex", 1001, 3.85);
-```
-
-| Python | Java |
-|---|---|
-| `__init__()` | Constructor with the class name |
-| `self` | `this` |
-| No `new` keyword is needed | Use `new` to create an object |
-| Parameters can have default values | Use constructor overloading to provide different initialization options |
-
-**Remember:** Python's `__init__()` initializes an object after it is created. Java constructors are part of the object creation process.
 
 ### 4.1.3 Constructor Overloading
 
@@ -928,17 +882,5 @@ A package organizes related Java classes into groups and helps structure larger 
 
 ---
 
-## Key Takeaways
-
-By completing this chapter, you should understand:
-
-- Constructors initialize objects when they are created.
-- Java supports no-argument, parameterized, and overloaded constructors.
-- The `this` keyword refers to the current object.
-- Primitive variables store values, while reference variables refer to objects.
-- Two reference variables can point to the same object.
-- `==` checks reference identity, while `.equals()` compares objects according to its implementation.
-- Java allows classes to be organized into separate files and packages.
-- The `import` statement allows us to use classes from other packages.
 
 In the next chapter, we will learn about **Encapsulation and Access Modifiers**, which help us protect an object's data and control how other classes interact with it.
