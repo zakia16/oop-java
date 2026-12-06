@@ -182,6 +182,7 @@ An interface (SmartphoneFeatures) can extend multiple interfaces (Camera and Pho
 
 
 
+
 <details>
 <summary>More Example: Payment System</summary>
 
@@ -194,6 +195,108 @@ Both payment methods should have a `pay()` method, but each one provides its own
 An interface is a good fit because it defines a common contract that different classes must follow.
 
 [▶ Visualize the Code](https://pythontutor.com/visualize.html#code=//Example%3A%20Payment%20System%0Ainterface%20Payment%20%7B%0A%20%20%20%20void%20pay%28double%20amount%29%3B%0A%7D%0A%0Aclass%20CreditCard%20implements%20Payment%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20pay%28double%20amount%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Paid%20%24%22%20%2B%20amount%20%2B%20%22%20using%20Credit%20Card.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Aclass%20PayPal%20implements%20Payment%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20pay%28double%20amount%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Paid%20%24%22%20%2B%20amount%20%2B%20%22%20using%20PayPal.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20Payment%20payment1%20%3D%20new%20CreditCard%28%29%3B%0A%20%20%20%20%20%20%20%20Payment%20payment2%20%3D%20new%20PayPal%28%29%3B%0A%0A%20%20%20%20%20%20%20%20payment1.pay%28100.00%29%3B%0A%20%20%20%20%20%20%20%20payment2.pay%2850.00%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+
+</details>
+
+---
+
+### When Should You Use Each?
+
+**Use an abstract class when:**
+- Related classes share common fields and methods.
+- You need constructors to initialize shared data.
+- You want to provide common functionality to subclasses.
+
+**Use an interface when:**
+- Different classes need to follow the same contract.
+- Classes need to support multiple behaviors.
+- You want unrelated classes to share common functionality requirements.
+
+
+---
+
+
+## Quick Review
+
+**1. What is an interface in Java?**
+
+<details>
+<summary>Show Answer</summary>
+
+An interface is a blueprint that defines methods a class agrees to implement.
+
+</details>
+
+**2. Which keyword is used to declare an interface?**
+
+<details>
+<summary>Show Answer</summary>
+
+The `interface` keyword.
+
+</details>
+
+**3. Which keyword does a class use to implement an interface?**
+
+<details>
+<summary>Show Answer</summary>
+
+The `implements` keyword.
+
+</details>
+
+**4. Can an interface be instantiated directly?**
+
+<details>
+<summary>Show Answer</summary>
+
+No. An interface cannot be instantiated directly. A class must implement it before its objects can be created.
+
+</details>
+
+
+**5. How do interfaces support polymorphism?**
+
+<details>
+<summary>Show Answer</summary>
+
+An interface reference can refer to objects of different classes that implement the same interface. Each class can provide its own implementation of the interface methods.
+
+</details>
+
+
+**6. Can a class implement multiple interfaces?**
+
+<details>
+<summary>Show Answer</summary>
+
+Yes. A Java class can implement multiple interfaces.
+
+Example:
+
+```java
+class Smartphone implements Camera, MusicPlayer {
+}
+```
+
+</details>
+
+**7. Can an interface extend another interface?**
+
+<details>
+<summary>Show Answer</summary>
+
+Yes. An interface can extend one or multiple interfaces using the `extends` keyword.
+
+</details>
+
+
+**8. What is the difference between an abstract class and an interface?**
+
+<details>
+<summary>Show Answer</summary>
+
+An abstract class can contain instance variables, constructors, and implemented methods. An interface defines a contract and supports multiple interface implementation by a class.
 
 </details>
 
@@ -566,55 +669,4 @@ public static final int DAILY_FOOD_IN_GRAMS = 350;
 
 ---
 
-
-## Quick Review
-
-**1. What is an interface in Java?**
-
-<details>
-<summary>Show Answer</summary>
-
-An interface is a blueprint that defines methods a class agrees to implement.
-
-</details>
-
-**2. Which keyword is used to declare an interface?**
-
-<details>
-<summary>Show Answer</summary>
-
-The `interface` keyword.
-
-</details>
-
-**3. Which keyword does a class use to implement an interface?**
-
-<details>
-<summary>Show Answer</summary>
-
-The `implements` keyword.
-
-</details>
-
-**4. Can an interface be instantiated directly?**
-
-<details>
-<summary>Show Answer</summary>
-
-No. An interface cannot be instantiated directly. A class must implement it before its objects can be created.
-
-</details>
-
-
-**5. How do interfaces support polymorphism?**
-
-<details>
-<summary>Show Answer</summary>
-
-An interface reference can refer to objects of different classes that implement the same interface. Each class can provide its own implementation of the interface methods.
-
-</details>
-
----
-- [Oracle Java Tutorials – Implementing an Interface](https://docs.oracle.com/javase/tutorial/java/IandI/usinginterface.html)
 
