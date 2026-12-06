@@ -128,6 +128,8 @@ Not exactly!
 
 There are some important differences between them. Let's look at the comparison below.
 
+### Abstract Class vs. Interface: Is-a and Can-do Relationships
+
 An abstract class is useful when classes are closely related and share common characteristics. It represents an "is-a" relationship. For example, a Dog is an Animal.
 
 An interface, on the other hand, defines a capability or behavior that different classes can have, even if they are not closely related. It represents a "can-do" relationship. For example, a Duck and a Car are very different, but both could have the ability to move.
