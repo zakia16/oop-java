@@ -310,7 +310,7 @@ Wouldn't it be easier if we could create the object and initialize all its field
 
 **That's exactly what constructors are for!**
 
-A **constructor** is a special block of code that runs automatically when `new` is called. It lets you initialize an object's fields in a single line.
+A **constructor** is a special member of a class that runs automatically when an object is created using the new keyword. It initializes the object's fields.
 
 ### Constructor Rules
 * Its name must match the class name.
