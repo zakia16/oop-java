@@ -47,9 +47,9 @@ interface InterfaceName {
 
 ###  Basic Interface (Covered in last module)
 
+In the module we will see: Interface with Default Method and Static Method and Interface with constant fields.
 
-
-### Example 2: Interface with Default Method and Static Method
+## 1, Interface with Default Method and Static Method
 
 A `default` method has a body and provides a default implementation that implementing classes can inherit or override.
 A `static` method belongs to the interface itself and is called using the interface name.
@@ -361,7 +361,7 @@ Notice that we called `add()` using the class name `Calculator`. We did not need
 
 ---
 
-### Example 3: Constant Fields
+## 2. Interface with Constant Fields
 
 Interface variables are implicitly `public static final` (constants). (Rule 5)
 
@@ -412,141 +412,4 @@ int DAILY_FOOD_IN_GRAMS = 350;
 public static final int DAILY_FOOD_IN_GRAMS = 350;
 ```
 **Important:** Interface constants must be initialized when declared, and their values cannot be changed afterward.
-
-
-### Example 2: Constant Fields (Covered in last module)
-
-### Example 3: Interface with Default Method and Static Method (Covered in last module)
-
-### Example 4: Implementing Multiple Interfaces
-
-Before continuing, let's look at some limitations of inheritance and how Java interfaces help address them.
-
-<p align="center">
-  <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4b315d9c-c913-4441-ae30-c8253a6316c3" />
-</p>
-
-
-One important advantage of interfaces is that a Java class can implement **multiple interfaces**.
-Java doesn't let a class extend multiple classes, but it allows a class to implement multiple interfaces.
-
-### Example: Smartphone
-
-### Example 4: Implementing Multiple Interfaces
-
-A smartphone can perform different functions, such as taking pictures and making phone calls. We can represent these behaviors using separate interfaces.
-
-```java
-interface Camera {
-    void takePicture();
-}
-
-interface Phone {
-    void makeCall();
-}
-
-class Smartphone implements Camera, Phone {
-
-    @Override
-    public void takePicture() {
-        System.out.println("Taking a picture.");
-    }
-
-    @Override
-    public void makeCall() {
-        System.out.println("Making a phone call.");
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-        Smartphone phone = new Smartphone();
-
-        phone.takePicture();
-        phone.makeCall();
-    }
-}
-```
-
-**Output:**
-
-```text
-Taking a picture.
-Making a phone call.
-```
-
-**Key Point:** A class can implement multiple interfaces, allowing it to support different behaviors.
-
----
-
-### Example 5: Interface Inheritance
-
-An interface can inherit from another interface using the `extends` keyword.
-
-Unlike classes, an interface can extend **multiple interfaces**.
-
-### Example: Smart Device
-
-We already created the `Camera` and `Phone` interfaces. Now, let's create a new interface called `SmartDevice` that extends both.
-
-```java
-interface Camera {
-    void takePicture();
-}
-
-interface Phone {
-    void makeCall();
-}
-
-// SmartDevice extends BOTH interfaces
-interface SmartDevice extends Camera, Phone {
-    void connectToInternet();
-}
-
-class Smartphone implements SmartDevice {
-
-    @Override
-    public void takePicture() {
-        System.out.println("Taking a picture.");
-    }
-
-    @Override
-    public void makeCall() {
-        System.out.println("Making a phone call.");
-    }
-
-    @Override
-    public void connectToInternet() {
-        System.out.println("Connecting to the internet.");
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-        Smartphone phone = new Smartphone();
-
-        phone.takePicture();
-        phone.makeCall();
-        phone.connectToInternet();
-    }
-}
-```
-
-**Output:**
-
-```text
-Taking a picture.
-Making a phone call.
-Connecting to the internet.
-```
-
-**How does it work?**
-
-- `SmartDevice extends Camera, Phone` → Inherits methods from both interfaces.
-- `Smartphone implements SmartDevice` → Must implement all three abstract methods, including the inherited methods.
-
-**Important:** A class that implements a child interface must implement all inherited abstract methods unless it is declared `abstract`.
-
----
-
 
