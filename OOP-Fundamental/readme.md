@@ -871,37 +871,6 @@ The fully qualified class name includes the package name followed by the class n
 
 
 
-
-
-### 3.9.7 Java Naming Conventions
-
-Java follows naming conventions to make code easier to read and understand.
-
-| Item | Naming Convention | Example |
-|---|---|---|
-| Class names | PascalCase | `Student`, `BankAccount` |
-| Method names | camelCase | `displayInfo()`, `calculateTotal()` |
-| Variable names | camelCase | `studentName`, `totalPrice` |
-| Constant names | UPPERCASE with underscores | `MAX_SIZE`, `PI` |
-| Package names | lowercase | `school`, `studentmanagement` |
-| File names | Match the public class name | `Student.java` |
-
-**Example:**
-
-```java
-public class Student {
-    private String studentName;
-    private static final int MAX_COURSES = 5;
-
-    public void displayInfo() {
-        System.out.println(studentName);
-    }
-}
-```
-
-Following these conventions helps make Java programs consistent and easier for other programmers to understand.
-
-
 ## 3.10 Java Naming Conventions
 
 Another important part of writing maintainable Java code is following consistent naming conventions.
@@ -964,7 +933,8 @@ Package names are conventionally lowercase.
 
 **Remember:** Java naming conventions are guidelines for writing readable code. They are not all compiler requirements.
 
-## 3.11 Chapter Summary
+
+## 10 Chapter Summary
 
 In this chapter, we learned how Java organizes classes and objects into files and packages.
 
@@ -978,6 +948,8 @@ In this chapter, we learned how Java organizes classes and objects into files an
 | `import` | Allows us to use classes from other packages by their simple names. |
 | Access modifiers | Control which classes and packages can access members. |
 | Naming conventions | Make Java code easier to read and maintain. |
+
+
 
 ### Quick Review
 
