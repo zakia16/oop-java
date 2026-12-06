@@ -132,7 +132,8 @@ There are some important differences between them. Let's look at the comparison 
 
 An abstract class is useful when classes are closely related and share common characteristics. It represents an "is-a" relationship. For example, a Dog is an Animal.
 
-An interface, on the other hand, defines a capability or behavior that different classes can have, even if they are not closely related. It represents a "can-do" relationship. For example, a Duck and a Car are very different, but both could have the ability to move.
+An interface, on the other hand, defines a capability or behavior that different classes can have, even if they are not closely related. It represents a "can-do" relationship.   
+For example, a Duck and a Car are very different, but both could have the ability to move.
 
 
 <img width="1176" height="668" alt="image" src="https://github.com/user-attachments/assets/674b11f9-6576-4d18-9104-9da84541fa23" />
@@ -155,7 +156,7 @@ Let's look at a code example to see the difference:
 
 [▶ Visualize the Code](https://pythontutor.com/visualize.html#code=interface%20Camera%20%7B%0A%20%20%20%20void%20takePicture%28%29%3B%0A%7D%0A%0Ainterface%20Phone%20%7B%0A%20%20%20%20void%20makeCall%28%29%3B%0A%7D%0A%0Aclass%20Smartphone%20implements%20Camera,%20Phone%20%7B%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20takePicture%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Taking%20a%20picture.%22%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20%40Override%0A%20%20%20%20public%20void%20makeCall%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Making%20a%20phone%20call.%22%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20Main%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20Smartphone%20phone%20%3D%20new%20Smartphone%28%29%3B%0A%0A%20%20%20%20%20%20%20%20phone.takePicture%28%29%3B%0A%20%20%20%20%20%20%20%20phone.makeCall%28%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
-Here:   
+In this example:
 * Camera defines the takePicture() behavior.
 * Phone defines the makeCall() behavior.
 * Smartphone implements both interfaces.
@@ -165,6 +166,10 @@ Here:
 ### Abstract Class vs. Interface: Inheritance
 
 <img width="1748" height="900" alt="image" src="https://github.com/user-attachments/assets/5b3a4247-365b-4292-9f70-0a007dd2f2ab" />
+
+
+<img width="1430" height="736" alt="image" src="https://github.com/user-attachments/assets/dbafd973-22e8-4b70-8370-cdd7c6a2e43c" />
+
 
 
 
