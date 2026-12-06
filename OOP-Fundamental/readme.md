@@ -608,9 +608,7 @@ Java allows multiple classes in a single file, but organizing classes into separ
 
 In Java, a source file can contain multiple classes, but it can have **at most one public top-level class**.
 
-The filename must match the name of the public class, including capitalization.
-
-For example, if a class is named `Student`, its file must be named `Student.java`.
+The filename must match the name of the public class because Java is case-sensitive. For example, if a class is named `Student`, its file must be named `Student.java`.
 
 **Student.java**
 
@@ -638,16 +636,12 @@ public class Main {
 
 Here, we have two public classes, each stored in its own file.
 
-**Important rules:**
-
-- A public class must be declared in a file with the same name.
-- A Java file can contain only one public top-level class.
-- A file can contain additional non-public top-level classes.
-- Java is case-sensitive, so `Student.java` and `student.java` are different filenames.
-
-**What happens if the filename does not match?**
+<details>
+<summary>**What happens if the filename does not match?**</summary>
 
 For example, if we save the public `Student` class in `Person.java`, Java reports a compilation error.
+</details>
+
 
 ### 3.9.2 Creating Multiple Java Files
 
