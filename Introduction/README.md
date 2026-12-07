@@ -155,68 +155,22 @@ void main() {
 ---
 
 
-
-## 1.3 Compiler Theory: How Java Works Under the Hood
-
-Java uses a two-step execution model: **compilation** and **JVM execution**.
-
-```text
-+--------------------+       javac       +--------------------+       JVM       +----------------------+
-|   Java Source Code |  -------------->  |    Java Bytecode   |  ------------> | Native Machine Code |
-|   HelloWorld.java  |    Compilation    |   HelloWorld.class |    Execution    |     Hardware / OS    |
-+--------------------+                   +--------------------+                 +----------------------+
-```
-
-1. **Compilation:** `javac` converts `.java` source code into `.class` bytecode.
-2. **Execution:** The JVM executes the bytecode and may use **JIT compilation** to convert frequently executed code into native machine code.
-3. **Portability:** The same bytecode can run on different operating systems with a compatible JVM.
-4. **Error Detection:** The compiler catches many errors before the program runs.
----
-
-
 ## 1.4 Transitioning from Python to Java
 
 | **Concept**                 | **Python**                     | **Java**                                                                                              |
 | --------------------------- | ------------------------------ | ----------------------------------------------------------------------------------------------------- |
-| **Typing**                  | Dynamic                        | Static                                                                                                |
+                                                                                             |
 | **Print Output**            | `print("Hello")`               | `System.out.println("Hello");`<br>`System.out.print("Hello");` // prints without moving to a new line |
 | **Input / Console Reading** | `name = input("Enter name: ")` | `Scanner scanner = new Scanner(System.in);`<br>`String name = scanner.nextLine();`                    |
 | **Code Blocks**             | Indentation                    | `{ }` curly braces                                                                                    |
 | **Statement Ending**        | New line                       | Semicolon `;` required                                                                                |
-| **Comments**                | `# Comment`                    | `// Comment`<br>`/* Block comment */`                                                                 |
-| **Documentation**           | `"""Docstring"""`              | `/** JavaDoc */`                                                                                      |
-| **Characters**              | `"a"` (String)                 | `'a'` (`char`)                                                                                        |
-| **Strings**                 | `"a"` (String)                 | `"a"` (`String`)                                                                                      |
-| **Boolean**                 | `True` / `False`               | `true` / `false`                                                                                      |
-
-### Side-by-Side Example
-
-**Python**
-
-```python
-name = "Alex"
-age = 20
-
-if age >= 18:
-    print(f"{name} is an adult.")
-```
-
-**Java**
-
-```java
-public class Comparison {
-    public static void main(String[] args) {
-        String name = "Alex";
-        int age = 20;
-
-        if (age >= 18) {
-            System.out.println(name + " is an adult.");
-        }
-    }
-}
-```
+| **Comments**                | `# Comment`                    | `// Comment`<br>`/* Block comment */`  
+| **Typing**                  | Dynamic                        | Static   |
+| **Documentation**           | `"""Docstring"""`              | `/** JavaDoc */`                                                    
 
 ---
+
+
 # 2. Variables & Primitive Data Types
 In this section, you will learn how to store, manipulate, and work with data in memory using variables and Java's built-in primitive data types.
 
