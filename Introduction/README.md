@@ -113,7 +113,7 @@ If a version number appears, your Java compiler is installed and ready to use.
    
 <img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/fe46c948-3a12-45a9-a035-6941f983bd3f" />
 
-6. Run the Program: Click the **Run Java** icon.
+7. Run the Program: Click the **Run Java** icon.
 
    **Expected output:**
 
