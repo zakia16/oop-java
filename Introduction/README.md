@@ -140,15 +140,16 @@ Let's take a closer look at what each part of the program does.
 
 ---
 
+## Misc Topics
 ## Executing Source Files Directly (No Manual `javac`)
 
 Java allows you to run source files directly without manually compiling them first. The available features depend on the Java version.
 
 | **Feature**                 | **Java Version** | **Command**                          | **Multi-File Support?**                        |
 | --------------------------- | ---------------- | ------------------------------------ | ---------------------------------------------- |
-| **Traditional Compilation** | Before Java 11   | `javac Hello.java` then `java Hello` | Manual compilation required                    |
-| **Single-File Source**      | Java 11+         | `java Hello.java`                    | Single source file only                      |
-| **Multi-File Source**       | Java 22+         | `java Hello.java`                    | Automatically compiles required source files |
+| **Traditional Compilation** | Before Java 11   | `javac HelloWorld.java` then `java HelloWorld` | Manual compilation required                    |
+| **Single-File Source**      | Java 11+         | `java HelloWorld.java`                    | Single source file only                      |
+| **Multi-File Source**       | Java 22+         | `java HelloWorld.java`                    | Automatically compiles required source files |
 
 
 ## Java 25: Compact Source Files
@@ -164,7 +165,6 @@ public class HelloWorld {
     }
 }
 ```
-
 ### Compact Source File (Java 25)
 
 ```java
@@ -174,6 +174,9 @@ void main() {
 ```
 **Note:** In our class we will use the traditional version to understand Java classes and methods rather than trying compact source files.
 ---
+
+
+
 ## 1.3 Compiler Theory: How Java Works Under the Hood
 
 Java uses a two-step execution model: **compilation** and **JVM execution**.
