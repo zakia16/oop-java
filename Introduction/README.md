@@ -96,13 +96,26 @@ If a version number appears, your Java compiler is installed and ready to use.
 
 ## Part 3: Write Your First Java Program in VS Code
 
-1. In VS Code, click File > Open Folder... (or press Ctrl + K then Ctrl + O).
-2. Create the folder: Click New folder (right below the back/forward arrows on the left), type JavaPractice, and press Enter.
-3. Select it: Make sure JavaPractice is highlighted (or appears in the Folder: text box at the bottom), then click Select folder.
-4. Create a Java file. Name the file HelloWorld.java.
+In VS Code:
+<img width="786" height="292" alt="image" src="https://github.com/user-attachments/assets/1fb48f05-4090-4ee5-976e-6345b92b7db5" />
+
+<img width="762" height="332" alt="image" src="https://github.com/user-attachments/assets/5e61efe8-d3f8-42de-aa9e-ba277ae864ab" />
+
+<img width="765" height="336" alt="image" src="https://github.com/user-attachments/assets/eb55ef52-f249-4762-89f4-ca62469dfb21" />
+
+<img width="732" height="307" alt="image" src="https://github.com/user-attachments/assets/2d13e0bf-5c9b-4b07-bcd8-432085830aa4" />
+
+<img width="771" height="275" alt="image" src="https://github.com/user-attachments/assets/1d7c41ae-c46b-456b-a56b-b9f4a0db3ae5" />
+
+<img width="615" height="340" alt="image" src="https://github.com/user-attachments/assets/bde8c07f-4005-48c8-ba66-dfa288d187b2" />
+
+3. click File > Open Folder... (or press Ctrl + K then Ctrl + O).
+4. Create the folder: Click New folder (right below the back/forward arrows on the left), type JavaPractice, and press Enter.
+5. Select it: Make sure JavaPractice is highlighted (or appears in the Folder: text box at the bottom), then click Select folder.
+6. Create a Java file. Name the file HelloWorld.java.
 <img width="942" height="555" alt="image" src="https://github.com/user-attachments/assets/10ce5d12-471e-410b-acf6-5aefbe458ab1" />
 
-6. Enter the following code and save the file (Ctrl + S).
+7. Enter the following code and save the file (Ctrl + S).
 
    ```java
    public class HelloWorld {
