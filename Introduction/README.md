@@ -25,12 +25,20 @@ If VS Code is not already installed:
 
 The Java Extension Pack adds the tools needed to write, run, and debug Java programs in VS Code.
 
-1. Open VS Code.
-2. Open the Extensions panel:
-   - **Windows:** Press `Ctrl + Shift + X`.
-   - **Mac:** Press `Cmd + Shift + X`.
-3. Search for **Extension Pack for Java**.
-4. Select the extension published by Microsoft and click **Install**.
+Open VS Code:
+
+<img width="752" height="277" alt="image" src="https://github.com/user-attachments/assets/0147e780-8851-4d4b-ab22-ac956649ea9c" />
+
+
+### Step 3: Connect Your JDK (If Prompted)
+
+After installing the extension pack, VS Code may display a **Get Started with Java Development** walkthrough.
+
+- If you installed the JDK in Part 1, VS Code should automatically detect it.
+- If you are using a computer without a JDK, follow the walkthrough:
+<img width="807" height="351" alt="image" src="https://github.com/user-attachments/assets/ef938011-1d2d-4f0c-97ef-7a71258fe956" />
+<img width="712" height="297" alt="image" src="https://github.com/user-attachments/assets/0a756b59-d463-41d3-9e48-ebb7ab2c9340" />
+
 
 ---
 
