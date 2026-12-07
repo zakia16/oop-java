@@ -100,7 +100,6 @@ If a version number appears, your Java compiler is installed and ready to use.
 3. Select it: Make sure JavaPractice is highlighted (or appears in the Folder: text box at the bottom), then click Select folder.
 4. Create a Java file.Name the file HelloWorld.java.
 <img width="942" height="555" alt="image" src="https://github.com/user-attachments/assets/10ce5d12-471e-410b-acf6-5aefbe458ab1" />
-<img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/fe46c948-3a12-45a9-a035-6941f983bd3f" />
 
 6. Enter the following code and save the file (Ctrl + S).
 
@@ -111,6 +110,8 @@ If a version number appears, your Java compiler is installed and ready to use.
        }
    }
    ```
+   
+<img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/fe46c948-3a12-45a9-a035-6941f983bd3f" />
 
 6. Run the Program: Click the **Run Java** icon.
 
