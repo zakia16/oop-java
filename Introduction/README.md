@@ -37,8 +37,9 @@ Open VS Code:
 
 After installing the extension pack, VS Code may display a **Get Started with Java Development** walkthrough.
 
-- If you installed the JDK in Part 1, VS Code should automatically detect it.
-- If you are using a computer without a JDK, follow the walkthrough:
+- If you already have a compatible JDK installed, VS Code should automatically detect it.
+- If you don't have a JDK installed, follow the walkthrough to download and configure one:
+  
 <img width="807" height="351" alt="image" src="https://github.com/user-attachments/assets/ef938011-1d2d-4f0c-97ef-7a71258fe956" />
 <img width="712" height="297" alt="image" src="https://github.com/user-attachments/assets/0a756b59-d463-41d3-9e48-ebb7ab2c9340" />
 
@@ -111,7 +112,7 @@ If a version number appears, your Java compiler is installed and ready to use.
    }
    ```
 
-4. **Run the Program:** Click the **Run Java** icon.
+5. **Run the Program:** Click the **Run Java** icon.
 
    **Expected output:**
 
