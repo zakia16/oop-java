@@ -29,8 +29,11 @@ Open VS Code:
 
 <img width="752" height="277" alt="image" src="https://github.com/user-attachments/assets/0147e780-8851-4d4b-ab22-ac956649ea9c" />
 
+---
 
-### Step 3: Connect Your JDK (If Prompted)
+## Part 2: Install the Java Development Kit (JDK)
+
+### Option A: Install Through VS Code (Recommended for Beginners)
 
 After installing the extension pack, VS Code may display a **Get Started with Java Development** walkthrough.
 
@@ -39,16 +42,6 @@ After installing the extension pack, VS Code may display a **Get Started with Ja
 <img width="807" height="351" alt="image" src="https://github.com/user-attachments/assets/ef938011-1d2d-4f0c-97ef-7a71258fe956" />
 <img width="712" height="297" alt="image" src="https://github.com/user-attachments/assets/0a756b59-d463-41d3-9e48-ebb7ab2c9340" />
 
-
----
-
-## Part 2: Install the Java Development Kit (JDK)
-
-Choose **one** of the following methods to install Java 21.
-
-### Option A: Install Through VS Code (Recommended for Beginners)
-
-Just follow step 3 from part 1 (You're done here)
 
 ### Option B: Install Through Windows Terminal
 
