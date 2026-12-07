@@ -1,8 +1,8 @@
 # 1. Getting Started with Java
 
-# Setting Up Java and VS Code 
+# Setting Up Java and VS Code for CS 1337
 
-Before writing Java programs, you need to install two components:
+Before writing Java programs, you need two components:
 
 1. **Visual Studio Code (VS Code):** A code editor used to write, run, and debug Java programs. You will also install the Java Extension Pack to add Java development support.
 2. **JDK (Java Development Kit):** Provides the tools needed to compile (`javac`) and run (`java`) Java programs.
@@ -10,6 +10,163 @@ Before writing Java programs, you need to install two components:
 Follow the instructions below to set up your development environment.
 
 ---
+
+## Part 1: Install and Set Up Visual Studio Code (VS Code)
+
+### Step 1: Install VS Code
+
+If VS Code is not already installed:
+
+1. Visit the [Visual Studio Code website](https://code.visualstudio.com/).
+2. Download the installer for your operating system.
+3. Follow the installation instructions.
+
+### Step 2: Install the Java Extension Pack
+
+The Java Extension Pack adds the tools needed to write, run, and debug Java programs in VS Code.
+
+1. Open VS Code.
+2. Open the Extensions panel:
+   - **Windows:** Press `Ctrl + Shift + X`.
+   - **Mac:** Press `Cmd + Shift + X`.
+3. Search for **Extension Pack for Java**.
+4. Select the extension published by Microsoft and click **Install**.
+
+---
+
+## Part 2: Install the Java Development Kit (JDK)
+
+Choose **one** of the following methods to install Java 21.
+
+### Option A: Install Through VS Code (Recommended for Beginners)
+
+You can install the JDK directly through the VS Code **Get Started with Java Development** walkthrough.
+
+1. Open VS Code.
+2. Open the **Get Started with Java Development** walkthrough. It may open automatically after installing the Java Extension Pack.
+3. Under **Get your runtime ready**, click **Install JDK**.
+4. Select **Java 21 (LTS)**.
+5. Click **Download**.
+6. Run the downloaded installer and keep the default settings.
+7. Once the installation is complete, restart VS Code if prompted.
+
+### Option B: Install Through Windows Terminal
+
+You can install OpenJDK 21 using Windows Package Manager (`winget`).
+
+1. Open **Command Prompt** or **PowerShell**.
+2. Run the following command:
+
+   ```bash
+   winget install Microsoft.OpenJDK.21
+   ```
+
+3. Follow any installation prompts.
+4. Once the installation is complete, close the terminal window.
+
+### Option C: Install on a Mac
+
+You can install OpenJDK 21 using Homebrew.
+
+1. Open **Terminal**.
+2. If you have Homebrew installed, run:
+
+   ```bash
+   brew install openjdk@21
+   ```
+
+3. If you do not use Homebrew, download a macOS installer from one of the following websites:
+
+   - [Adoptium (Eclipse Temurin)](https://adoptium.net/)
+   - [Microsoft Build of OpenJDK](https://learn.microsoft.com/en-us/java/openjdk/download)
+
+4. Follow the installation instructions.
+
+---
+
+## Part 3: Verify Your JDK Installation
+
+After installing Java, verify that the JDK is available.
+
+1. Open a **new** terminal window:
+   - Windows: Command Prompt or PowerShell
+   - Mac: Terminal
+2. Run the following command:
+
+   ```bash
+   javac -version
+   ```
+
+3. You should see output showing Java version 21, similar to:
+
+   ```text
+   javac 21.0.13
+   ```
+
+If a version number appears, your Java compiler is installed and ready to use.
+
+---
+
+## Part 4: Test Your Java Setup
+
+Let's create and run a simple Java program to make sure everything works.
+
+### Step 1: Create a Project Folder
+
+1. Create a new folder on your computer named `HelloJava`.
+2. Open VS Code.
+3. Select **File → Open Folder**.
+4. Choose the `HelloJava` folder.
+
+### Step 2: Create a Java File
+
+1. In VS Code, create a new file named `Hello.java`.
+2. Enter the following code:
+
+   ```java
+   public class Hello {
+       public static void main(String[] args) {
+           System.out.println("Java is ready!");
+       }
+   }
+   ```
+
+### Step 3: Run Your Program
+
+**Option A: Using the Run Button**
+
+1. Open `Hello.java`.
+2. Click the **Run** button (play icon) in the top-right corner of the editor.
+3. Check the Terminal or Output panel for the result.
+
+**Option B: Using the Terminal**
+
+1. Open the VS Code terminal (**Terminal → New Terminal**).
+2. Compile your program:
+
+   ```bash
+   javac Hello.java
+   ```
+
+3. Run your program:
+
+   ```bash
+   java Hello
+   ```
+
+### Expected Output
+
+```text
+Java is ready!
+```
+
+---
+
+## Congratulations!
+
+You have successfully installed Java, configured VS Code, and run your first Java program.
+
+**You are now ready to start programming in Java!**
 
 ## Part 1: Install the Java Development Kit (JDK)
 
