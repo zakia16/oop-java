@@ -160,7 +160,9 @@ void main() {
     IO.println("Hello World");
 }
 ```
-**Note:** In our class we will use the traditional version to understand Java classes and methods rather than trying compact source files.
+
+**Note:** In our class we will use the traditional version to understand Java Program rather than trying compact source files.
+
 ---
 
 
@@ -181,6 +183,8 @@ Java uses a two-step execution model: **compilation** and **JVM execution**.
 3. **Portability:** The same bytecode can run on different operating systems with a compatible JVM.
 4. **Error Detection:** The compiler catches many errors before the program runs.
 ---
+
+
 ## 1.4 Transitioning from Python to Java
 
 | **Concept**                 | **Python**                     | **Java**                                                                                              |
