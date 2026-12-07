@@ -127,6 +127,19 @@ Let's take a closer look at what each part of the program does.
 | `{ }`                                    | Marks the beginning and end of a code block. |
 | `;`                                      | Marks the end of a Java statement.           |
 
+
+
+## 1.4 Transitioning from Python to Java
+
+| **Concept**                 | **Python**                     | **Java**                                                                                              |
+| --------------------------- | ------------------------------ | ----------------------------------------------------------------------------------------------------- |
+                                                                                             |
+| **Print Output**            | `print("Hello")`               | `System.out.println("Hello");`<br>`System.out.print("Hello");` // prints without moving to a new line |
+| **Input / Console Reading** | `name = input("Enter name: ")` | `Scanner scanner = new Scanner(System.in);`<br>`String name = scanner.nextLine();`                    |
+| **Code Blocks**             | Indentation                    | `{ }` curly braces                                                                                    |
+| **Statement Ending**        | New line                       | Semicolon `;` required                                                                                |
+| **Comments**                | `# Comment`                    | `// Comment`<br>`/* Block comment */`  
+                                                    
 ---
 
 ## Java 25: Compact Source Files
@@ -152,21 +165,6 @@ void main() {
 
 **Note:** In our class we will use the traditional version to understand Java Program rather than trying compact source files.
 
----
-
-
-## 1.4 Transitioning from Python to Java
-
-| **Concept**                 | **Python**                     | **Java**                                                                                              |
-| --------------------------- | ------------------------------ | ----------------------------------------------------------------------------------------------------- |
-                                                                                             |
-| **Print Output**            | `print("Hello")`               | `System.out.println("Hello");`<br>`System.out.print("Hello");` // prints without moving to a new line |
-| **Input / Console Reading** | `name = input("Enter name: ")` | `Scanner scanner = new Scanner(System.in);`<br>`String name = scanner.nextLine();`                    |
-| **Code Blocks**             | Indentation                    | `{ }` curly braces                                                                                    |
-| **Statement Ending**        | New line                       | Semicolon `;` required                                                                                |
-| **Comments**                | `# Comment`                    | `// Comment`<br>`/* Block comment */`  
-| **Typing**                  | Dynamic                        | Static   |
-| **Documentation**           | `"""Docstring"""`              | `/** JavaDoc */`                                                    
 
 ---
 
@@ -358,15 +356,6 @@ System.out.println(x); // 5
 ```java
 int result = (10 + 5) * 2;
 ```
-
----
-
-
-## Next Steps
-
-* [Java Tutorials](https://dev.java/learn/)
-* [Java Language Basics](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html)
-
 
 ---
 
