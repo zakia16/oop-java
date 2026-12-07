@@ -85,7 +85,7 @@ After installing Java, verify that the JDK is available.
 2. Run the following command:
 
    ```bash
-   javac -version
+   java -version
    ```
 <img width="582" height="166" alt="image" src="https://github.com/user-attachments/assets/65f2ce05-fff5-49f7-b1d2-f45593d8ae33" />
 
@@ -99,7 +99,7 @@ If a version number appears, your Java compiler is installed and ready to use.
 1. In VS Code, click File > Open Folder... (or press Ctrl + K then Ctrl + O).
 2. Create the folder: Click New folder (right below the back/forward arrows on the left), type JavaPractice, and press Enter.
 3. Select it: Make sure JavaPractice is highlighted (or appears in the Folder: text box at the bottom), then click Select folder.
-4. Create a Java file.Name the file HelloWorld.java.
+4. Create a Java file. Name the file HelloWorld.java.
 <img width="942" height="555" alt="image" src="https://github.com/user-attachments/assets/10ce5d12-471e-410b-acf6-5aefbe458ab1" />
 
 6. Enter the following code and save the file (Ctrl + S).
