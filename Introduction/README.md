@@ -1,140 +1,3 @@
-1. Getting Started with Java
-Setting Up Java and VS Code
-
-Before writing Java programs, you need two things:
-
-Visual Studio Code (VS Code): A code editor used to write, run, and debug Java programs. You will also install the Java Extension Pack to add Java development support.
-JDK (Java Development Kit): Provides the tools needed to compile (javac) and run (java) Java programs.
-
-Follow the instructions below to set up your Java development environment.
-
-Part 1: Install and Set Up Visual Studio Code (VS Code)
-Step 1: Install VS Code
-
-If VS Code is not already installed:
-
-Visit the Visual Studio Code website.
-Download the installer for your operating system.
-Follow the installation instructions.
-Step 2: Install the Java Extension Pack
-
-The Java Extension Pack provides the tools needed to write, run, and debug Java programs in VS Code.
-
-Open VS Code.
-Click the Extensions icon in the Activity Bar on the left.
-Search for Extension Pack for Java.
-Select the extension published by Microsoft and click Install.
-
-[Insert VS Code screenshot here]
-
-Part 2: Install the Java Development Kit (JDK)
-
-You need a JDK to compile and run Java programs. Choose one of the following methods to install JDK 21.
-
-Option A: Install Through VS Code (Recommended for Beginners)
-
-After installing the Java Extension Pack, VS Code may display a Get Started with Java Development walkthrough.
-
-If you already have a compatible JDK installed, VS Code should automatically detect it.
-If you don't have a JDK installed, follow the walkthrough to download and configure one.
-
-[Insert walkthrough screenshots here]
-
-Option B: Install Through Windows Terminal
-
-You can install OpenJDK 21 using Windows Package Manager (winget).
-
-Open Command Prompt or PowerShell.
-Run the following command:
-bash
-winget install Microsoft.OpenJDK.21
-
-
-[Insert Windows Terminal screenshot here]
-
-Follow any installation prompts. Once the installation is complete, close the terminal window.
-Option C: Install on macOS
-
-You can install OpenJDK 21 using Homebrew.
-
-Open Terminal.
-If you have Homebrew installed, run:
-bash
-brew install openjdk@21
-
-If you don't use Homebrew, download a macOS installer from one of the following websites:
-Adoptium (Eclipse Temurin)
-Microsoft Build of OpenJDK
-Follow the installation instructions. Depending on your installation method, you may need to complete additional setup steps.
-Verify Your JDK Installation
-
-After installing Java, verify that the JDK is available.
-
-Open a new terminal window (Command Prompt, PowerShell, or Terminal).
-Run the following commands:
-bash
-java -version
-javac -version
-
-
-[Insert verification screenshot here]
-
-If both commands display version information and the JDK version is 21, your Java installation is ready to use.
-
-Part 3: Write Your First Java Program in VS Code
-
-Now that VS Code and the JDK are installed, let's create and run your first Java program!
-
-Step 1: Open a Folder
-In VS Code, click File > Open Folder... (or press Ctrl + K, then Ctrl + O on Windows/Linux).
-Click New Folder, type JavaPractice, and press Enter.
-Select the JavaPractice folder and click Select Folder.
-
-[Insert folder creation screenshots here]
-
-Step 2: Create a Java File
-In the Explorer panel, right-click the JavaPractice folder.
-Select New File.
-Name the file HelloWorld.java.
-Step 3: Write Your First Java Program
-
-Enter the following code into HelloWorld.java:
-
-java
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello World");
-    }
-}
-
-
-Save the file by pressing Ctrl + S (or Cmd + S on macOS).
-
-[Insert code screenshot here]
-
-Step 4: Run Your Program
-
-Click the Run Java button above the main method.
-
-Expected output:
-
-text
-Hello World
-
-
-Congratulations! You have successfully written and run your first Java program.
-
-Understanding the Code
-
-Let's take a closer look at what each part of the program does.
-
-Code	Meaning
-public class HelloWorld	Defines a class named HelloWorld. The filename must match the public class name (HelloWorld.java).
-public static void main(String[] args)	The entry point of the program. Java starts executing the program from this method.
-System.out.println("Hello World");	Prints the text Hello World to the console.
-{ }	Marks the beginning and end of a code block.
-;	Marks the end of a Java statement.
-
 # 1. Getting Started with Java
 
 # Setting Up Java and VS Code 
@@ -167,6 +30,7 @@ Open VS Code:
 <img width="752" height="277" alt="image" src="https://github.com/user-attachments/assets/0147e780-8851-4d4b-ab22-ac956649ea9c" />
 
 ---
+
 
 ## Part 2: Install the Java Development Kit (JDK)
 
@@ -227,10 +91,10 @@ After installing Java, verify that the JDK is available.
 
 If a version number appears, your Java compiler is installed and ready to use.
 
-
 ---
 
-## Now let's start Coding in VS Code
+
+## Part 3: Write Your First Java Program in VS Code
 
 1. In VS Code, click File > Open Folder... (or press Ctrl + K then Ctrl + O).
 2. Create the folder: Click New folder (right below the back/forward arrows on the left), type JavaPractice, and press Enter.
@@ -260,7 +124,11 @@ If a version number appears, your Java compiler is installed and ready to use.
 
 ---
 
+Congratulations! You have successfully written and run your first Java program.
+
 ### Understanding the Code
+
+Let's take a closer look at what each part of the program does.
 
 | Code                                     | Meaning                                      |
 | ---------------------------------------- | -------------------------------------------- |
