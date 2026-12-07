@@ -58,7 +58,7 @@ You can install OpenJDK 21 using Windows Package Manager (`winget`).
 
 3. Follow any installation prompts. Once the installation is complete, close the terminal window.
 
-### Option C: Personal Mac
+### Option C: MacOS
 
 You can install OpenJDK 21 using Homebrew.
 
@@ -98,11 +98,11 @@ If a version number appears, your Java compiler is installed and ready to use.
 1. In VS Code, click File > Open Folder... (or press Ctrl + K then Ctrl + O).
 2. Create the folder: Click New folder (right below the back/forward arrows on the left), type JavaPractice, and press Enter.
 3. Select it: Make sure JavaPractice is highlighted (or appears in the Folder: text box at the bottom), then click Select folder.
-4. Create a Java file.
+4. Create a Java file.Name the file HelloWorld.java.
 <img width="942" height="555" alt="image" src="https://github.com/user-attachments/assets/10ce5d12-471e-410b-acf6-5aefbe458ab1" />
 <img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/fe46c948-3a12-45a9-a035-6941f983bd3f" />
 
-6. Add Your Code:
+6. Enter the following code and save the file (Ctrl + S).
 
    ```java
    public class HelloWorld {
