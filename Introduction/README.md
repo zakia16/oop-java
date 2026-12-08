@@ -142,24 +142,21 @@ Let's take a closer look at what each part of the program does.
 
 ---
 
+
 ## 1.3 Transitioning from Python to Java
 
 If you have programmed in Python before, you will notice some differences when working with Java.
 
 The following table compares some common programming concepts.
+| **Concept**            | **Python**               | **Java**                              |
+|------------------------|--------------------------|---------------------------------------|
+| Print Output           | `print("Hello")`         | `System.out.println("Hello");`        |
+| Print Without New Line | `print("Hello", end="")` | `System.out.print("Hello");`          |
+| Code Blocks            | Indentation              | Curly braces `{ }`                    |
+| Statement Ending       | New line                 | Semicolon `;`                         |
+| Single-Line Comments   | `# Comment`              | `// Comment`                          |
+| Multiline Comments     | `''' Comment '''`        | `/* Comment */`                       |
 
-| Concept | Python | Java |
-|---|---|---|
-| Print Output | `print("Hello")` | `System.out.println("Hello");` |
-| Print Without New Line | `print("Hello", end="")` | `System.out.print("Hello");` |
-| Code Blocks | Indentation | `{ }` curly braces |
-| Statement Ending | New line | Semicolon `;` required |
-| Comments | `# Comment` | `// Comment`<br>`/* Block comment */` |
-
-**Important differences:**
-
-- Python uses indentation to organize code blocks. Java uses curly braces `{ }`.
-- Java statements generally end with a semicolon (`;`).
 
 ---
 
