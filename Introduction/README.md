@@ -205,13 +205,6 @@ In Java, every variable must have a explicit **data type** and a **name**. You c
 <img width="472" height="232" alt="image" src="https://github.com/user-attachments/assets/5877bd5d-7b1a-4a56-bc21-c345504f035c" />
 
 
-**Important points:**
-
-- Java requires an explicit data type when declaring a variable (unless using local variable type inference with `var`).
-- The assigned value must be compatible with the declared data type.
-- A local variable must be initialized before it can be used.
-- Assigning a new value replaces the previous value.
-
 ---
 
 ## 2.2 Java Primitive Data Types
