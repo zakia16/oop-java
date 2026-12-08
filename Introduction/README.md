@@ -198,6 +198,15 @@ Java provides **8 primitive data types**.
 
 <img width="1137" height="555" alt="image" src="https://github.com/user-attachments/assets/29a7c99e-2c86-4f22-8190-2218e9a61b5b" />
 
+Declaration, Initialization, Assignment
+Java requiresexplicit datatypes?
+Java
+•Declarationdefinesdatatype.
+• Initializationdefinesfirstvalue.
+•Without initialization, variable access
+causeserror.
+•Assignmentusingequalsign(=)
+→ Overridesanypreviousvalue
 
 ---
 ### `char` vs. `String`
@@ -296,63 +305,6 @@ Follow these rules when naming Java variables:
 
 **Summary:** Primitive types store basic values, `var` reduces repetitive type declarations, and meaningful variable names make Java code easier to read and maintain.
 
----
-# 3. Operators & Arithmetic Expressions
-
-In this section, you will learn how to perform calculations, compare values, and work with conditions using Java operators. Operators are symbols that perform operations on variables and values. **Operator precedence** determines the order in which operations are evaluated.
-
----
-
-## 1. Operator Overview
-
-| Operator Type | Category | Operators | Example | Result |
-|:---|:---|:---|:---|:---|
-| **Unary** | Postfix | `x++` `x--` | `x = 5; y = x++` | `y = 5, x = 6` |
-| | Prefix | `++x` `--x` `+x` `-x` `~` `!` | `x = 5; y = ++x` | `y = 6, x = 6` |
-| **Arithmetic** | Multiplicative | `*` `/` `%` | `10 * 3`, `10 / 3`, `10 % 3` | `30`, `3`, `1` |
-| | Additive | `+` `-` | `10 + 3`, `10 - 3` | `13`, `7` |
-| **Shift** | Shift | `<<` `>>` `>>>` | `8 << 1` | `16` |
-| **Relational** | Comparison | `<` `>` `<=` `>=` `instanceof` | `10 >= 10` | `true` |
-| | Equality | `==` `!=` | `10 == 10`, `10 != 5` | `true`, `true` |
-| **Bitwise** | AND | `&` | `5 & 3` | `1` |
-| | Exclusive OR | `^` | `5 ^ 3` | `6` |
-| | Inclusive OR | `\|` | `5 \| 3` | `7` |
-| **Logical** | AND | `&&` | `true && false` | `false` |
-| | OR | `\|\|` | `true \|\| false` | `true` |
-| | NOT | `!` | `!true` | `false` |
-| **Ternary** | Conditional | `? :` | `(10 > 5) ? 10 : 5` | `10` |
-| **Assignment** | Assignment | `=` `+=` `-=` `*=` `/=` `%=` | `x = 10; x += 5` | `15` |
-| | Bitwise / Shift | `&=` `^=` `\|=` `<<=` `>>=` `>>>=` | `x = 5; x <<= 1` | `10` |
-
-**Notes:**
-- When both values are integers, `/` performs **integer division**.
-
-| **Example** | **Result** |
-| ----------- | ---------- |
-| `5 / 2`     | `2`        |
-| `5.0 / 2`   | `2.5`      |
-
-- `=` assigns a value; `==` compares values.
-- `++x` increments before using the value; `x++` increments after using it.
-```java
-int x = 5;
-
-x++;
-System.out.println(x); // 6
-
-x--;
-System.out.println(x); // 5
-```
-
-- Higher-precedence operators are generally evaluated before lower-precedence operators.
-
-- Use parentheses when you want to clearly control or communicate the order of operations.
-
-```java
-int result = (10 + 5) * 2;
-```
-
----
 
 **Happy coding!**
 
