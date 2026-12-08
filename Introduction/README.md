@@ -196,17 +196,7 @@ Java provides **8 primitive data types**, divided into four main categories.
 
 <img width="1137" height="542" alt="image" src="https://github.com/user-attachments/assets/270b1a3f-ae93-40b8-8a88-d885825bad12" />
 
-
-| **Category**   | **Type**  | **Size**      | **Usage / Range**                                                     |
-| -------------- | --------- | ------------- | --------------------------------------------------------------------- |
-| **Integers**   | `byte`    | 1 byte        | Small integers (-128 to 127)                                          |
-|                | `short`   | 2 bytes       | Integers (-32,768 to 32,767)                                          |
-|                | `int`     | 4 bytes       | Standard integers; common default choice                              |
-|                | `long`    | 8 bytes       | Large integers; use `L` suffix, e.g., `10000000000L`                  |
-| **Decimals**   | `float`   | 4 bytes       | Single-precision floating-point numbers; use `f` suffix               |
-|                | `double`  | 8 bytes       | Double-precision floating-point numbers; default for decimal literals |
-| **Characters** | `char`    | 2 bytes       | A single UTF-16 code unit, e.g., `'A'`                                |
-| **Booleans**   | `boolean` | JVM-dependent | Logical values: `true` or `false`                                     |
+<img width="1596" height="985" alt="image" src="https://github.com/user-attachments/assets/ed0b7f51-9dc9-4c49-8d9b-03f922b14d2f" />
 
 ---
 ### `char` vs. `String`
