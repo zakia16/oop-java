@@ -78,6 +78,10 @@ public class MyClass {
     // Methods  - define object behavior
 }
 ```
+- public is an access modifier that defines the visibility of a class.
+- public means other classes in the Java project can access and use the class (for example, create objects or call its methods).
+We will discuss other access modifiers later in the course.
+  
 <img width="1202" height="782" alt="image" src="https://github.com/user-attachments/assets/954032b6-9580-40c1-b2ad-aeac4b0877e1" />
 
 The **class body** (the code between the curly braces `{ }`) contains the members that define the class:
