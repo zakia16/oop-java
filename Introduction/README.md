@@ -212,6 +212,8 @@ Java provides **8 primitive data types**. Each type stores a particular kind of 
 
 <img width="1137" height="555" alt="Java Data Types Overview" src="https://github.com/user-attachments/assets/29a7c99e-2c86-4f22-8190-2218e9a61b5b" />
 
+<sub>Adapted from Dr. Robin Laidig's lecture materials on Java Data Types.</sub>
+
 ### `char` vs. `String`
 
 Although both are used to represent text, `char` and `String` are different.
