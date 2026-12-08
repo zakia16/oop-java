@@ -200,7 +200,7 @@ A **variable** is a named location in memory used to store data.
 
 In Java, every variable must have a explicit **data type** and a **name**. You can also assign an initial value when declaring it.
 
-<img width="1042" height="471" alt="image" src="https://github.com/user-attachments/assets/f8f2b8ae-0a45-4c1e-969b-f48e142e0337" />
+<img width="900" height="430" alt="image" src="https://github.com/user-attachments/assets/f8f2b8ae-0a45-4c1e-969b-f48e142e0337" />
 
 <img width="472" height="232" alt="image" src="https://github.com/user-attachments/assets/5877bd5d-7b1a-4a56-bc21-c345504f035c" />
 
