@@ -58,7 +58,8 @@ You can install OpenJDK 21 using Windows Package Manager (`winget`).
 winget install Microsoft.OpenJDK.21
 ```
 
-<img width="842" height="147" alt="Install OpenJDK using winget" src="https://github.com/user-attachments/assets/a264a7fb-bb66-4f08-ba19-36c01af8f828" />
+<img width="785" height="137" alt="image" src="https://github.com/user-attachments/assets/1a946218-7f08-4956-b9c3-f1415d4e7cf1" />
+
 
 3. Follow any installation prompts.
 4. Once the installation is complete, close the terminal window.
