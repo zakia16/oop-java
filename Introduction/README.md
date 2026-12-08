@@ -152,14 +152,12 @@ The following table compares some common programming concepts.
 |---|---|---|
 | Print Output | `print("Hello")` | `System.out.println("Hello");` |
 | Print Without New Line | `print("Hello", end="")` | `System.out.print("Hello");` |
-| Input / Console Reading | `name = input("Enter name: ")` | `Scanner scanner = new Scanner(System.in);`<br>`String name = scanner.nextLine();` |
 | Code Blocks | Indentation | `{ }` curly braces |
 | Statement Ending | New line | Semicolon `;` required |
 | Comments | `# Comment` | `// Comment`<br>`/* Block comment */` |
 
 **Important differences:**
 
-- Python automatically determines a variable's type when a value is assigned. Java generally requires you to declare the data type.
 - Python uses indentation to organize code blocks. Java uses curly braces `{ }`.
 - Java statements generally end with a semicolon (`;`).
 
@@ -191,6 +189,7 @@ void main() {
 
 ---
 
+
 # 2. Variables and Primitive Data Types
 
 In this section, you will learn how to store, manipulate, and work with data in memory using variables and Java's built-in primitive data types.
@@ -211,38 +210,6 @@ In Java, every variable must have a declared **data type** and a **name**. You c
 - A local variable must be initialized before it can be used.
 - Assigning a new value replaces the previous value.
 
-### Example: Changing a Variable's Value
-
-```java
-public class VariableDemo {
-    public static void main(String[] args) {
-
-        int studentId = 81434567;
-        float gpa = 3.77f;
-        String name = "Alex";
-
-        System.out.println("Name: " + name);
-        System.out.println("Student ID: " + studentId);
-        System.out.println("GPA: " + gpa);
-
-        // Update the GPA
-        gpa = 3.90f;
-
-        System.out.println("Updated GPA: " + gpa);
-    }
-}
-```
-
-**Expected Output:**
-
-```text
-Name: Alex
-Student ID: 81434567
-GPA: 3.77
-Updated GPA: 3.9
-```
-
-Notice that when we assign `3.90f` to `gpa`, its previous value (`3.77`) is replaced.
 
 ---
 
