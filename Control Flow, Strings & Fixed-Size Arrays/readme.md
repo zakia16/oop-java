@@ -37,6 +37,14 @@ Java uses a two-step execution model: **compilation** and **JVM execution**.
 | **Boolean**                 | `True` / `False`               | `true` / `false`                                                                                      |
 ---
 
+
+
+# 3. Operators & Arithmetic Expressions
+
+In this section, you will learn how to perform calculations, compare values, and work with conditions using Java operators. Operators are symbols that perform operations on variables and values. **Operator precedence** determines the order in which operations are evaluated.
+
+---
+
 ## 1. Operator Overview
 
 | Operator Type | Category | Operators | Example | Result |
