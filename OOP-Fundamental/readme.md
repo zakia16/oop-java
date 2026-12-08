@@ -73,9 +73,9 @@ A **class declaration** defines a class and specifies its structure. In Java, a 
 
 ```java
 public class MyClass {
-    // Fields
-    // Constructors
-    // Methods
+    // Fields (instance variables) - store object data
+    // Constructors  - initialize objects
+    // Methods  - define object behavior
 }
 ```
 <img width="1202" height="782" alt="image" src="https://github.com/user-attachments/assets/954032b6-9580-40c1-b2ad-aeac4b0877e1" />
