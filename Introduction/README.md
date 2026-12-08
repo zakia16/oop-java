@@ -191,12 +191,13 @@ int myInt = "hello"; // The IDE/compiler will not let you compile this code
 
 ## 2.2 Java Primitive Data Types
 
-Java provides **8 primitive data types**, divided into four main categories.
+Java provides **8 primitive data types**.
 
 
 <img width="1137" height="542" alt="image" src="https://github.com/user-attachments/assets/270b1a3f-ae93-40b8-8a88-d885825bad12" />
 
-<img width="1596" height="985" alt="image" src="https://github.com/user-attachments/assets/ed0b7f51-9dc9-4c49-8d9b-03f922b14d2f" />
+<img width="1137" height="555" alt="image" src="https://github.com/user-attachments/assets/29a7c99e-2c86-4f22-8190-2218e9a61b5b" />
+
 
 ---
 ### `char` vs. `String`
