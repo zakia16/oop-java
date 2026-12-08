@@ -193,6 +193,10 @@ int myInt = "hello"; // The IDE/compiler will not let you compile this code
 
 Java provides **8 primitive data types**, divided into four main categories.
 
+
+<img width="1137" height="542" alt="image" src="https://github.com/user-attachments/assets/270b1a3f-ae93-40b8-8a88-d885825bad12" />
+
+
 | **Category**   | **Type**  | **Size**      | **Usage / Range**                                                     |
 | -------------- | --------- | ------------- | --------------------------------------------------------------------- |
 | **Integers**   | `byte`    | 1 byte        | Small integers (-128 to 127)                                          |
