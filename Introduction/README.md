@@ -198,9 +198,11 @@ In this section, you will learn how to store, manipulate, and work with data in 
 
 A **variable** is a named location in memory used to store data.
 
-In Java, every variable must have a declared **data type** and a **name**. You can also assign an initial value when declaring it.
+In Java, every variable must have a explicit **data type** and a **name**. You can also assign an initial value when declaring it.
 
 <img width="1042" height="471" alt="image" src="https://github.com/user-attachments/assets/f8f2b8ae-0a45-4c1e-969b-f48e142e0337" />
+
+<img width="472" height="232" alt="image" src="https://github.com/user-attachments/assets/5877bd5d-7b1a-4a56-bc21-c345504f035c" />
 
 
 **Important points:**
@@ -209,7 +211,6 @@ In Java, every variable must have a declared **data type** and a **name**. You c
 - The assigned value must be compatible with the declared data type.
 - A local variable must be initialized before it can be used.
 - Assigning a new value replaces the previous value.
-
 
 ---
 
@@ -233,7 +234,6 @@ char letter = 'A';
 String name = "Alex";
 ```
 
-**Remember:** `String` is not one of Java's eight primitive data types. It is a class provided by Java.
 
 ---
 
@@ -310,6 +310,7 @@ public class VarDemo {
 
 ---
 
+
 ## 2.5 Naming Conventions and Rules
 
 Follow these rules when naming Java variables:
@@ -321,7 +322,6 @@ Follow these rules when naming Java variables:
 - **Case-sensitive:** `score`, `Score`, and `SCORE` are different identifiers.
 - **Meaningful names:** Prefer `studentCount` over unclear names such as `x`.
 
-**Summary:** Primitive types store basic values, `var` reduces repetitive type declarations, and meaningful variable names make Java code easier to read and maintain.
 
 
 ---
