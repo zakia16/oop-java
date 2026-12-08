@@ -1,6 +1,6 @@
 # 1. Getting Started with Java
 
-This chapter introduces Java programming and helps you set up your development environment. You will learn how to write and run your first Java program, understand variables and primitive data types, and perform calculations using Java operators.
+This chapter introduces Java programming and helps you set up your development environment. You will learn how to write and run your first Java program and understand variables and primitive data types.
 
 ## 1.1 Setting Up Java and VS Code
 
