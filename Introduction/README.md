@@ -103,7 +103,8 @@ java -version
 javac -version
 ```
 
-<img width="582" height="166" alt="Verify Java installation" src="https://github.com/user-attachments/assets/65f2ce05-fff5-49f7-b1d2-f45593d8ae33" />
+<img width="542" height="151" alt="image" src="https://github.com/user-attachments/assets/d5df7232-d4f2-41ad-8178-35b877a61748" />
+
 
 If both commands display a version number, your Java installation is ready to use.
 
