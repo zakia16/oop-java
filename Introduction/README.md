@@ -222,11 +222,6 @@ Although both are used to represent text, `char` and `String` are different.
 - **`char`:** A primitive type that stores one character using single quotes.
 - **`String`:** A reference type that stores a sequence of characters using double quotes.
 
-```java
-char letter = 'A';
-String name = "Alex";
-```
-
 
 ---
 
