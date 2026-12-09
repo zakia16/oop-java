@@ -27,28 +27,33 @@ In this section, you will learn how to perform calculations, compare values, and
 
 ---
 
-## 1. Operator Overview
+## 1. ## Java Operators
 
-| Operator Type | Category | Operators | Example | Result |
+Java provides different types of operators to perform calculations, compare values, evaluate conditions, and assign values to variables.
+
+### Operator Reference
+
+| **Operator Type** | **Category** | **Operators** | **Example** | **Result** |
 |:---|:---|:---|:---|:---|
-| **Unary** | Postfix | `x++` `x--` | `x = 5; y = x++` | `y = 5, x = 6` |
-| | Prefix | `++x` `--x` `+x` `-x` `~` `!` | `x = 5; y = ++x` | `y = 6, x = 6` |
-| **Arithmetic** | Multiplicative | `*` `/` `%` | `10 * 3`, `10 / 3`, `10 % 3` | `30`, `3`, `1` |
-| | Additive | `+` `-` | `10 + 3`, `10 - 3` | `13`, `7` |
-| **Shift** | Shift | `<<` `>>` `>>>` | `8 << 1` | `16` |
+| **Unary** | Postfix | `x++` `x--` | `x = 5;`<br>`y = x++;` | `y = 5, x = 6` |
+| | Prefix | `++x` `--x` `+x` `-x` `~` `!` | `x = 5;`<br>`y = ++x;` | `y = 6, x = 6` |
+| **Arithmetic** | Multiplicative | `*` `/` `%` | `10 * 3`<br>`10 / 3`<br>`10 % 3` | `30`<br>`3`<br>`1` |
+| | Additive | `+` `-` | `10 + 3`<br>`10 - 3` | `13`<br>`7` |
+| **Shift** | Bit Shift | `<<` `>>` `>>>` | `8 << 1` | `16` |
 | **Relational** | Comparison | `<` `>` `<=` `>=` `instanceof` | `10 >= 10` | `true` |
-| | Equality | `==` `!=` | `10 == 10`, `10 != 5` | `true`, `true` |
+| | Equality | `==` `!=` | `10 == 10`<br>`10 != 5` | `true`<br>`true` |
 | **Bitwise** | AND | `&` | `5 & 3` | `1` |
-| | Exclusive OR | `^` | `5 ^ 3` | `6` |
+| | Exclusive OR (XOR) | `^` | `5 ^ 3` | `6` |
 | | Inclusive OR | `\|` | `5 \| 3` | `7` |
 | **Logical** | AND | `&&` | `true && false` | `false` |
 | | OR | `\|\|` | `true \|\| false` | `true` |
 | | NOT | `!` | `!true` | `false` |
 | **Ternary** | Conditional | `? :` | `(10 > 5) ? 10 : 5` | `10` |
-| **Assignment** | Assignment | `=` `+=` `-=` `*=` `/=` `%=` | `x = 10; x += 5` | `15` |
-| | Bitwise / Shift | `&=` `^=` `\|=` `<<=` `>>=` `>>>=` | `x = 5; x <<= 1` | `10` |
+| **Assignment** | Simple / Compound | `=` `+=` `-=` `*=` `/=` `%=` | `x = 10;`<br>`x += 5;` | `x = 15` |
+| | Bitwise / Shift | `&=` `^=` `\|=` `<<=` `>>=` `>>>=` | `x = 5;`<br>`x <<= 1;` | `x = 10` |
 
-**Notes:**
+
+### Remember
 - When both values are integers, `/` performs **integer division**.
 
 | **Example** | **Result** |
@@ -56,20 +61,11 @@ In this section, you will learn how to perform calculations, compare values, and
 | `5 / 2`     | `2`        |
 | `5.0 / 2`   | `2.5`      |
 
-- `=` assigns a value; `==` compares values.
-- `++x` increments before using the value; `x++` increments after using it.
-```java
-int x = 5;
-
-x++;
-System.out.println(x); // 6
-
-x--;
-System.out.println(x); // 5
-```
-
+- `=` means assignment; `==` means equality comparison.
+- `&&` and `||` are logical operators.
+- `&` and `|` are bitwise operators (they can also operate on boolean values).
+- `++` increments a value by 1; `--` decrements a value by 1.
 - Higher-precedence operators are generally evaluated before lower-precedence operators.
-
 - Use parentheses when you want to clearly control or communicate the order of operations.
 
 ```java
