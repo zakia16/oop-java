@@ -75,6 +75,51 @@ int result = (10 + 5) * 2;
 ---
 
 
+## Advanced Math Operations
+
+Java provides a built-in `Math` class with methods for performing advanced mathematical calculations.
+
+### Common Math Methods
+
+| **Method** | **Description** | **Example** | **Result** |
+|:---|:---|:---|:---|
+| `Math.pow(a, b)` | Returns a raised to the power of b | `Math.pow(2, 3)` | `8.0` |
+| `Math.sqrt(a)` | Returns the square root of a | `Math.sqrt(25)` | `5.0` |
+| `Math.abs(a)` | Returns the absolute value of a | `Math.abs(-10)` | `10` |
+| `Math.ceil(a)` | Rounds up to the nearest integer | `Math.ceil(2.34)` | `3.0` |
+| `Math.floor(a)` | Rounds down to the nearest integer | `Math.floor(2.78)` | `2.0` |
+| `Math.sin(a)` | Returns the sine of an angle (in radians) | `Math.sin(0)` | `0.0` |
+| `Math.max(a, b)` | Returns the larger of two values | `Math.max(10, 20)` | `20` |
+| `Math.min(a, b)` | Returns the smaller of two values | `Math.min(10, 20)` | `10` |
+| `Math.random()` | Returns a random double from 0.0 (inclusive) to 1.0 (exclusive) | `Math.random()` | Example: `0.75` |
+
+### Example: Using the Math Class
+
+```java
+public class App {
+    public static void main(String[] args) {
+
+        double test1 = Math.pow(2.0, 10.0);
+        double test2 = Math.ceil(2.34);
+        double test3 = Math.random();
+
+        System.out.println(test1);
+        System.out.println(test2);
+        System.out.println(test3);
+    }
+}
+```
+
+**Output (example):**
+
+```text
+1024.0
+3.0
+0.899569518413329
+```
+
+
+
 # 4. Console Input & Output
 
 ## 4.1 Reading Console Input with `Scanner`
