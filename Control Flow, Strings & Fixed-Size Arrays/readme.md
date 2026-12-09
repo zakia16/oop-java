@@ -27,7 +27,7 @@ In this section, you will learn how to perform calculations, compare values, and
 
 ---
 
-## 1. ## Java Operators
+## 1. Java Operators
 
 Java provides different types of operators to perform calculations, compare values, evaluate conditions, and assign values to variables.
 
