@@ -54,11 +54,14 @@ Java provides different types of operators to perform calculations, compare valu
 
 
 Let's try to run this program:
-[Run in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20x%20%3D%205%3B%0A%20%20%20%20y%20%3D%20x%2B%2B%3B%0A%20%20%20%20%0A%20%20%20%20//%20print%20both%20x%20and%20y%0A%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
+[Click here](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20x%20%3D%205%3B%0A%20%20%20%20y%20%3D%20x%2B%2B%3B%0A%20%20%20%20%0A%20%20%20%20//%20print%20both%20x%20and%20y%0A%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
 
 
-Solution:
-https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20int%20x%20%3D%205%3B%0A%20%20%20%20int%20y%3B%0A%20%20%20%20y%20%3D%20x%2B%2B%3B%0A%20%20%20%20%0A%20%20%20%20System.out.println%28x%29%3B%0A%20%20%20%20System.out.println%28y%29%3B%0A%20%20%7D%0A%7D&curInstr=5&mode=display&origin=opt-frontend.js&py=java25
+<details>
+  <summary>Solution</summary>
+  [View Java Code Execution](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20int%20x%20%3D%205%3B%0A%20%20%20%20int%20y%3B%0A%20%20%20%20y%20%3D%20x%2B%2B%3B%0A%20%20%20%20%0A%20%20%20%20System.out.println%28x%29%3B%0A%20%20%20%20System.out.println%28y%29%3B%0A%20%20%7D%0A%7D&curInstr=5&mode=display&origin=opt-frontend.js&py=java25)
+
+</details>
 
 ### Remember
 - When both values are integers, `/` performs **integer division**.
