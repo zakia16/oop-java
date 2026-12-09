@@ -134,71 +134,8 @@ public class App {
 
 # 4. Console Input & Output
 
-## 4.1 Reading Console Input with `Scanner`
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ea42662d-a703-4189-8872-242817690b46" />
 
-Java uses the **`Scanner`** class to read keyboard input.
-
-### 4.1.1 Import `Scanner`
-
-```java
-import java.util.Scanner;
-```
-
-`Scanner` is part of the `java.util` package.
-
-### 4.1.2 Create a `Scanner` Object
-
-```java
-Scanner scan = new Scanner(System.in);
-```
-
-* **`Scanner`** — Class/type
-* **`scan`** — Variable name
-* **`new Scanner()`** — Creates a `Scanner` object
-* **`System.in`** — Reads keyboard input
-
-### 4.1.3 Common Reading Methods
-
-| **Task**    | **Example**                       | **Description**         |
-| ----------- | --------------------------------- | ----------------------- |
-| Integer     | `int n = scan.nextInt();`         | Reads an `int`          |
-| Double      | `double n = scan.nextDouble();`   | Reads a `double`        |
-| Single Word | `String s = scan.next();`         | **Reads one word**      |
-| Entire Line | `String s = scan.nextLine();`     | **Reads a full line**   |
-| Boolean     | `boolean b = scan.nextBoolean();` | Reads `true` or `false` |
-
-
-`next()` vs. `nextLine()`
-
-| **Method**   | **Input**    | **Result**     |
-| ------------ | ------------ | -------------- |
-| `next()`     | `John Smith` | `"John"`       |
-| `nextLine()` | `John Smith` | `"John Smith"` |
-
-
-
-## 4.2 Console Output
-
-Java uses System.out to display output in the console.
-
-### 4.2.1 Console Output Methods
-
-Java provides several methods for displaying output in the console:
-
-```java
-System.out.print("Hello");         // Prints text without moving to a new line
-System.out.println("Hello");       //Prints text and moves to a new line.
-System.out.printf("Age: %d", age); //Prints formatted output.
-```
-
-
-## 4.3 Closing the Scanner
-
-```java
-scan.close();
-```
-
-> Closing `Scanner` also closes `System.in`.
 
 ---
 
