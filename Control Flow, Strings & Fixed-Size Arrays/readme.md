@@ -33,6 +33,8 @@ Java provides different types of operators to perform calculations, compare valu
 
 ### Operator Reference
 
+nOTE: tHIS IS JUST A REFERENCE TABLE, WE DONT NEED TO MEMORIZE IT.
+
 | **Operator Type** | **Category** | **Operators** | **Example** | **Result** |
 |:---|:---|:---|:---|:---|
 | **Unary** | Postfix | `x++` `x--` | `x = 5;`<br>`y = x++;` | `y = 5, x = 6` |
