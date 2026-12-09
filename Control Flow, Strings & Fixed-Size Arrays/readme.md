@@ -163,8 +163,8 @@ Scanner scan = new Scanner(System.in);
 | ----------- | --------------------------------- | ----------------------- |
 | Integer     | `int n = scan.nextInt();`         | Reads an `int`          |
 | Double      | `double n = scan.nextDouble();`   | Reads a `double`        |
-| Single Word | `String s = scan.next();`         | Reads one word          |
-| Entire Line | `String s = scan.nextLine();`     | Reads a full line       |
+| Single Word | `String s = scan.next();`         | **Reads one word**          |
+| Entire Line | `String s = scan.nextLine();`     | **Reads a full line**       |
 | Boolean     | `boolean b = scan.nextBoolean();` | Reads `true` or `false` |
 
 
@@ -194,13 +194,7 @@ System.out.print() — Prints text without moving to a new line.
 System.out.println() — Prints text and moves to a new line.   
 System.out.printf() — Prints formatted output.  
 
-## 4.2.2 Escape Sequences
-| **Sequence** | **Meaning**  |
-| ------------ | ------------ |
-| `\n`         | New line     |
-| `\t`         | Tab          |
-| `\"`         | Double quote |
-| `\\`         | Backslash    |
+
 
 ## 4.3 Closing the Scanner
 
