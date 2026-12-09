@@ -163,19 +163,19 @@ Scanner scan = new Scanner(System.in);
 | ----------- | --------------------------------- | ----------------------- |
 | Integer     | `int n = scan.nextInt();`         | Reads an `int`          |
 | Double      | `double n = scan.nextDouble();`   | Reads a `double`        |
-| Single Word | `String s = scan.next();`         | **Reads one word**          |
-| Entire Line | `String s = scan.nextLine();`     | **Reads a full line**       |
+| Single Word | `String s = scan.next();`         | **Reads one word**      |
+| Entire Line | `String s = scan.nextLine();`     | **Reads a full line**   |
 | Boolean     | `boolean b = scan.nextBoolean();` | Reads `true` or `false` |
 
 
-### 4.1.5 `next()` vs. `nextLine()`
+`next()` vs. `nextLine()`
 
 | **Method**   | **Input**    | **Result**     |
 | ------------ | ------------ | -------------- |
 | `next()`     | `John Smith` | `"John"`       |
 | `nextLine()` | `John Smith` | `"John Smith"` |
 
-> **Remember:** `next()` reads one word; `nextLine()` reads the entire line.
+
 
 ## 4.2 Console Output
 
@@ -186,14 +186,10 @@ Java uses System.out to display output in the console.
 Java provides several methods for displaying output in the console:
 
 ```java
-System.out.print("Hello");
-System.out.println("Hello");
-System.out.printf("Age: %d", age);
+System.out.print("Hello");         // Prints text without moving to a new line
+System.out.println("Hello");       //Prints text and moves to a new line.
+System.out.printf("Age: %d", age); //Prints formatted output.
 ```
-System.out.print() — Prints text without moving to a new line.  
-System.out.println() — Prints text and moves to a new line.   
-System.out.printf() — Prints formatted output.  
-
 
 
 ## 4.3 Closing the Scanner
@@ -209,24 +205,43 @@ scan.close();
 ## 4.4 Complete Example
 
 ```java
-import java.util.Scanner;
 
-public class Main {
+import java.util.Scanner; // Import Scanner to read user input
+
+public class MainClass {
     public static void main(String[] args) {
+
+        // Create a Scanner object to read input from the keyboard
         Scanner scan = new Scanner(System.in);
 
+        // Ask the user to enter their name
         System.out.print("Enter your name: ");
-        String name = scan.nextLine();
+        String name = scan.nextLine(); // Read a String
 
+        // Ask the user to enter their age
         System.out.print("Enter your age: ");
-        int age = scan.nextInt();
+        int age = scan.nextInt(); // Read an integer (int)
 
-        System.out.printf("%nName: %s%n", name);
-        System.out.printf("Age: %d%n", age);
+        // Ask the user to enter their height
+        System.out.print("Enter your height (in meters): ");
+        double height = scan.nextDouble(); // Read a decimal number (double)
 
+        // Ask if the user is a student
+        System.out.print("Are you a student? (true/false): ");
+        boolean isStudent = scan.nextBoolean(); // Read true or false
+
+        // Display the user's information
+        System.out.println("\nName: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("Height: " + height + " meters");
+        System.out.println("Student: " + isStudent);
+
+        // Close the Scanner
         scan.close();
     }
 }
+
+
 ```
 
 ---
