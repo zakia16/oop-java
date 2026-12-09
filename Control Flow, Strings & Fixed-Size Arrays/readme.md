@@ -194,9 +194,9 @@ Conditional statements execute different blocks of code based on Boolean express
 
 | Concept | Python | Java |
 |---|---|---|
-| `if` | `if score >= 90:` | `if (score >= 90) {` |
-| `else if` | `elif score >= 80:` | `else if (score >= 80) {` |
-| `else` | `else:` | `else {` |
+| `if` | `if score >= 90:` | `if (score >= 90) { }` |
+| `else if` | `elif score >= 80:` | `else if (score >= 80) { }` |
+| `else` | `else:` | `else { }` |
 | Block definition | Indentation | Curly braces `{ }` |
 | Condition parentheses | Not required | Required |
 | Statement ending | No semicolon | Semicolon `;` |
