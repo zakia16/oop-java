@@ -134,7 +134,7 @@ public class App {
 
 # 4. Console Input & Output
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ea42662d-a703-4189-8872-242817690b46" />
+<img width="1336" height="924" alt="image" src="https://github.com/user-attachments/assets/ea42662d-a703-4189-8872-242817690b46" />
 
 
 ---
