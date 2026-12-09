@@ -216,11 +216,17 @@ if (score >= 90) {
 Grade: B
 ```
 
-**Key Points:**
 
-* `if`: Checks the first condition.
-* `else if`: Checks additional conditions.
-* `else`: Executes if all previous conditions are false.
+Given the Python version, Convert it to a Java Program:
+https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20score%20%3D%2085%0A%0A%20%20%20%20if%20score%20%3E%3D%2090%3A%0A%20%20%20%20%20%20%20%20print%28%22Grade%3A%20A%22%29%0A%20%20%20%20elif%20score%20%3E%3D%2080%3A%0A%20%20%20%20%20%20%20%20print%28%22Grade%3A%20B%22%29%0A%20%20%20%20elif%20score%20%3E%3D%2070%3A%0A%20%20%20%20%20%20%20%20print%28%22Grade%3A%20C%22%29%0A%20%20%20%20else%3A%0A%20%20%20%20%20%20%20%20print%28%22Grade%3A%20F%22%29%0A%20%20%20%20%20%20%20%20%20%20%0A%20%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25
+
+
+<details>
+<summary>Solution</summary>
+
+[View Java Code Execution](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20int%20score%20%3D%2085%3B%0A%0A%20%20%20%20if%20%28score%20%3E%3D%2090%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Grade%3A%20A%22%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20else%20if%20%28score%20%3E%3D%2080%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Grade%3A%20B%22%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20else%20if%20%28score%20%3E%3D%2070%29%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Grade%3A%20C%22%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20else%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Grade%3A%20F%22%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%20%20%0A%20%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
+
+</details>
 
 ---
 
