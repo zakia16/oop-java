@@ -128,22 +128,29 @@ Follow the screenshots below to create a Java project, create a source file, and
 
 <img width="615" height="340" alt="Java Project in VS Code" src="https://github.com/user-attachments/assets/bde8c07f-4005-48c8-ba66-dfa288d187b2" />
 
-Congratulations! You have successfully written and run your first Java program.
+
+**Congratulations! You have successfully written and run your first Java program.**
+
 
 ### Understanding the Code
 
 Let's take a closer look at what each part of the program does.
 
-| Code | Meaning |
+| **Code** | **Meaning** |
 |---|---|
-| `public class HelloWorld` | Defines a class named `HelloWorld`. The class name must match the `.java` filename. |
-| `public static void main(String[] args)` | The entry point of a traditional Java application. |
-| `System.out.println("Hello World");` | Prints text to the console and moves to a new line. |
-| `{ }` | Marks the beginning and end of a code block. |
+| `public class App` | Declares a class named `App`. The class name must match the filename (`App.java`). |
+| `public static void main(String[] args)` | Defines the main method, where program execution begins. |
+| `throws Exception` | Indicates that the method may pass an exception to the calling environment. |
+| `System.out.println("Hello, World!");` | Prints text to the console and moves to the next line. |
+| `{ }` | Mark the beginning and end of a code block. |
 | `;` | Marks the end of a Java statement. |
 
----
+**Important Notes:**
+- Java is case-sensitive. For example, `App` and `app` are different names.
+- The `throws Exception` part is included in the VS Code template but is not required for this basic program.
+  
 
+---
 
 ## 1.3 Transitioning from Python to Java
 
@@ -159,7 +166,6 @@ The following table compares some common programming concepts.
 | Single-Line Comments   | `# Comment`              | `// Comment`                          |
 | Multiline Comments     | `''' Comment '''`        | `/* Comment */`                       |
 
-
 ---
 
 ## 1.4 Java 25: Compact Source Files
@@ -169,7 +175,7 @@ Java 25 supports compact source files, allowing beginners to write simple progra
 ### Traditional Java
 
 ```java
-public class HelloWorld {
+public class App {
     public static void main(String[] args) {
         System.out.println("Hello World");
     }
