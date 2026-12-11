@@ -209,6 +209,9 @@ In Java, every variable must have a explicit **data type** and a **name**. You c
 
 <img width="472" height="232" alt="image" src="https://github.com/user-attachments/assets/5877bd5d-7b1a-4a56-bc21-c345504f035c" />
 
+<img width="1808" height="870" alt="image" src="https://github.com/user-attachments/assets/2abf042f-d760-4a3d-bb66-c805008e97bc" />
+
+
 
 ---
 
