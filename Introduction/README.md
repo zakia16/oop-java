@@ -214,7 +214,11 @@ In Java, every variable must have a explicit **data type** and a **name**. You c
 
 ## 2.2 Java Primitive Data Types
 
-Java provides **8 primitive data types**. Each type stores a particular kind of value.
+Java has **8 primitive data types**. Each primitive type is designed to store a specific kind of value, such as whole numbers, decimal numbers, characters, or Boolean values (`true` or `false`).
+
+A **primitive data type** is a basic, built-in data type that stores a single simple value directly.
+
+### The 8 Primitive Data Types
 
 <img width="1137" height="542" alt="Java Primitive Data Types" src="https://github.com/user-attachments/assets/270b1a3f-ae93-40b8-8a88-d885825bad12" />
 
@@ -229,8 +233,8 @@ Although both are used to represent text, `char` and `String` are different.
 - **`char`:** A primitive type that stores one character using single quotes.
 - **`String`:** A reference type that stores a sequence of characters using double quotes.
 
-
 ---
+
 
 ## 2.3 Working with Variables and Data Types
 
