@@ -234,7 +234,7 @@ Although both are used to represent text, `char` and `String` are different.
 
 ## 2.3 Working with Variables and Data Types
 
-The following example demonstrates how to declare variables using different data types and display their values.
+The following example demonstrates how to declare variables using different Java data types and display their values.
 
 ### Example
 
@@ -244,23 +244,25 @@ public class VariablesDemo {
 
         // Integer types
         int studentCount = 35;
-        long population = 8_000_000_000L;
+        int universityPopulation = 8_000;
 
         // Decimal types
         double gpa = 3.85;
-        float price = 19.99f;
+        float creditHours = 12.0f;
 
-        // Character and Boolean
+        // Character, String, and Boolean
         char grade = 'A';
-        boolean isPassed = true;
+        String name = "Sophia";
+        boolean isEnrolled = true;
 
         // Display values
         System.out.println("Student Count: " + studentCount);
-        System.out.println("Population: " + population);
+        System.out.println("University Population: " + universityPopulation);
         System.out.println("GPA: " + gpa);
-        System.out.println("Price: " + price);
+        System.out.println("Credit Hours: " + creditHours);
         System.out.println("Grade: " + grade);
-        System.out.println("Passed Course? " + isPassed);
+        System.out.println("Student Name: " + name);
+        System.out.println("Currently Enrolled? " + isEnrolled);
     }
 }
 ```
@@ -269,14 +271,15 @@ public class VariablesDemo {
 
 ```text
 Student Count: 35
-Population: 8000000000
+University Population: 8000
 GPA: 3.85
-Price: 19.99
+Credit Hours: 12.0
 Grade: A
-Passed Course? true
+Student Name: Sophia
+Currently Enrolled? true
 ```
 
-**Notice:** Java uses the `+` operator to combine text with other values when printing. Java automatically converts the non-String value into a String.
+**Notice:** Java uses the `+` operator to combine text with other values when printing. Java automatically converts non-String values into Strings.
 
 ---
 
