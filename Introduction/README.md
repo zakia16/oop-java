@@ -242,7 +242,7 @@ Now that we know Java's primitive data types, let's practice declaring and initi
 
 ### Activity: Fix the Code!
 
-The following Java code has several errors. Some variable declarations are missing their data types and semicolons.
+The following Java code has several errors.
 
 **Your task:** Fix the code by adding the appropriate data types and correcting the syntax. Do not modify the `System.out.println()` statements.
 
