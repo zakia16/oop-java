@@ -223,8 +223,6 @@ A **primitive data type** is a basic, built-in data type that stores a single si
 
 <img width="1137" height="542" alt="Java Primitive Data Types" src="https://github.com/user-attachments/assets/270b1a3f-ae93-40b8-8a88-d885825bad12" />
 
-<img width="1137" height="555" alt="Java Data Types Overview" src="https://github.com/user-attachments/assets/29a7c99e-2c86-4f22-8190-2218e9a61b5b" />
-
 <img width="1808" height="870" alt="image" src="https://github.com/user-attachments/assets/2abf042f-d760-4a3d-bb66-c805008e97bc" />
 
 <sub>Adapted from Dr. Robin Laidig's lecture materials on Java Data Types.</sub>
