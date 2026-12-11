@@ -238,57 +238,47 @@ Although both are used to represent text, `char` and `String` are different.
 
 ## 2.3 Working with Variables and Data Types
 
-Some part of the following code is written in Python. Lets fix it:
+Now that we know Java's primitive data types, let's practice declaring and initializing variables.
 
-https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20//%20Declare%20and%20initialize%20variables%20here%0A%20%20%20%20%20%20%20%20studentId%20%3D%2081434567%0A%20%20%20%20%20%20%20%20tuition%20%3D%2025_000L%0A%20%20%20%20%20%20%20%20gpa%20%3D%203.85%0A%20%20%20%20%20%20%20%20creditHours%20%3D%2012.0f%0A%20%20%20%20%20%20%20%20grade%20%3D%20'A'%0A%20%20%20%20%20%20%20%20name%20%3D%20%22Sophia%22%0A%20%20%20%20%20%20%20%20isEnrolled%20%3D%20true%0A%0A%20%20%20%20%20%20%20%20//%20Please%20don't%20modify%20%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20ID%3A%20%22%20%2B%20studentId%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tuition%3A%20%24%22%20%2B%20tuition%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22GPA%3A%20%22%20%2B%20gpa%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Credit%20Hours%3A%20%22%20%2B%20creditHours%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Grade%3A%20%22%20%2B%20grade%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Name%3A%20%22%20%2B%20name%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Currently%20Enrolled%3F%20%22%20%2B%20isEnrolled%29%3B%0A%20%20%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25
+### Activity: Fix the Code!
 
+The following Java code has several errors. Some variable declarations are missing their data types and semicolons.
 
-Solution:
+**Your task:** Fix the code by adding the appropriate data types and correcting the syntax. Do not modify the `System.out.println()` statements.
 
-https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20//%20Declare%20and%20initialize%20variables%20here%0A%20%20%20%20%20%20%20%20int%20studentId%20%3D%2081434567%3B%0A%20%20%20%20%20%20%20%20long%20tuition%20%3D%2025_000L%3B%0A%20%20%20%20%20%20%20%20double%20gpa%20%3D%203.85%3B%0A%20%20%20%20%20%20%20%20float%20creditHours%20%3D%2012.0f%3B%0A%20%20%20%20%20%20%20%20char%20grade%20%3D%20'A'%3B%0A%20%20%20%20%20%20%20%20String%20name%20%3D%20%22Sophia%22%3B%0A%20%20%20%20%20%20%20%20boolean%20isEnrolled%20%3D%20true%3B%0A%0A%20%20%20%20%20%20%20%20//%20Please%20don't%20modify%20%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20ID%3A%20%22%20%2B%20studentId%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tuition%3A%20%24%22%20%2B%20tuition%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22GPA%3A%20%22%20%2B%20gpa%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Credit%20Hours%3A%20%22%20%2B%20creditHours%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Grade%3A%20%22%20%2B%20grade%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Name%3A%20%22%20%2B%20name%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Currently%20Enrolled%3F%20%22%20%2B%20isEnrolled%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=14&mode=display&origin=opt-frontend.js&py=java25
+**Try it yourself:** [Open the code in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20//%20Declare%20and%20initialize%20variables%20here%0A%20%20%20%20%20%20%20%20studentId%20%3D%2081434567%0A%20%20%20%20%20%20%20%20tuition%20%3D%2025_000L%0A%20%20%20%20%20%20%20%20gpa%20%3D%203.85%0A%20%20%20%20%20%20%20%20creditHours%20%3D%2012.0f%0A%20%20%20%20%20%20%20%20grade%20%3D%20'A'%0A%20%20%20%20%20%20%20%20name%20%3D%20%22Sophia%22%0A%20%20%20%20%20%20%20%20isEnrolled%20%3D%20true%0A%0A%20%20%20%20%20%20%20%20//%20Please%20don't%20modify%20%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20ID%3A%20%22%20%2B%20studentId%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tuition%3A%20%24%22%20%2B%20tuition%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22GPA%3A%20%22%20%2B%20gpa%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Credit%20Hours%3A%20%22%20%2B%20creditHours%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Grade%3A%20%22%20%2B%20grade%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Name%3A%20%22%20%2B%20name%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Currently%20Enrolled%3F%20%22%20%2B%20isEnrolled%29%3B%0A%20%20%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
 
-### Example
+<details>
+<summary>Show Solution</summary>
+
+[View the corrected code in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20//%20Declare%20and%20initialize%20variables%20here%0A%20%20%20%20%20%20%20%20int%20studentId%20%3D%2081434567%3B%0A%20%20%20%20%20%20%20%20long%20tuition%20%3D%2025_000L%3B%0A%20%20%20%20%20%20%20%20double%20gpa%20%3D%203.85%3B%0A%20%20%20%20%20%20%20%20float%20creditHours%20%3D%2012.0f%3B%0A%20%20%20%20%20%20%20%20char%20grade%20%3D%20'A'%3B%0A%20%20%20%20%20%20%20%20String%20name%20%3D%20%22Sophia%22%3B%0A%20%20%20%20%20%20%20%20boolean%20isEnrolled%20%3D%20true%3B%0A%0A%20%20%20%20%20%20%20%20//%20Please%20don't%20modify%20%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20ID%3A%20%22%20%2B%20studentId%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Tuition%3A%20%24%22%20%2B%20tuition%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22GPA%3A%20%22%20%2B%20gpa%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Credit%20Hours%3A%20%22%20%2B%20creditHours%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Grade%3A%20%22%20%2B%20grade%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Name%3A%20%22%20%2B%20name%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Currently%20Enrolled%3F%20%22%20%2B%20isEnrolled%29%3B%0A%20%20%20%20%7D%0A%7D&curInstr=14&mode=display&origin=opt-frontend.js&py=java25)
 
 ```java
-public class VariablesDemo {
+public class MainClass {
     public static void main(String[] args) {
 
-        // Integer types
-        int studentCount = 35;
-        int universityPopulation = 8_000;
-
-        // Decimal types
+        // Declare and initialize variables
+        int studentId = 81434567;
+        long tuition = 25_000L;
         double gpa = 3.85;
         float creditHours = 12.0f;
-
-        // Character, String, and Boolean
         char grade = 'A';
         String name = "Sophia";
         boolean isEnrolled = true;
 
-        // Display values
-        System.out.println("Student Count: " + studentCount);
-        System.out.println("University Population: " + universityPopulation);
+        // Do not modify
+        System.out.println("Student ID: " + studentId);
+        System.out.println("Tuition: $" + tuition);
         System.out.println("GPA: " + gpa);
         System.out.println("Credit Hours: " + creditHours);
         System.out.println("Grade: " + grade);
-        System.out.println("Student Name: " + name);
+        System.out.println("Name: " + name);
         System.out.println("Currently Enrolled? " + isEnrolled);
     }
 }
 ```
 
-### Expected Output
-
-```text
-Student Count: 35
-University Population: 8000
-GPA: 3.85
-Credit Hours: 12.0
-Grade: A
-Student Name: Sophia
-Currently Enrolled? true
-```
+</details>
 
 **Notice:** Java uses the `+` operator to combine text with other values when printing. Java automatically converts non-String values into Strings.
 
