@@ -1,4 +1,4 @@
-In this module, you will learn to control program execution using conditional statements and loops, manipulate text with Java's `String` class, and store data using one-dimensional arrays.
+In this module, you will learn how to use Java operators to perform calculations, work with console input and output, make decisions using conditional statements, and control program execution using loops. You will also learn how to manipulate text using Java's `String` and `Character` classes. Finally, you will explore how Java works under the hood, including compilation, bytecode, and the Java Virtual Machine (JVM).
 
 ---
 
