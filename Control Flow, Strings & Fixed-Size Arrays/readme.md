@@ -201,6 +201,21 @@ Conditional statements execute different blocks of code based on Boolean express
 
 Loops execute a block of code repeatedly while a condition is satisfied or for a specified number of iterations.
 
+
+## Loops and Control Statements: Java vs. Python
+
+| Concept | Python | Java |
+|---|---|---|
+| `while` | `while condition:` | `while (condition) { }` |
+| `do-while` | No built-in equivalent | `do { } while (condition);` |
+| `for` | `for i in range(5):` | `for (int i = 0; i < 5; i++) { }` |
+| Nested loops | Supported using indentation | Supported using `{ }` |
+| `break` | `break` | `break;` |
+| `continue` | `continue` | `continue;` |
+| Block definition | Indentation | Curly braces `{ }` |
+| Statement ending | No semicolon | Semicolon `;` |
+
+
 ### 2.1 `while` Loop
 
 Executes repeatedly **while the condition is `true`**. Useful when the number of iterations is unknown.
