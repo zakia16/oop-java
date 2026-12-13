@@ -304,49 +304,8 @@ for (int i = 1; i <= 5; i++) {
 
 **Key Point:** Nested loops are useful for patterns, tables, and multidimensional arrays.
 
-### 2.5 `break` Statement
 
-The `break` statement immediately terminates the innermost loop.
-
-**Example:**
-
-```java
-for (int i = 0; i < 10; i++) {
-    if (i == 5) {
-        break;
-    }
-    System.out.print(i + " ");
-}
-```
-
-**Output:**
-
-```text
-0 1 2 3 4
-```
-
-### 2.6 `continue` Statement
-
-The `continue` statement skips the remaining code in the current iteration and proceeds to the next iteration.
-
-**Example:**
-
-```java
-for (int i = 0; i < 5; i++) {
-    if (i == 2) {
-        continue;
-    }
-    System.out.print(i + " ");
-}
-```
-
-**Output:**
-
-```text
-0 1 3 4
-```
-
-### 2.7 Summary
+### 2.5 Summary
 
 | Statement    | Purpose                                              |
 | ------------ | ---------------------------------------------------- |
@@ -354,8 +313,7 @@ for (int i = 0; i < 5; i++) {
 | `do-while`   | Executes at least once, then checks the condition.   |
 | `for`        | Repeats using initialization, condition, and update. |
 | Nested loops | Places one loop inside another.                      |
-| `break`      | Terminates the innermost loop.                       |
-| `continue`   | Skips the current iteration.                         |
+
 ---
 
 
