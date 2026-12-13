@@ -139,6 +139,7 @@ public class App {
 <img width="1336" height="924" alt="image" src="https://github.com/user-attachments/assets/ea42662d-a703-4189-8872-242817690b46" />
 
 
+[Given the Python version, let's convert it to a Java Program](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20//%20TODO%3A%20Replace%20these%20Python%20input%20lines%20with%20their%20Java%20equivalents%0A%20%20%20%20name%20%20%3D%20input%28%29%0A%20%20%20%20age%20%3D%20int%28input%28%29%29%0A%20%20%20%20height%20%3D%20float%28input%28%29%29%0A%20%20%20%20%0A%20%20%20%20//%20Display%20the%20user's%20information%0A%20%20%20%20System.out.println%28%22%5CnName%3A%20%22%20%2B%20name%29%3B%0A%20%20%20%20System.out.println%28%22Age%3A%20%22%20%2B%20age%29%3B%0A%20%20%20%20System.out.println%28%22Height%3A%20%22%20%2B%20height%20%2B%20%22%20meters%22%29%3B%0A%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
 ---
 
 ## 4.4 Complete Example
