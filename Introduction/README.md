@@ -281,7 +281,9 @@ public class MainClass {
 
 </details>
 
-**Notice:** Java uses the `+` operator to combine text with other values when printing. Java automatically converts non-String values into Strings.
+**Notice:** 
+* Java uses the `+` operator to combine text with other values when printing. Java automatically converts non-String values into Strings.
+* In Java SE 7 and later, any number of underscore characters (_) can appear anywhere between digits in a numerical literal. This feature enables you, for example. to separate groups of digits in numeric literals, which can improve the readability of your code.
 
 ---
 
