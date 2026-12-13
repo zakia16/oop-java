@@ -2,24 +2,6 @@ In this module, you will learn to control program execution using conditional st
 
 ---
 
-## 1.3 Compiler Theory: How Java Works Under the Hood
-
-Java uses a two-step execution model: **compilation** and **JVM execution**.
-
-```text
-+--------------------+       javac       +--------------------+       JVM       +----------------------+
-|   Java Source Code |  -------------->  |    Java Bytecode   |  ------------> | Native Machine Code |
-|   HelloWorld.java  |    Compilation    |   HelloWorld.class |    Execution    |     Hardware / OS    |
-+--------------------+                   +--------------------+                 +----------------------+
-```
-
-1. **Compilation:** `javac` converts `.java` source code into `.class` bytecode.
-2. **Execution:** The JVM executes the bytecode and may use **JIT compilation** to convert frequently executed code into native machine code.
-3. **Portability:** The same bytecode can run on different operating systems with a compatible JVM.
-4. **Error Detection:** The compiler catches many errors before the program runs.
-   
----
-
 
 # 3. Operators & Arithmetic Expressions
 
@@ -554,5 +536,24 @@ System.out.println(ch1 > ch2);  // false
 ## Key Point
 
 Use **`char`** for individual characters, **`String`** for text, and the **`Character`** class for character checks and conversions.
+
+---
+
+
+## 1.3 Compiler Theory: How Java Works Under the Hood
+
+Java uses a two-step execution model: **compilation** and **JVM execution**.
+
+```text
++--------------------+       javac       +--------------------+       JVM       +----------------------+
+|   Java Source Code |  -------------->  |    Java Bytecode   |  ------------> | Native Machine Code |
+|   HelloWorld.java  |    Compilation    |   HelloWorld.class |    Execution    |     Hardware / OS    |
++--------------------+                   +--------------------+                 +----------------------+
+```
+
+1. **Compilation:** `javac` converts `.java` source code into `.class` bytecode.
+2. **Execution:** The JVM executes the bytecode and may use **JIT compilation** to convert frequently executed code into native machine code.
+3. **Portability:** The same bytecode can run on different operating systems with a compatible JVM.
+4. **Error Detection:** The compiler catches many errors before the program runs.
 
 ---
