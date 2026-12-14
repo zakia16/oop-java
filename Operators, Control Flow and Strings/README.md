@@ -324,35 +324,52 @@ for (int i = 1; i <= 10; i++) {
 - **Condition:** Checked before each iteration.
 - **Update:** Runs after each iteration.
 
-## 4.5 Nested `for` Loops
 
-A nested loop is a loop inside another loop. The inner loop completes each iteration before the outer loop advances.
+## 4.5 Python-to-Java Practice
 
-**Example:**
+Given the Python version, let's convert it into a Java program.
+[Click here to Begin](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20//%20Replace%20these%20Python%20code%20with%20their%20Java%20equivalents%0A%20%20%20%20//%20while%20loop%0A%20%20%20%20i%20%3D%201%20%20%20%20%0A%20%20%20%20while%20i%20%3C%3D%205%3A%0A%20%20%20%20%20%20print%28i%29%0A%20%20%20%20%20%20i%20%2B%3D%201%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20//%20for%20loop%0A%20%20%20%20for%20i%20in%20range%281,%206%29%3A%0A%20%20%20%20%20%20print%28i%29%0A%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
+
+
+<details> <summary>Show Solution</summary>
 
 ```java
-for (int i = 1; i <= 5; i++) {
-    for (int j = 1; j <= i; j++) {
-        System.out.print("*");
+public class MainClass {
+    public static void main(String[] args) {
+
+        // while loop
+        int i = 1;
+
+        while (i <= 5) {
+            System.out.println(i);
+            i += 1;
+        }
+
+        // for loop
+        for (i = 1; i <= 5; i++) {
+            System.out.println(i);
+        }
     }
-    System.out.println();
 }
 ```
 
 **Output:**
 
 ```text
-*
-**
-***
-****
-*****
+1
+2
+3
+4
+5
+1
+2
+3
+4
+5
 ```
 
-**Key Point:** Nested loops are useful for patterns, tables, and multidimensional arrays.
+</details>
 
-
-<iframe width="800" height="500" frameborder="0" src="https://pythontutor.com/iframe-embed.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%0A%20%20%20%20%20%20%20%20//%20while%20loop%0A%20%20%20%20%20%20%20%20int%20i%20%3D%201%3B%0A%0A%20%20%20%20%20%20%20%20while%20%28i%20%3C%3D%205%29%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println%28i%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20i%20%2B%3D%201%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20//%20for%20loop%0A%20%20%20%20%20%20%20%20for%20%28i%20%3D%201%3B%20i%20%3C%3D%205%3B%20i%2B%2B%29%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20System.out.println%28i%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%7D&codeDivHeight=400&codeDivWidth=350&curInstr=39&origin=opt-frontend.js&py=java25"> </iframe>
 
 ---
 
