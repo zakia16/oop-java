@@ -1,53 +1,78 @@
 # Module 2: Java Basics – Operators, Control Flow, and Strings
 
-In this module, you will learn how to use Java operators to perform calculations, work with console input and output, make decisions using conditional statements, and control program execution using loops. You will also learn how to manipulate text using Java's `String` and `Character` classes. Finally, you will explore how Java works under the hood, including compilation, bytecode, and the Java Virtual Machine (JVM).
+In this module, you will learn how to use Java operators to perform calculations, work with console input and output, make decisions using conditional statements, and control program execution using loops. You will also learn how to manipulate text using Java's `String` and `Character` classes.
 
 ---
 
-## 1. Operators and Arithmetic Expressions
+# 1. Operators and Arithmetic Expressions
 
 Operators are symbols that perform operations on variables and values. Java provides different types of operators for calculations, comparisons, logical operations, and assignments.
 
-### 1.1 Java Operators
+## 1.1 Java Operators
 
 **Operator Reference**
 
-*Note: This table is a reference. You do not need to memorize every operator.*
+*Note: This table is for reference. You do not need to memorize every operator.*
 
-| Operator Type | Category | Operators | Example | Result |
-|---|---|---|---|---|
-| Unary | Postfix | `x++`, `x--` | `x = 5; y = x++;` | `y = 5`, `x = 6` |
-| Unary | Prefix | `++x`, `--x`, `!` | `x = 5; y = ++x;` | `y = 6`, `x = 6` |
-| Arithmetic | Multiplicative | `*`, `/`, `%` | `10 % 3` | `1` |
-| Arithmetic | Additive | `+`, `-` | `10 + 3` | `13` |
-| Shift | Bit shift | `<<`, `>>`, `>>>` | `8 << 1` | `16` |
-| Relational | Comparison | `<`, `>`, `<=`, `>=`, `instanceof` | `10 >= 10` | `true` |
-| Equality | Equality | `==`, `!=` | `10 == 10` | `true` |
-| Bitwise | AND | `&` | `5 & 3` | `1` |
-| Bitwise | XOR | `^` | `5 ^ 3` | `6` |
-| Bitwise | OR | `\|` | `5 \| 3` | `7` |
-| Logical | AND | `&&` | `true && false` | `false` |
-| Logical | OR | `\|\|` | `true \|\| false` | `true` |
-| Logical | NOT | `!` | `!true` | `false` |
-| Ternary | Conditional | `? :` | `(10 > 5) ? 10 : 5` | `10` |
-| Assignment | Simple/Compound | `=`, `+=`, `-=`, `*=`, `/=`, `%=` | `x = 10; x += 5;` | `x = 15` |
-| Bitwise/Shift Assignment | Compound | `&=`, `^=`, `\|=`, `<<=`, `>>=`, `>>>=` | `x = 5; x <<= 1;` | `x = 10` |
+| Operator Type | Category          | Operators                               | Example                          | Result             |
+| ------------- | ----------------- | --------------------------------------- | -------------------------------- | ------------------ |
+| Unary         | Postfix           | `x++`, `x--`                            | `x = 5;`<br>`y = x++;`           | `y = 5, x = 6`     |
+| Unary         | Prefix            | `++x`, `--x`, `!`                       | `x = 5;`<br>`y = ++x;`           | `y = 6, x = 6`     |
+| Arithmetic    | Multiplicative    | `*`, `/`, `%`                           | `10 * 3`<br>`10 / 3`<br>`10 % 3` | `30`<br>`3`<br>`1` |
+| Arithmetic    | Additive          | `+`, `-`                                | `10 + 3`<br>`10 - 3`             | `13`<br>`7`        |
+| Shift         | Bit Shift         | `<<`, `>>`, `>>>`                       | `8 << 1`                         | `16`               |
+| Relational    | Comparison        | `<`, `>`, `<=`, `>=`, `instanceof`      | `10 >= 10`                       | `true`             |
+| Equality      | Equality          | `==`, `!=`                              | `10 == 10`<br>`10 != 5`          | `true`<br>`true`   |
+| Bitwise       | AND               | `&`                                     | `5 & 3`                          | `1`                |
+| Bitwise       | XOR               | `^`                                     | `5 ^ 3`                          | `6`                |
+| Bitwise       | OR                | `\|`                                    | `5 \| 3`                         | `7`                |
+| Logical       | AND               | `&&`                                    | `true && false`                  | `false`            |
+| Logical       | OR                | `\|\|`                                  | `true \|\| false`                | `true`             |
+| Logical       | NOT               | `!`                                     | `!true`                          | `false`            |
+| Ternary       | Conditional       | `? :`                                   | `(10 > 5) ? 10 : 5`              | `10`               |
+| Assignment    | Simple / Compound | `=`, `+=`, `-=`, `*=`, `/=`, `%=`       | `x = 10;`<br>`x += 5;`           | `x = 15`           |
+| Assignment    | Bitwise / Shift   | `&=`, `^=`, `\|=`, `<<=`, `>>=`, `>>>=` | `x = 5;`<br>`x <<= 1;`           | `x = 10`           |
+
+### Practice: Understanding Increment Operators
+
+Let's try to run this program:
+
+[Click here to open the Java code in Python Tutor](https://pythontutor.com/visualize.html)
+
+\<details>
+\<summary>Show Solution\</summary>
+
+```java
+public class MainClass {
+    public static void main(String[] args) {
+        int x = 5;
+        int y;
+
+        y = x++;
+
+        System.out.println(x);
+        System.out.println(y);
+    }
+}
+```
+
+\</details>
 
 ### 1.2 Important Concepts to Remember
 
-- When both operands are integers, `/` performs integer division.
-  
-  | Expression | Result |
-  |---|---|
-  | `5 / 2` | `2` |
-  | `5.0 / 2` | `2.5` |
+- When both values are integers, `/` performs integer division.
 
-- `=` means assignment; `==` checks equality.
+| Example   | Result |
+| --------- | ------ |
+| `5 / 2`   | `2`    |
+| `5.0 / 2` | `2.5`  |
+
+- `=` means assignment; `==` means equality comparison.
 - `&&` and `||` are logical operators.
-- `&` and `|` are bitwise operators. They can also operate on Boolean values.
+- `&` and `|` are bitwise operators (they can also operate on Boolean values).
 - `++` increments a value by 1; `--` decrements a value by 1.
-- Operator precedence determines the order in which expressions are evaluated.
-- Use parentheses to control the order of operations.
+- Higher-precedence operators are generally evaluated before lower-precedence operators.
+- Use parentheses when you want to control the order of operations.
 
 **Example:**
 
@@ -58,21 +83,21 @@ System.out.println(result); // 30
 
 ### 1.3 Advanced Math Operations
 
-Java provides a built-in `Math` class with methods for advanced mathematical calculations.
+Java provides a built-in `Math` class with methods for performing advanced mathematical calculations.
 
 **Common Math Methods**
 
-| Method | Description | Example | Result |
-|---|---|---|---|
-| `Math.pow(a, b)` | Raises a to the power of b | `Math.pow(2, 3)` | `8.0` |
-| `Math.sqrt(a)` | Returns the square root | `Math.sqrt(25)` | `5.0` |
-| `Math.abs(a)` | Returns the absolute value | `Math.abs(-10)` | `10` |
-| `Math.ceil(a)` | Rounds up | `Math.ceil(2.34)` | `3.0` |
-| `Math.floor(a)` | Rounds down | `Math.floor(2.78)` | `2.0` |
-| `Math.sin(a)` | Returns the sine (radians) | `Math.sin(0)` | `0.0` |
-| `Math.max(a, b)` | Returns the larger value | `Math.max(10, 20)` | `20` |
-| `Math.min(a, b)` | Returns the smaller value | `Math.min(10, 20)` | `10` |
-| `Math.random()` | Returns a random double from 0.0 (inclusive) to 1.0 (exclusive) | `Math.random()` | Example: `0.75` |
+| Method           | Description                                                     | Example            | Result          |
+| ---------------- | --------------------------------------------------------------- | ------------------ | --------------- |
+| `Math.pow(a, b)` | Returns a raised to the power of b                              | `Math.pow(2, 3)`   | `8.0`           |
+| `Math.sqrt(a)`   | Returns the square root of a                                    | `Math.sqrt(25)`    | `5.0`           |
+| `Math.abs(a)`    | Returns the absolute value of a                                 | `Math.abs(-10)`    | `10`            |
+| `Math.ceil(a)`   | Rounds up to the nearest integer                                | `Math.ceil(2.34)`  | `3.0`           |
+| `Math.floor(a)`  | Rounds down to the nearest integer                              | `Math.floor(2.78)` | `2.0`           |
+| `Math.sin(a)`    | Returns the sine of an angle (in radians)                       | `Math.sin(0)`      | `0.0`           |
+| `Math.max(a, b)` | Returns the larger of two values                                | `Math.max(10, 20)` | `20`            |
+| `Math.min(a, b)` | Returns the smaller of two values                               | `Math.min(10, 20)` | `10`            |
+| `Math.random()`  | Returns a random double from 0.0 (inclusive) to 1.0 (exclusive) | `Math.random()`    | Example: `0.75` |
 
 **Example: Using the Math Class**
 
@@ -99,17 +124,15 @@ public class App {
 0.899569518413329
 ```
 
-*Note: `Math.random()` produces a different value each time the program runs.*
-
 ---
 
-## 2. Console Input and Output
+# 2. Console Input and Output
 
 Java uses `System.out` to display information and the `Scanner` class to read input from the keyboard.
 
-### 2.1 Reading User Input with Scanner
+## 2.1 Reading User Input with Scanner
 
-To use `Scanner`, import it first:
+To read user input, first import the `Scanner` class:
 
 ```java
 import java.util.Scanner;
@@ -122,51 +145,55 @@ import java.util.Scanner;
 3. Use the appropriate method to read input.
 4. Close the Scanner when it is no longer needed.
 
-### 2.2 Common Scanner Methods
+## 2.2 Common Scanner Methods
 
-| Method | Purpose | Example |
-|---|---|---|
-| `next()` | Reads one word | `scan.next()` |
-| `nextLine()` | Reads an entire line | `scan.nextLine()` |
-| `nextInt()` | Reads an integer | `scan.nextInt()` |
-| `nextDouble()` | Reads a decimal number | `scan.nextDouble()` |
-| `nextFloat()` | Reads a float | `scan.nextFloat()` |
+| Method          | Purpose                 | Example              |
+| --------------- | ----------------------- | -------------------- |
+| `next()`        | Reads one word          | `scan.next()`        |
+| `nextLine()`    | Reads an entire line    | `scan.nextLine()`    |
+| `nextInt()`     | Reads an integer        | `scan.nextInt()`     |
+| `nextDouble()`  | Reads a decimal number  | `scan.nextDouble()`  |
+| `nextFloat()`   | Reads a float           | `scan.nextFloat()`   |
 | `nextBoolean()` | Reads `true` or `false` | `scan.nextBoolean()` |
 
 **Important Difference:**
 
-- `next()` reads input until a space or line break.
+- `next()` reads input until it encounters a space or line break.
 - `nextLine()` reads the entire line, including spaces.
 
-### 2.3 Complete Example
+## 2.3 Python-to-Java Practice
+
+Given the Python version, let's convert it into a Java program.
+
+## 2.4 Complete Example
 
 ```java
-import java.util.Scanner;
+import java.util.Scanner; // Import Scanner to read user input
 
 public class MainClass {
     public static void main(String[] args) {
 
-        // Create a Scanner object
+        // Create a Scanner object to read input from the keyboard
         Scanner scan = new Scanner(System.in);
 
-        // Read a name
+        // Ask the user to enter their name
         System.out.print("Enter your name: ");
         String name = scan.nextLine();
 
-        // Read an age
+        // Ask the user to enter their age
         System.out.print("Enter your age: ");
         int age = scan.nextInt();
 
-        // Read a height
+        // Ask the user to enter their height
         System.out.print("Enter your height (in meters): ");
         double height = scan.nextDouble();
 
-        // Read a Boolean value
+        // Ask if the user is a student
         System.out.print("Are you a student? (true/false): ");
         boolean isStudent = scan.nextBoolean();
 
-        // Display information
-        System.out.println("\\nName: " + name);
+        // Display the user's information
+        System.out.println("\nName: " + name);
         System.out.println("Age: " + age);
         System.out.println("Height: " + height + " meters");
         System.out.println("Student: " + isStudent);
@@ -179,36 +206,43 @@ public class MainClass {
 
 ---
 
-## 3. Conditional Statements (Decision Making)
+# 3. Conditional Statements (Decision Making)
 
 Conditional statements execute different blocks of code based on Boolean expressions (`true` or `false`).
 
-### 3.1 Conditional Statements: Java vs. Python
+## 3.1 Conditional Statements: Java vs. Python
 
-| Concept | Python | Java |
-|---|---|---|
-| `if` | `if score >= 90:` | `if (score >= 90) { }` |
-| `else if` | `elif score >= 80:` | `else if (score >= 80) { }` |
-| `else` | `else:` | `else { }` |
-| Block definition | Indentation | Curly braces `{ }` |
-| Condition parentheses | Not required | Required |
-| Statement ending | No semicolon | Semicolon `;` |
+| Concept               | Python              | Java                        |
+| --------------------- | ------------------- | --------------------------- |
+| `if`                  | `if score >= 90:`   | `if (score >= 90) { }`      |
+| `else if`             | `elif score >= 80:` | `else if (score >= 80) { }` |
+| `else`                | `else:`             | `else { }`                  |
+| Block definition      | Indentation         | Curly braces `{ }`          |
+| Condition parentheses | Not required        | Required                    |
+| Statement ending      | No semicolon        | Semicolon `;`               |
 
-### 3.2 Example: Grade Calculator
+## 3.2 Python-to-Java Practice
 
-**Java Example:**
+Given the Python version, let's convert it into a Java program.
+
+\<details> \<summary>Show Solution\</summary>
 
 ```java
-int score = 85;
+public class MainClass {
+    public static void main(String[] args) {
 
-if (score >= 90) {
-    System.out.println("Grade: A");
-} else if (score >= 80) {
-    System.out.println("Grade: B");
-} else if (score >= 70) {
-    System.out.println("Grade: C");
-} else {
-    System.out.println("Grade: F");
+        int score = 85;
+
+        if (score >= 90) {
+            System.out.println("Grade: A");
+        } else if (score >= 80) {
+            System.out.println("Grade: B");
+        } else if (score >= 70) {
+            System.out.println("Grade: C");
+        } else {
+            System.out.println("Grade: F");
+        }
+    }
 }
 ```
 
@@ -218,45 +252,30 @@ if (score >= 90) {
 Grade: B
 ```
 
-**Python Version:**
-
-```python
-score = 85
-
-if score >= 90:
-    print("Grade: A")
-elif score >= 80:
-    print("Grade: B")
-elif score >= 70:
-    print("Grade: C")
-else:
-    print("Grade: F")
-```
-
-**Practice:** Given the Python version, convert the program into Java.
+\</details>
 
 ---
 
-## 4. Loops and Control Statements
+# 4. Loops and Control Statements
 
 Loops execute a block of code repeatedly while a condition is satisfied or for a specified number of iterations.
 
-### 4.1 Loops: Java vs. Python
+## 4.1 Loops and Control Statements: Java vs. Python
 
-| Concept | Python | Java |
-|---|---|---|
-| `while` | `while condition:` | `while (condition) { }` |
-| `do-while` | No built-in equivalent | `do { } while (condition);` |
-| `for` | `for i in range(5):` | `for (int i = 0; i < 5; i++) { }` |
-| Nested loops | Supported using indentation | Supported using `{ }` |
-| `break` | `break` | `break;` |
-| `continue` | `continue` | `continue;` |
-| Block definition | Indentation | Curly braces `{ }` |
-| Statement ending | No semicolon | Semicolon `;` |
+| Concept          | Python                      | Java                              |
+| ---------------- | --------------------------- | --------------------------------- |
+| `while`          | `while condition:`          | `while (condition) { }`           |
+| `do-while`       | No built-in equivalent      | `do { } while (condition);`       |
+| `for`            | `for i in range(5):`        | `for (int i = 0; i < 5; i++) { }` |
+| Nested loops     | Supported using indentation | Supported using `{ }`             |
+| `break`          | `break`                     | `break;`                          |
+| `continue`       | `continue`                  | `continue;`                       |
+| Block definition | Indentation                 | Curly braces `{ }`                |
+| Statement ending | No semicolon                | Semicolon `;`                     |
 
-### 4.2 `while` Loop
+## 4.2 `while` Loop
 
-Executes repeatedly while the condition is `true`.
+Executes repeatedly **while the condition is `true`**. Useful when the number of iterations is unknown.
 
 **Syntax:**
 
@@ -279,9 +298,9 @@ while (i <= 5) {
 
 **Key Point:** Update the loop variable to avoid an infinite loop.
 
-### 4.3 `do-while` Loop
+## 4.3 `do-while` Loop
 
-Executes the code block at least once before checking the condition.
+Executes the code block **at least once** before checking the condition.
 
 **Syntax:**
 
@@ -304,7 +323,7 @@ do {
 
 **Key Point:** The condition is checked after each iteration. Notice the semicolon (`;`) after `while (condition)`.
 
-### 4.4 `for` Loop
+## 4.4 `for` Loop
 
 Repeats a block of code using initialization, a condition, and an update expression.
 
@@ -330,7 +349,7 @@ for (int i = 1; i <= 10; i++) {
 - **Condition:** Checked before each iteration.
 - **Update:** Runs after each iteration.
 
-### 4.5 Nested `for` Loops
+## 4.5 Nested `for` Loops
 
 A nested loop is a loop inside another loop. The inner loop completes each iteration before the outer loop advances.
 
@@ -355,14 +374,13 @@ for (int i = 1; i <= 5; i++) {
 *****
 ```
 
-### 4.6 `break` and `continue`
+**Key Point:** Nested loops are useful for patterns, tables, and multidimensional arrays.
 
-| Statement | Purpose |
-|---|---|
-| `break` | Immediately terminates the innermost loop. |
-| `continue` | Skips the remaining code in the current iteration and moves to the next iteration. |
+## 4.6 `break` and `continue`
 
-**Example: `break`**
+**`break` Statement**
+
+The `break` statement immediately terminates the innermost loop.
 
 ```java
 for (int i = 0; i < 10; i++) {
@@ -379,7 +397,9 @@ for (int i = 0; i < 10; i++) {
 0 1 2 3 4
 ```
 
-**Example: `continue`**
+**`continue` Statement**
+
+The `continue` statement skips the remaining code in the current iteration and proceeds to the next iteration.
 
 ```java
 for (int i = 0; i < 5; i++) {
@@ -396,20 +416,36 @@ for (int i = 0; i < 5; i++) {
 0 1 3 4
 ```
 
+## 4.7 Loop Summary
+
+| Statement    | Purpose                                              |
+| ------------ | ---------------------------------------------------- |
+| `while`      | Repeats while a condition is `true`.                 |
+| `do-while`   | Executes at least once, then checks the condition.   |
+| `for`        | Repeats using initialization, condition, and update. |
+| Nested loops | Places one loop inside another.                      |
+| `break`      | Terminates the innermost loop.                       |
+| `continue`   | Skips the current iteration.                         |
+
 ---
 
-## 5. Java Strings and Character Processing
+# 5. Java Strings and Text Processing
 
-A `String` is an object that represents a sequence of characters. String literals are enclosed in double quotation marks (`" "`).
+A **`String`** is an object that represents a sequence of characters. String literals are enclosed in double quotes (`" "`).
 
-### 5.1 `char` vs. `String`
+## 5.1 `char` vs. `String`
 
-| Type | Description | Example |
-|---|---|---|
-| `char` | Stores a single character using single quotes | `char grade = 'A';` |
-| `String` | Stores a sequence of characters using double quotes | `String courseName = "CS 1336";` |
+- **`char`**: Stores a single character using single quotes (`' '`).
+- **`String`**: Represents a sequence of characters using double quotes (`" "`).
 
-### 5.2 String Indexing
+**Example:**
+
+```java
+char grade = 'A';
+String courseName = "CS 1336";
+```
+
+## 5.2 String Indexing
 
 String indexes start at `0`.
 
@@ -422,16 +458,16 @@ System.out.println(text.charAt(0)); // J
 System.out.println(text.charAt(3)); // a
 ```
 
-**String Index Positions:**
+For `"Java"`:
 
 ```text
  J   a   v   a
  0   1   2   3
 ```
 
-### 5.3 String Concatenation
+## 5.3 String Concatenation
 
-The `+` operator combines strings.
+The `+` operator can be used to combine strings.
 
 **Example:**
 
@@ -451,64 +487,3 @@ int age = 20;
 
 System.out.println("Age: " + age); // Age: 20
 ```
-
-### 5.4 Common String Methods
-
-| Method | Description | Example |
-|---|---|---|
-| `length()` | Returns the number of characters | `text.length()` |
-| `charAt(index)` | Returns the character at an index | `text.charAt(0)` |
-| `toUpperCase()` | Converts to uppercase | `text.toUpperCase()` |
-| `toLowerCase()` | Converts to lowercase | `text.toLowerCase()` |
-| `equals()` | Compares two strings | `text.equals("Java")` |
-| `equalsIgnoreCase()` | Compares strings ignoring case | `text.equalsIgnoreCase("java")` |
-| `contains()` | Checks whether a string contains text | `text.contains("av")` |
-| `substring()` | Extracts part of a string | `text.substring(0, 2)` |
-| `indexOf()` | Finds the position of a character or text | `text.indexOf("a")` |
-| `trim()` | Removes leading and trailing whitespace | `text.trim()` |
-
-**Example:**
-
-```java
-String text = "Java Programming";
-
-System.out.println(text.length());
-System.out.println(text.toUpperCase());
-System.out.println(text.substring(0, 4));
-System.out.println(text.contains("Java"));
-```
-
-### 5.5 The Character Class
-
-Java provides the `Character` class with useful methods for working with individual characters.
-
-| Method | Description | Example |
-|---|---|---|
-| `Character.isLetter(ch)` | Checks whether a character is a letter | `Character.isLetter('A')` |
-| `Character.isDigit(ch)` | Checks whether a character is a digit | `Character.isDigit('5')` |
-| `Character.isWhitespace(ch)` | Checks whether a character is whitespace | `Character.isWhitespace(' ')` |
-| `Character.toUpperCase(ch)` | Converts a character to uppercase | `Character.toUpperCase('a')` |
-| `Character.toLowerCase(ch)` | Converts a character to lowercase | `Character.toLowerCase('A')` |
-
-**Example:**
-
-```java
-char ch = 'a';
-
-System.out.println(Character.isLetter(ch));
-System.out.println(Character.isDigit(ch));
-System.out.println(Character.toUpperCase(ch));
-```
-
-**Output:**
-
-```text
-true
-false
-A
-```
-
----
-
-
-**Remember:** Java bytecode can run on different operating systems as long as a compatible JVM is available.
