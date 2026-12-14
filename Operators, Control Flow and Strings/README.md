@@ -199,7 +199,7 @@ Conditional statements execute different blocks of code based on Boolean express
 
 Given the Python version, let's convert it into a Java program.
 
-\<details> \<summary>Show Solution\</summary>
+<details> <summary>Show Solution</summary>
 
 ```java
 public class MainClass {
@@ -226,7 +226,7 @@ public class MainClass {
 Grade: B
 ```
 
-\</details>
+</details>
 
 ---
 
