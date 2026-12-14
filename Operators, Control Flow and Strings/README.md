@@ -39,8 +39,8 @@ Let's try to run this program:
 
 [Click here to open the Java code in Python Tutor](https://pythontutor.com/visualize.html)
 
-\<details>
-\<summary>Show Solution\</summary>
+<details>
+<summary>Show Solution\</summary>
 
 ```java
 public class MainClass {
