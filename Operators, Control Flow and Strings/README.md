@@ -1,4 +1,4 @@
-# Module 2: Java Basics – Operators, Control Flow, and Strings
+# Module 2: Java Basics – Operators, I/O, Control Flow, and Strings
 
 In this module, you will learn how to use Java operators to perform calculations, work with console input and output, make decisions using conditional statements, and control program execution using loops. You will also learn how to manipulate text using Java's `String` and `Character` classes.
 
