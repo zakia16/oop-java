@@ -56,7 +56,7 @@ public class MainClass {
 }
 ```
 
-\</details>
+</details>
 
 ### 1.2 Important Concepts to Remember
 
