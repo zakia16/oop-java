@@ -386,7 +386,7 @@ A **`String`** is an object that represents a sequence of characters. String lit
 
 ```java
 char grade = 'A';
-String courseName = "CS 1336";
+String courseName = "CS 1337";
 ```
 
 ## 5.2 String Indexing
