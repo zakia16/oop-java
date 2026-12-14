@@ -37,7 +37,7 @@ Operators are symbols that perform operations on variables and values. Java prov
 
 Let's try to run this program:
 
-[Click here to open the Java code in Python Tutor](https://pythontutor.com/visualize.html)
+[Click here to open the Java code in Python Tutor](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20int%20x%20%3D%205%3B%0A%20%20%20%20int%20y%20%3D%20x%2B%2B%3B%0A%20%20%20%20%0A%20%20%20%20System.out.println%28x%29%3B%0A%20%20%20%20System.out.println%28y%29%3B%0A%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
 
 <details>
 <summary>Show Solution</summary>
