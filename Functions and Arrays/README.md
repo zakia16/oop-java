@@ -4,21 +4,6 @@
 This chapter introduces fixed-size one-dimensional arrays and Java methods. You will learn how to store and process multiple values using arrays, define and call methods, and use parameters and return values to organize your programs. Examples comparing Java with Python will help you understand the differences between the two languages.
 
 
-
-<img width="876" height="481" alt="image" src="https://github.com/user-attachments/assets/5b1661fc-b847-4e9a-8e9e-75cb23cc73ae" />
-
-
-
-## How Java Works Under the Hood
-
-Java is known as a **compiler-interpreter** language because it uses **both compilation and interpretation** to execute a program.     
-Java uses a two-step execution model: **compilation** and **JVM execution**.
-
-
-<img width="1207" height="467" alt="image" src="https://github.com/user-attachments/assets/b3a0b2df-aef7-4377-abea-b14ddc343b12" />
-
-More on: https://www.geeksforgeeks.org/java/why-java-is-called-a-compiler-interpreter-language/
-
 ---
 
 ## 3.1 Arrays
@@ -879,68 +864,30 @@ Java uses both compilation and JVM execution. First, the Java compiler translate
 
 Let's take a closer look at how Java works behind the scenes.
 
+
+<img width="876" height="481" alt="image" src="https://github.com/user-attachments/assets/5b1661fc-b847-4e9a-8e9e-75cb23cc73ae" />
+
+   
+Java uses a two-step execution model: **compilation** and **JVM execution**.
+
+
+
+
+
+
 ### 3.4.1 Java Compilation and Execution
+
+Java is known as a **compiler-interpreter** language because it uses **both compilation and interpretation** to execute a program.  
 
 Java follows a two-step execution process:
 
 1. **Compilation:** The Java compiler translates the source code into bytecode.
 2. **Execution:** The JVM loads and executes the bytecode.
 
-**Step 1: Write Java Source Code**
 
-Programmers write Java code and save it in a file with the `.java` extension.
+<img width="1207" height="467" alt="image" src="https://github.com/user-attachments/assets/b3a0b2df-aef7-4377-abea-b14ddc343b12" />
+More on: https://www.geeksforgeeks.org/java/why-java-is-called-a-compiler-interpreter-language/
 
-For example:
-
-```java
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
-}
-```
-
-The file is saved as:
-
-```text
-HelloWorld.java
-```
-
-**Step 2: Compile the Source Code**
-
-The Java compiler (`javac`) translates the source code into bytecode.
-
-Run the following command in the terminal:
-
-```bash
-javac HelloWorld.java
-```
-
-If compilation is successful, Java generates a file named:
-
-```text
-HelloWorld.class
-```
-
-This file contains Java bytecode.
-
-**Step 3: Execute the Bytecode**
-
-The Java Virtual Machine (JVM) executes the bytecode.
-
-Run the following command:
-
-```bash
-java HelloWorld
-```
-
-**Output:**
-
-```text
-Hello, World!
-```
-
-Notice that we use `java HelloWorld`, not `java HelloWorld.class`.
 
 ### 3.4.2 What Is Bytecode?
 
@@ -1004,23 +951,6 @@ Java and Python both execute programs, but their execution processes are differe
 
 ---
 
-## Module 3 Review
-
-By the end of this module, you should be able to:
-
-- Declare and initialize one-dimensional arrays.
-- Access and modify array elements using indexes.
-- Explain why Java arrays cannot be printed directly using `System.out.println()`.
-- Print array elements using loops and `Arrays.toString()`.
-- Use standard and enhanced `for` loops to process arrays.
-- Perform common array operations, such as calculating a sum, finding a maximum, and searching for a value.
-- Define and call Java methods.
-- Explain the difference between methods with return values and `void` methods.
-- Identify parameters and arguments.
-- Explain how Java source code is compiled into bytecode and executed by the JVM.
-- Describe the relationship between the JDK, JRE, and JVM.
-
----
 
 **Coming Next: Week 4 – Classes and Objects**
 
