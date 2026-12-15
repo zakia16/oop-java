@@ -21,155 +21,102 @@ More on: https://www.geeksforgeeks.org/java/why-java-is-called-a-compiler-interp
 
 ---
 
-## 3.1 Fixed-Size 1D Arrays
+## 3.1 Arrays
 
-An **array** is a fixed-size container that stores multiple elements of the same data type. Each element is identified by an index, starting at `0`.
+An **array** is a fixed-size container that stores multiple elements of the same data type. 
 
-For example, instead of creating five separate variables to store exam scores, we can use one array.
+### 3.1.X Python vs. Java: Arrays
 
-### 3.1.1 Declaring and Initializing Arrays
+Python and Java both use indexes to access elements, starting at `0`. However, they differ in how arrays (lists in Python) are created and used.
 
-There are two common ways to create an array in Java.
+| Concept | Python | Java |
+|---|---|---|
+| Create an array/list | `grades = [98, 75, 82]` | `int[] grades = {98, 75, 82};` |
+| Access an element | `grades[0]` | `grades[0]` |
+| Modify an element | `grades[1] = 90` | `grades[1] = 90;` |
+| Get the length | `len(grades)` | `grades.length` |
+| Print all elements | `print(grades)` | Use a `for` loop |
+| Add an element | `grades.append(90)` | Create a new, larger array and copy the existing elements. |
 
-**Method 1: Create an array with a specified size**
+**Example:**
 
-```java
-// Create an integer array with 5 elements
-int[] scores = new int[5];
-```
-
-This creates an array with five elements. The valid indexes are `0` through `4`.
-
-**Method 2: Initialize an array with values**
-
-```java
-int[] numbers = {10, 20, 30, 40, 50};
-```
-
-Java automatically determines the size based on the number of values.
-
-**Python vs. Java**
-
-In Python, we can create a list:
+**Python:**
 
 ```python
-numbers = [10, 20, 30, 40, 50]
+grades = [98, 75, 82]
+
+print(grades[0])
+print(grades[2])
+print(len(grades))
+
+# Add an element
+grades.append(90)
+
+print(grades)
 ```
 
-In Java, we use an array:
+**Output:**
 
-```java
-int[] numbers = {10, 20, 30, 40, 50};
+```text
+98
+82
+3
+[98, 75, 82, 90]
 ```
 
-**Key Point:** A Java array has a fixed size after it is created. You cannot add or remove elements to change its size.
-
-### 3.1.2 Accessing and Modifying Elements
-
-We use the index to access or change an element in an array.
+**Java:**
 
 ```java
-int[] ages = {18, 20, 22, 25};
+public class Main {
+    public static void main(String[] args) {
 
-// Access the first element
-System.out.println(ages[0]); // 18
+        int[] grades = {98, 75, 82};
 
-// Modify the second element
-ages[1] = 21;
+        System.out.println(grades[0]);
+        System.out.println(grades[2]);
+        System.out.println(grades.length);
 
-System.out.println(ages[1]); // 21
+        // Create a new array with a larger size
+        int[] newGrades = new int[4];
 
-// Get the number of elements
-System.out.println(ages.length); // 4
-```
+        // Copy the existing elements
+        for (int i = 0; i < grades.length; i++) {
+            newGrades[i] = grades[i];
+        }
 
-**Important Points:**
+        // Add a new element
+        newGrades[3] = 90;
 
-- Array indexes start at `0`.
-- Use `array[index]` to access or modify an element.
-- Use `array.length` to get the number of elements.
-- Valid indexes range from `0` to `array.length - 1`.
-
-Accessing an invalid index causes an `ArrayIndexOutOfBoundsException`.
-
-```java
-int[] ages = {18, 20, 22, 25};
-
-// Invalid index
-System.out.println(ages[4]);
-```
-
-The valid indexes are `0`, `1`, `2`, and `3`. Index `4` does not exist.
-
-### 3.1.3 Iterating Over Arrays
-
-We can use loops to access each element in an array. Java provides two common ways to iterate over arrays.
-
-#### Standard `for` Loop
-
-Use a standard `for` loop when you need the index.
-
-```java
-int[] values = {5, 10, 15, 20};
-
-for (int i = 0; i < values.length; i++) {
-    System.out.println("Index " + i + ": " + values[i]);
+        // Print all elements
+        for (int i = 0; i < newGrades.length; i++) {
+            System.out.println(newGrades[i]);
+        }
+    }
 }
 ```
 
 **Output:**
 
 ```text
-Index 0: 5
-Index 1: 10
-Index 2: 15
-Index 3: 20
+98
+82
+3
+98
+75
+82
+90
 ```
 
-Notice that the loop condition uses `i < values.length`. This ensures that the loop stops before reaching an invalid index.
+**Note:**
+- Python lists can grow or shrink as elements are added or removed.
+- Java arrays have a fixed size after creation.
+- Java requires the array's element data type to be declared.
+- To add an element to a Java array, you must create a new, larger array.
+  
+---
 
-#### Enhanced `for-each` Loop
 
-Use an enhanced `for` loop when you only need to access each element and do not need its index.
 
-```java
-String[] fruits = {"Apple", "Banana", "Cherry"};
-
-for (String fruit : fruits) {
-    System.out.println(fruit);
-}
-```
-
-**Output:**
-
-```text
-Apple
-Banana
-Cherry
-```
-
-**Java vs. Python**
-
-The enhanced `for` loop in Java is similar to a `for` loop in Python.
-
-Python:
-
-```python
-fruits = ["Apple", "Banana", "Cherry"]
-
-for fruit in fruits:
-    print(fruit)
-```
-
-Java:
-
-```java
-String[] fruits = {"Apple", "Banana", "Cherry"};
-
-for (String fruit : fruits) {
-    System.out.println(fruit);
-}
-```
 
 ### 3.1.4 Array Default Values
 
