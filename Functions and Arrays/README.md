@@ -9,8 +9,9 @@ This chapter introduces fixed-size one-dimensional arrays and Java methods. You 
 
 
 
-## 1.3 Compiler Theory: How Java Works Under the Hood
+## How Java Works Under the Hood
 
+Java is known as a **compiler-interpreter** language because it uses both compilation and interpretation to execute a program. 
 Java uses a two-step execution model: **compilation** and **JVM execution**.
 
 <img width="800" height="401" alt="image" src="https://github.com/user-attachments/assets/4f2438b9-481b-4828-948c-a152e193e0fc" />
