@@ -5,7 +5,8 @@ This chapter introduces fixed-size one-dimensional arrays and Java methods. You 
 
 
 
-![Uploading image.png…]()
+<img width="876" height="481" alt="image" src="https://github.com/user-attachments/assets/5b1661fc-b847-4e9a-8e9e-75cb23cc73ae" />
+
 
 
 ## 1.3 Compiler Theory: How Java Works Under the Hood
