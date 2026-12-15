@@ -195,6 +195,9 @@ Conditional statements execute different blocks of code based on Boolean express
 | Condition parentheses | Not required        | Required                    |
 | Statement ending      | No semicolon        | Semicolon `;`               |
 
+**Note: Java uses round braces `()` for conditions and curly braces `{}` for scope.**
+
+
 ## 3.2 Python-to-Java Practice
 
 Given the Python version, let's convert it into a Java program.
