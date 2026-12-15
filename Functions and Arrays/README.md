@@ -8,7 +8,7 @@ In this module, you will learn how to store and process multiple values using ar
 
 An **array** is a fixed-size container that stores multiple elements of the same data type. 
 
-### 3.1.X Python vs. Java: Arrays
+### 3.1.1 Python vs. Java: Arrays
 
 Python and Java both use indexes to access elements, starting at `0`. However, they differ in how arrays (lists in Python) are created and used.
 
