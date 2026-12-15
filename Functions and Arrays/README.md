@@ -17,7 +17,7 @@ Java uses a two-step execution model: **compilation** and **JVM execution**.
 
 <img width="1207" height="467" alt="image" src="https://github.com/user-attachments/assets/b3a0b2df-aef7-4377-abea-b14ddc343b12" />
 
-
+More on: https://www.geeksforgeeks.org/java/why-java-is-called-a-compiler-interpreter-language/
 
 ---
 
