@@ -1,10 +1,8 @@
 
-# Week 3: Java Arrays and Methods
+# Module 3: Java Arrays, Methods, and Program Execution
 
-This chapter introduces fixed-size one-dimensional arrays and Java methods. You will learn how to store and process multiple values using arrays, define and call methods, and use parameters and return values to organize your programs. Examples comparing Java with Python will help you understand the differences between the two languages.
+In this module, you will learn how to store and process multiple values using arrays and organize your code using methods. You will also explore how Java programs are compiled and executed. Examples comparing Java with Python will help you understand the differences between the two languages.
 
-
----
 
 ## 3.1 Arrays
 
