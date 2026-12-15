@@ -17,7 +17,7 @@ Operators are symbols that perform operations on variables and values. Java prov
 | Operator Type | Category          | Operators                               | Example                          | Result             |
 | ------------- | ----------------- | --------------------------------------- | -------------------------------- | ------------------ |
 | Unary         | Postfix           | `x++`, `x--`                            | `x = 5;`<br>`y = x++;`           | `y = 5, x = 6`     |
-| Unary         | Prefix            | `++x`, `--x`, `!`                       | `x = 5;`<br>`y = ++x;`           | `y = 6, x = 6`     |
+| Unary         | Prefix            | `++x`, `--x`                            | `x = 5;`<br>`y = ++x;`           | `y = 6, x = 6`     |
 | Arithmetic    | Multiplicative    | `*`, `/`, `%`                           | `10 * 3`<br>`10 / 3`<br>`10 % 3` | `30`<br>`3`<br>`1` |
 | Arithmetic    | Additive          | `+`, `-`                                | `10 + 3`<br>`10 - 3`             | `13`<br>`7`        |
 | Shift         | Bit Shift         | `<<`, `>>`, `>>>`                       | `8 << 1`                         | `16`               |
