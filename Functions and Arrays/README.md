@@ -11,15 +11,13 @@ This chapter introduces fixed-size one-dimensional arrays and Java methods. You 
 
 ## How Java Works Under the Hood
 
-Java is known as a **compiler-interpreter** language because it uses both compilation and interpretation to execute a program. 
+Java is known as a **compiler-interpreter** language because it uses **both compilation and interpretation** to execute a program.     
 Java uses a two-step execution model: **compilation** and **JVM execution**.
 
-<img width="800" height="401" alt="image" src="https://github.com/user-attachments/assets/4f2438b9-481b-4828-948c-a152e193e0fc" />
 
-1. **Compilation:** `javac` converts `.java` source code into `.class` bytecode.
-2. **Execution:** The JVM executes the bytecode and may use **JIT compilation** to convert frequently executed code into native machine code.
-3. **Portability:** The same bytecode can run on different operating systems with a compatible JVM.
-4. **Error Detection:** The compiler catches many errors before the program runs.
+<img width="1207" height="467" alt="image" src="https://github.com/user-attachments/assets/b3a0b2df-aef7-4377-abea-b14ddc343b12" />
+
+
 
 ---
 
