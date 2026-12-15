@@ -23,9 +23,6 @@ Operators are symbols that perform operations on variables and values. Java prov
 | Shift         | Bit Shift         | `<<`, `>>`, `>>>`                       | `8 << 1`                         | `16`               |
 | Relational    | Comparison        | `<`, `>`, `<=`, `>=`, `instanceof`      | `10 >= 10`                       | `true`             |
 | Equality      | Equality          | `==`, `!=`                              | `10 == 10`<br>`10 != 5`          | `true`<br>`true`   |
-| Bitwise       | AND               | `&`                                     | `5 & 3`                          | `1`                |
-| Bitwise       | XOR               | `^`                                     | `5 ^ 3`                          | `6`                |
-| Bitwise       | OR                | `\|`                                    | `5 \| 3`                         | `7`                |
 | Logical       | AND               | `&&`                                    | `true && false`                  | `false`            |
 | Logical       | OR                | `\|\|`                                  | `true \|\| false`                | `true`             |
 | Logical       | NOT               | `!`                                     | `!true`                          | `false`            |
