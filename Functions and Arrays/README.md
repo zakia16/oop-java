@@ -8,13 +8,6 @@ This chapter introduces fixed-size one-dimensional arrays and Java methods. You 
 
 Java uses a two-step execution model: **compilation** and **JVM execution**.
 
-```text
-+--------------------+       javac       +--------------------+       JVM       +----------------------+
-|   Java Source Code |  -------------->  |    Java Bytecode   |  ------------> | Native Machine Code |
-|   HelloWorld.java  |    Compilation    |   HelloWorld.class |    Execution    |     Hardware / OS    |
-+--------------------+                   +--------------------+                 +----------------------+
-```
-
 <img width="800" height="401" alt="image" src="https://github.com/user-attachments/assets/4f2438b9-481b-4828-948c-a152e193e0fc" />
 
 1. **Compilation:** `javac` converts `.java` source code into `.class` bytecode.
