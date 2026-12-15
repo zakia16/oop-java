@@ -99,50 +99,7 @@ public class Main {
 ---
 
 
-
-
-### 3.1.4 Array Default Values
-
-When an array is created using `new`, Java automatically assigns default values to its elements.
-
-| Data Type | Default Value |
-|---|---|
-| `int`, `long`, `short`, `byte` | `0` |
-| `double`, `float` | `0.0` |
-| `char` | `'\u0000'` |
-| `boolean` | `false` |
-| Reference types (such as `String`) | `null` |
-
-**Example:**
-
-```java
-public class ArrayDefaults {
-    public static void main(String[] args) {
-        int[] numbers = new int[3];
-        double[] prices = new double[3];
-        boolean[] results = new boolean[3];
-        String[] names = new String[3];
-
-        System.out.println(numbers[0]);
-        System.out.println(prices[0]);
-        System.out.println(results[0]);
-        System.out.println(names[0]);
-    }
-}
-```
-
-**Output:**
-
-```text
-0
-0.0
-false
-null
-```
-
-**Remember:** These default values apply to array elements when an array is created. They are not automatically assigned to ordinary local variables.
-
-### 3.1.5 Common Array Operations
+### 3.1.2 Common Array Operations
 
 Let's look at some common operations we can perform using arrays.
 
@@ -154,8 +111,8 @@ Suppose we have an array of exam scores and want to calculate their total.
 int[] scores = {10, 20, 30};
 int sum = 0;
 
-for (int score : scores) {
-    sum += score;
+for (int i = 0; i < scores.length; i++) {
+    sum += scores[i];
 }
 
 System.out.println("Total: " + sum);
@@ -177,9 +134,9 @@ int[] numbers = {10, 45, 20, 30};
 // Assume the first element is the maximum
 int max = numbers[0];
 
-for (int number : numbers) {
-    if (number > max) {
-        max = number;
+for (int i = 0; i < numbers.length; i++) {
+    if (numbers[i] > max) {
+        max = numbers[i];
     }
 }
 
@@ -201,8 +158,8 @@ int[] numbers = {10, 20, 30, 40};
 int target = 30;
 boolean found = false;
 
-for (int number : numbers) {
-    if (number == target) {
+for (int i = 0; i < numbers.length; i++) {
+    if (numbers[i] == target) {
         found = true;
         break;
     }
