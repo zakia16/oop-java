@@ -169,75 +169,7 @@ Let's break down the method:
 | `int a, int b` | Parameters |
 | `return a + b;` | Returns the result |
 
-The return type tells Java what kind of value the method sends back.
 
-For example:
-
-```java
-public static double calculateAverage(double a, double b) {
-    return (a + b) / 2;
-}
-```
-
-When the method is called, the argument is passed to the parameter.
-
-#### Multiple Parameters
-
-A method can accept multiple parameters.
-
-```java
-public static void printMessage(String message, String extraText) {
-    System.out.println(message + extraText);
-}
-
-public static void main(String[] args) {
-    printMessage("Hello, Java", "!");
-}
-```
-
-**Output:**
-
-```text
-Hello, Java!
-```
-
-Notice that each parameter has a declared data type.
-
-When calling the method, provide the actual values without declaring their types.
-
-```java
-printMessage("Hello, Java", "!");
-```
-
-Do not write:
-
-```java
-// Incorrect
-printMessage(String "Hello, Java", String "!");
-```
-
-#### Python vs. Java
-
-Python:
-
-```python
-def add(a, b):
-    return a + b
-
-print(add(3, 4))
-```
-
-Java:
-
-```java
-public static int add(int a, int b) {
-    return a + b;
-}
-
-public static void main(String[] args) {
-    System.out.println(add(3, 4));
-}
-```
 
 | Python | Java |
 |---|---|
