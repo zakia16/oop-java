@@ -158,8 +158,8 @@ In Python, functions are defined using `def` and can exist outside a class. In J
 | **With parameters, with return (method that returns a value)** | `def add(a, b):`<br/> `    return a + b` | `public static int add(int a, int b) {`<br/> `    return a + b;`<br/> `}` |
 
 
-Let's break down the method:
 
+Let's break down the method:
 <img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/1965ef48-c2cb-4fd3-a7ec-c4baafa4fa98" />
 
 
