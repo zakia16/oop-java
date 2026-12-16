@@ -160,57 +160,27 @@ In Python, functions are defined using `def` and can exist outside a class. In J
 
 Let's break down the method:
 
-| Part | Description |
-|---|---|
-| `public` | Access modifier |
-| `static` | Allows the method to be called without creating an object |
-| `int` | Return type |
-| `add` | Method name |
-| `int a, int b` | Parameters |
-| `return a + b;` | Returns the result |
+<img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/1965ef48-c2cb-4fd3-a7ec-c4baafa4fa98" />
 
 
+**Note:** 
+- `static` means that the method belongs to the Main class and not an object of the Main class. You will learn more about objects and how to access methods through objects later lectures |
+- Python uses `def`; Java uses a return type and method name.
+- Java requires declared data types for parameters.
+- Java uses `void` when a method does not return a value.
+- Java methods must belong to a class.
 
-| Python | Java |
-|---|---|
-| Uses `def` to define a function | Uses a return type and method name |
-| No explicit return type required | Return type must be declared |
-| Parameters do not require declared types | Parameter types must be declared |
-| Functions can exist outside classes | Methods must belong to classes |
+
 
 ### 3.2.4 Advantages of Methods
 
 Methods make programs easier to read, reuse, test, and maintain.
 
-Consider a program that needs to calculate the total of several sets of numbers. Instead of writing the same calculation multiple times, we can create one method and call it whenever needed.
-
-For example:
-
-```java
-public static int calculateTotal(int a, int b) {
-    return a + b;
-}
-
-public static void main(String[] args) {
-    System.out.println(calculateTotal(10, 20));
-    System.out.println(calculateTotal(5, 15));
-    System.out.println(calculateTotal(8, 12));
-}
-```
-
-**Output:**
-
-```text
-30
-20
-20
-```
-
-The same method is reused with different arguments.
 
 <img width="815" height="500" alt="Functions help organize and reuse code" src="https://github.com/user-attachments/assets/c3530a5c-c622-4085-bf70-fe1e7e2ed021" />
 
-Methods help organize program logic and avoid repeating code. As programs grow, Java also provides classes and objects to organize related data and behavior together. We will explore this in the following chapters.
+Methods help organize program logic and avoid repeating code.   
+As programs grow, Java also provides classes and objects to organize related data and behavior together. We will explore this in the following chapters.
 
 
 ---
