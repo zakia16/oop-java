@@ -178,7 +178,7 @@ Practice using Java methods by completing this coding challenge.
 
 #### Instructions
 
-Inside the `Main` class:
+Inside the class:
 
 1. Create a `static` method named `welcomeMessage`.
 2. Print `Welcome to Java!` inside the method.
