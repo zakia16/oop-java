@@ -110,32 +110,8 @@ System.out.println("Total: " + sum);
 Total: 60
 ```
 
-#### Example 2: Find the Maximum Value
 
-We can use a loop to find the largest value in an array.
-
-```java
-int[] numbers = {10, 45, 20, 30};
-
-// Assume the first element is the maximum
-int max = numbers[0];
-
-for (int i = 0; i < numbers.length; i++) {
-    if (numbers[i] > max) {
-        max = numbers[i];
-    }
-}
-
-System.out.println("Maximum: " + max);
-```
-
-**Output:**
-
-```text
-Maximum: 45
-```
-
-#### Example 3: Search for a Value
+#### Example 2: Search for a Value
 
 We can search an array to determine whether a particular value exists.
 
