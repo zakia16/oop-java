@@ -75,7 +75,6 @@ public class Main {
 
 </details>
 
-```
 
 **Note:**
 - Python lists can grow or shrink as elements are added or removed.
