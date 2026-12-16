@@ -27,10 +27,9 @@ Python and Java both use indexes to access elements, starting at `0`. However, t
 ## 3.2 Python-to-Java Practice
 
 Given the Python version, let's convert it into a Java program.
-[Click here to Begin](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%0A%20%20%20%20//%20TODO%3A%20Replace%20these%20Python%20code%20with%20their%20Java%20equivalents%0A%20%20%20%20score%20%3D%2085%0A%0A%20%20%20%20if%20score%20%3E%3D%2090%3A%0A%20%20%20%20%20%20%20%20print%28%22Grade%3A%20A%22%29%0A%20%20%20%20elif%20score%20%3E%3D%2080%3A%0A%20%20%20%20%20%20%20%20print%28%22Grade%3A%20B%22%29%0A%20%20%20%20elif%20score%20%3E%3D%2070%3A%0A%20%20%20%20%20%20%20%20print%28%22Grade%3A%20C%22%29%0A%20%20%20%20else%3A%0A%20%20%20%20%20%20%20%20print%28%22Grade%3A%20F%22%29%0A%20%20%20%20%20%20%20%20%20%20%0A%20%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
+[Click here to Begin](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20//%20TODO%3A%20Replace%20these%20Python%20code%20with%20their%20Java%20equivalents%0A%20%20%20%20%20%20grades%20%3D%20%5B98,%2075,%2082%5D%0A%0A%20%20%20%20%20%20print%28grades%5B0%5D%29%0A%20%20%20%20%20%20print%28grades%5B2%5D%29%0A%20%20%20%20%20%20print%28len%28grades%29%29%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20%23%20Add%20an%20element%0A%20%20%20%20%20%20grades.append%2890%29%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20print%28grades%29%20%20%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20/*%0A%20%20%20%20%20%2098%0A%20%20%20%20%20%2082%0A%20%20%20%20%20%203%0A%20%20%20%20%20%20%5B98,%2075,%2082,%2090%5D%0A%20%20%20%20%20%20*/%0A%0A%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
 
 <details> <summary>Show Solution</summary>
-
 
 ```java
 public class Main {
