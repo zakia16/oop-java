@@ -149,7 +149,7 @@ In Python, functions are defined using `def` and can exist outside a class. In J
 
 
 
-### Python vs. Java: Methods and Functions
+### 3.2.1 Python vs. Java: Methods and Functions
 
 | Example | Python | Java |
 |---|---|---|
@@ -168,14 +168,14 @@ Let's break down the method:
 - Python uses `def`; Java uses a return type and method name.
 - Java requires declared data types for parameters.
 - Java uses `void` when a method does not return a value.
-- Java methods must belong to a class.
+- Java methods must belong to a `class`.
 
 
 
-### 3.2.4 Advantages of Methods
+### 3.2.2 Advantages of Methods
+
 
 Methods make programs easier to read, reuse, test, and maintain.
-
 
 <img width="815" height="500" alt="Functions help organize and reuse code" src="https://github.com/user-attachments/assets/c3530a5c-c622-4085-bf70-fe1e7e2ed021" />
 
