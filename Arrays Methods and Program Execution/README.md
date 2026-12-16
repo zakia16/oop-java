@@ -172,7 +172,36 @@ Let's break down the method:
 
 
 
-### 3.2.2 Advantages of Methods
+### 3.2.2 Java Methods Practice
+
+Practice using Java methods by completing this coding challenge.
+
+#### Instructions
+
+Inside the `Main` class:
+
+1. Create a `static` method named `welcomeMessage`.
+2. Print `Welcome to Java!` inside the method.
+3. Call `welcomeMessage()` from `main()`.
+
+**Starter Code:**
+
+```java
+public class MainClass {
+
+    // Create your welcomeMessage() method here
+
+
+    public static void main(String[] args) {
+        // Call welcomeMessage() here
+
+    }
+}
+```
+
+
+
+### 3.2.3 Advantages of Methods
 
 
 Methods make programs easier to read, reuse, test, and maintain.
