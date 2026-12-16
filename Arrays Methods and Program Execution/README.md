@@ -158,18 +158,6 @@ In Python, functions are defined using `def` and can exist outside a class. In J
 | **With parameters, with return (method that returns a value)** | `def add(a, b):`<br/> `    return a + b` | `public static int add(int a, int b) {`<br/> `    return a + b;`<br/> `}` |
 
 
-### 3.2.1 Methods That Return Values
-
-A method can perform a calculation and return the result using the `return` statement.
-
-**Example:**
-
-```java
-public static int add(int a, int b) {
-    return a + b;
-}
-```
-
 Let's break down the method:
 
 | Part | Description |
@@ -190,90 +178,6 @@ public static double calculateAverage(double a, double b) {
     return (a + b) / 2;
 }
 ```
-
-This method returns a `double` value.
-
-### 3.2.2 `void` Methods
-
-Not every method needs to return a value.
-
-A `void` method performs an action but does not return a result.
-
-**Example:**
-
-```java
-public static void displayMessage() {
-    System.out.println("Hello, Java!");
-}
-```
-
-Because this method does not return a value, its return type is `void`.
-
-### Complete Example
-
-Let's put both methods inside a class and call them from `main()`.
-
-```java
-public class Calculator {
-
-    // Method that returns an integer
-    public static int add(int a, int b) {
-        return a + b;
-    }
-
-    // Method that does not return a value
-    public static void displayMessage() {
-        System.out.println("Hello, Java!");
-    }
-
-    public static void main(String[] args) {
-        System.out.println(add(3, 4));
-
-        displayMessage();
-    }
-}
-```
-
-**Output:**
-
-```text
-7
-Hello, Java!
-```
-
-The program begins executing in `main()`.
-
-1. `add(3, 4)` calls the `add()` method and returns `7`.
-2. `displayMessage()` calls the method that prints a message.
-
-**Key Point:** A method does not execute just because it is defined. It must be called for its code to run.
-
-### 3.2.3 Parameters and Arguments
-
-**Parameters** are variables listed in a method definition. **Arguments** are the actual values supplied when calling the method.
-
-Consider this example:
-
-```java
-public static void printMessage(String message) {
-    System.out.println(message);
-}
-
-public static void main(String[] args) {
-    printMessage("Hello, Java!");
-}
-```
-
-**Output:**
-
-```text
-Hello, Java!
-```
-
-Here:
-
-- `message` is the parameter.
-- `"Hello, Java!"` is the argument.
 
 When the method is called, the argument is passed to the parameter.
 
