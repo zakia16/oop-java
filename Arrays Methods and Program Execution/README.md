@@ -242,12 +242,6 @@ More on: https://www.geeksforgeeks.org/java/why-java-is-called-a-compiler-interp
 Because Java bytecode can run on different systems that have compatible JVMs, Java supports the idea of **Write Once, Run Anywhere (WORA)**.
 
 
-### What Is the JVM?
-
-The **Java Virtual Machine (JVM)** is the runtime environment that executes Java bytecode.
-The JVM can execute bytecode through interpretation and Just-In-Time (JIT) compilation.
-
-
 ### JDK, JRE, and JVM
 
 You may have seen/heard the terms JDK, JRE, and JVM when setting up Java. These terms describe different parts of the Java development and execution environment.
