@@ -4,11 +4,11 @@
 In this module, you will learn how to store and process multiple values using arrays and organize your code using methods. You will also explore how Java programs are compiled and executed. Examples comparing Java with Python will help you understand the differences between the two languages.
 
 
-## 3.1 Arrays
+## 1. Arrays
 
 An **array** is a fixed-size container that stores multiple elements of the same data type. 
 
-### 3.1.1 Python vs. Java: Arrays
+### 1.1 Python vs. Java: Arrays
 
 Python and Java both use indexes to access elements, starting at `0`. However, they differ in how arrays (lists in Python) are created and used.
 
@@ -24,7 +24,7 @@ Python and Java both use indexes to access elements, starting at `0`. However, t
 **Example:**
 
 
-## 3.2 Python-to-Java Practice
+## 1.2 Python-to-Java Practice
 
 Given the Python version, let's convert it into a Java program.
 [Click here to Begin](https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20//%20TODO%3A%20Replace%20these%20Python%20code%20with%20their%20Java%20equivalents%0A%20%20%20%20%20%20grades%20%3D%20%5B98,%2075,%2082%5D%0A%0A%20%20%20%20%20%20print%28grades%5B0%5D%29%0A%20%20%20%20%20%20print%28grades%5B2%5D%29%0A%20%20%20%20%20%20print%28len%28grades%29%29%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20%23%20Add%20an%20element%0A%20%20%20%20%20%20grades.append%2890%29%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20print%28grades%29%20%20%0A%20%20%20%20%20%20%0A%20%20%20%20%20%20/*%0A%20%20%20%20%20%2098%0A%20%20%20%20%20%2082%0A%20%20%20%20%20%203%0A%20%20%20%20%20%20%5B98,%2075,%2082,%2090%5D%0A%20%20%20%20%20%20*/%0A%0A%20%20%7D%0A%7D&mode=edit&origin=opt-frontend.js&py=java25)
@@ -84,7 +84,7 @@ public class Main {
 ---
 
 
-### 3.1.2 Common Array Operations
+### 1.3 Common Array Operations
 
 Let's look at some common operations we can perform using arrays.
 
@@ -139,7 +139,7 @@ The variable `found` starts as `false`. If the target value is found, it becomes
 
 ---
 
-## 3.2 Java Methods: The Building Blocks
+## 2. Java Methods: The Building Blocks
 
 So far, we have written code inside the `main()` method. As programs become larger, putting all the code in one method can make programs difficult to read and maintain.
 
@@ -149,7 +149,7 @@ In Python, functions are defined using `def` and can exist outside a class. In J
 
 
 
-### 3.2.1 Python vs. Java: Methods and Functions
+### 2.1 Python vs. Java: Methods and Functions
 
 | Example | Python | Java |
 |---|---|---|
@@ -172,7 +172,7 @@ Let's break down the method:
 
 
 
-### 3.2.2 Java Methods Practice
+### 2.2 Java Methods Practice
 
 Practice using Java methods by completing this coding challenge.
 
@@ -201,7 +201,7 @@ public class MainClass {
 
 
 
-### 3.2.3 Advantages of Methods
+### 2.3 Advantages of Methods
 
 
 Methods make programs easier to read, reuse, test, and maintain.
@@ -215,21 +215,19 @@ As programs grow, Java also provides classes and objects to organize related dat
 ---
 
 
-## 3.3 How Java Works Under the Hood
+## 3. How Java Works Under the Hood
 
 You have learned how to write Java programs using arrays, methods, loops, and conditional statements. But have you ever wondered what happens behind the scenes when you click **Run**?
 
 Java uses both compilation and JVM execution. First, the Java compiler translates the source code into bytecode. Then, the Java Virtual Machine (JVM) executes that bytecode.
 
 Let's take a closer look at how Java works behind the scenes.
-
-
-<img width="876" height="481" alt="image" src="https://github.com/user-attachments/assets/5b1661fc-b847-4e9a-8e9e-75cb23cc73ae" />
-
    
-Java uses a two-step execution model: **compilation** and **JVM execution**.
+Java uses a two-step execution model: **compilation** and **JVM execution**.   
 
 
+Compiler vs Interpreter in image:
+<img width="876" height="481" alt="image" src="https://github.com/user-attachments/assets/5b1661fc-b847-4e9a-8e9e-75cb23cc73ae" />
 
 
 
