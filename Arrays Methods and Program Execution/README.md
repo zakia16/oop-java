@@ -262,7 +262,4 @@ You may have seen/heard the terms JDK, JRE, and JVM when setting up Java. These 
 
 ---
 
-
-
-In the next module, we will explore how Java uses classes and objects to organize data and behavior into reusable structures.
-=======================
+============================================================================================
