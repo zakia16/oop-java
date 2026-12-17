@@ -231,7 +231,7 @@ More on: https://www.geeksforgeeks.org/java/why-java-is-called-a-compiler-interp
 
 
 
-Compiler vs Interpreter:
+### Compiler vs Interpreter:
 <img width="876" height="481" alt="image" src="https://github.com/user-attachments/assets/5b1661fc-b847-4e9a-8e9e-75cb23cc73ae" />
 
 
