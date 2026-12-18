@@ -147,12 +147,32 @@ A **method** is a named block of code that performs a specific task. Methods hel
 
 In Python, functions are defined using `def` and can exist outside a class. In Java, methods must be declared inside a class.
 
-**Syntax:**
+kjokl,;==================================================================
 
-acessSpecifier returnType methodName(parameterType1 parameterName1, parameterType2 parameterName2, ...) {
-    // Method body - statements to perform a specific task
-    // Return statement (if applicable)
+## 2. Java Methods: The Building Blocks
+
+So far, we have written most of our code inside the `main()` method. As programs become larger, putting all the code in one method can make programs difficult to read, understand, and maintain.
+
+A **method** is a named block of code that performs a specific task. Methods help us organize programs, reuse code, and break complex problems into smaller steps.
+
+In Python, functions are defined using `def` and can exist outside a class. In Java, methods must be declared inside a class.
+
+### General Method Syntax
+
+```java
+modifier returnType methodName(parameterType parameterName){
+    // Method body (code to execute)
+    return value; // Required unless returnType is void
 }
+```
+
+**Understanding the Syntax:**
+
+- `modifier` – Optional keywords such as `public`, `private`, `static`, `final`, or `abstract` that control how a method can be accessed or used.
+- `returnType` – The type of value the method returns, such as `int`, `double`, or `String`. Use `void` if the method does not return a value.
+- `methodName` – The name of the method.
+- `parameterType parameterName` – Optional parameters that allow a method to receive information.
+- `return value` – Sends a value back to the code that called the method. Required when the return type is not `void`.
 
 
 
@@ -171,7 +191,7 @@ Let's break down the method:
 
 
 **Note:** 
-- `static` means that the method belongs to the Main class and not an object of the Main class. You will learn more about objects and how to access methods through objects later lectures |
+- `static` means that the method belongs to the Main class and not an object of the Main class. We use it in our examples so that main() can call methods directly without creating objects. You will learn more about objects and how to access methods through objects in later lectures.
 - Python uses `def`; Java uses a return type and method name.
 - Java requires declared data types for parameters.
 - Java uses `void` when a method does not return a value.
