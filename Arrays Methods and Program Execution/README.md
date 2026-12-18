@@ -163,7 +163,7 @@ modifier returnType methodName(parameterType parameterName){
 - `methodName` – The name of the method.
 - `parameterType parameterName` – Optional parameters that allow a method to receive information.
 - `return value` – Sends a value back to the code that called the method. Required when the return type is not `void`.
-
+  
 
 
 ### 2.1 Python vs. Java: Methods and Functions
@@ -181,12 +181,14 @@ Let's break down the method:
 
 
 **Note:** 
-- `static` means that the method belongs to the Main class and not an object of the Main class. We use it in our examples so that main() can call methods directly without creating objects. You will learn more about objects and how to access methods through objects in later lectures.
 - Python uses `def`; Java uses a return type and method name.
 - Java requires declared data types for parameters.
 - Java uses `void` when a method does not return a value.
 - Java methods must belong to a `class`.
+- `static` means that the method belongs to the Main class and not an object of the Main class. We use it in our examples so that main() can call methods directly without creating objects. 
 
+### Understanding Static and Non-Static Methods:
+A static method can be called directly from main(). However, a non-static method requires an object.  You will learn more about objects and how to access methods through objects in later lectures.
 
 
 ### 2.2 Java Methods Practice
