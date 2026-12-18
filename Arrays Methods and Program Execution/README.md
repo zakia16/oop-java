@@ -147,6 +147,13 @@ A **method** is a named block of code that performs a specific task. Methods hel
 
 In Python, functions are defined using `def` and can exist outside a class. In Java, methods must be declared inside a class.
 
+**Syntax:**
+
+acessSpecifier returnType methodName(parameterType1 parameterName1, parameterType2 parameterName2, ...) {
+    // Method body - statements to perform a specific task
+    // Return statement (if applicable)
+}
+
 
 
 ### 2.1 Python vs. Java: Methods and Functions
