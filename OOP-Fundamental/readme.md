@@ -364,18 +364,6 @@ Yes. An object reference can be assigned `null`, which means it does not current
 </details>
 
 
-## Summary
 
-* **Methods** perform tasks and may return values or use `void`.
-* **Parameters** are variables declared in method definitions; **arguments** are values passed to methods.
-* **Procedural programming** organizes code around functions.
-* **OOP** organizes data and behavior into objects.
-* **Classes** define the structure and behavior of objects.
-* **Fields** store an object's state.
-* **Constructors** initialize objects.
-* **`this`** refers to the current object.
-* **Instance methods** operate on an object's data.
-* **`new`** creates an object.
-* **Object references** allow multiple variables to refer to the same object.
 
 **The big idea:** A class defines what an object has and does. An object is a specific instance with its own state.
