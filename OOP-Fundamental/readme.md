@@ -177,22 +177,8 @@ Each object has its own fields. Changing `student1.name` does not change `studen
 [▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=class%20Student%20%7B%0A%20%20%20%20String%20name%3B%0A%20%20%20%20int%20studentId%3B%0A%20%20%20%20double%20gpa%3B%0A%20%20%20%20%0A%20%20%20%20public%20boolean%20isHonorRoll%28%29%20%7B%0A%20%20%20%20%20%20%20%20return%20gpa%20%3E%3D%203.5%3B%0A%20%20%20%20%7D%0A%20%20%20%20%0A%20%20%20%20public%20void%20displayProfile%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Name%3A%20%22%20%2B%20name%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20ID%3A%20%22%20%2B%20studentId%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22GPA%3A%20%22%20%2B%20gpa%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Honor%20Roll%3A%20%22%20%2B%20isHonorRoll%28%29%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20//%20Create%20two%20separate%20Student%20objects%0A%20%20%20%20%20%20%20%20Student%20student1%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20Student%20student2%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Assign%20data%20to%20student1's%20fields%0A%20%20%20%20%20%20%20%20student1.name%20%3D%20%22Alex%22%3B%0A%20%20%20%20%20%20%20%20student1.studentId%20%3D%201001%3B%0A%20%20%20%20%20%20%20%20student1.gpa%20%3D%203.85%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Assign%20data%20to%20student2's%20fields%20independently%0A%20%20%20%20%20%20%20%20student2.name%20%3D%20%22Sam%22%3B%0A%20%20%20%20%20%20%20%20student2.studentId%20%3D%201002%3B%0A%20%20%20%20%20%20%20%20student2.gpa%20%3D%203.20%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Print%20out%20names%20to%20show%20they%20maintain%20independent%20values%0A%20%20%20%20%20%20%20%20System.out.println%28student1.name%29%3B%20//%20Prints%20Alex%0A%20%20%20%20%20%20%20%20System.out.println%28student2.name%29%3B%20//%20Prints%20Sam%0A%20%20%20%20%7D%0A%7D%0A%0A&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
 
- 
-## 3.10 Java Naming Conventions
 
-Java follows standard naming conventions to make code readable, consistent, and easier to maintain.
-
-| **Name** | **Convention** | **Examples** |
-|---|---|---|
-| **Class name** | Start with an uppercase letter. Use a noun. | `String`, `Color`, `Button`, `System` |
-| **Interface name** | Start with an uppercase letter. Often use an adjective. | `Runnable`, `Remote`, `ActionListener` |
-| **Method name** | Start with a lowercase letter. Use a verb. | `actionPerformed()`, `main()`, `print()`, `println()` |
-| **Variable name** | Start with a lowercase letter. Use descriptive names. | `firstName`, `orderNumber` |
-| **Package name** | Use lowercase letters. | `java.lang`, `java.util`, `java.sql` |
-| **Constant name** | Use uppercase letters. Separate words with underscores (`_`). | `RED`, `YELLOW`, `MAX_PRIORITY` |
-
-
-## 3.11 Complete Example: Student Class
+## 3.6 Complete Example: Student Class
 
 The following program combines fields, constructors, `this`, instance methods, and object creation.
 
@@ -249,7 +235,7 @@ GPA: 3.2
 Honor Roll: false
 ```
 
-### What to Notice
+**Notice**
 
 1. `Student` defines the fields and methods its objects have.
 2. Each constructor call initializes a different object.
@@ -257,6 +243,68 @@ Honor Roll: false
 4. `displayProfile()` displays information for the object on which it is called.
 5. Both students use the same class but store different data.
 
+
+
+## 3.7 UML Class Diagrams
+
+A **Unified Modeling Language (UML) class diagram** is a visual representation of a class. It shows the class name, attributes (fields), and methods (including constructors).
+
+UML diagrams help us visualize the structure of a class before or while writing Java code.
+
+### Example: Student Class
+
+The following diagram represents the `Student` class from our previous example.
+
+![UML Class Diagram - Student Example](YOUR_STUDENT_UML_IMAGE_URL)
+
+**Understanding a UML Class Diagram:**
+
+A UML class diagram has three main sections:
+
+1. **Class Name:** The name of the class (`Student`).
+2. **Attributes:** The fields and their data types (`name`, `studentId`, and `gpa`).
+3. **Methods:** The constructors and methods, including their parameters and return types.
+
+**Access Modifiers in UML:**
+
+| Symbol | Meaning | Java |
+|---|---|---|
+| `+` | Public | `public` |
+| `-` | Private | `private` |
+| `#` | Protected | `protected` |
+
+### Creating UML Class Diagrams
+
+You can use [draw.io (diagrams.net)](https://app.diagrams.net/) to create UML class diagrams and other types of diagrams.
+
+**Steps:**
+
+1. Open [draw.io](https://app.diagrams.net/).
+2. Create a new blank diagram.
+3. Expand **UML** in the left panel.
+4. Select the **Class** shape.
+5. Add the class name, attributes, and methods.
+6. Customize and arrange your diagram.
+
+**Practice:** Create a UML class diagram for the `Student` class using the Java example above.
+
+**Additional Resource:** [draw.io – UML Diagrams](https://www.drawio.com/blog/uml-diagrams)
+
+
+
+
+## Misc. : Java Naming Conventions
+
+Java follows standard naming conventions to make code readable, consistent, and easier to maintain.
+
+| **Name** | **Convention** | **Examples** |
+|---|---|---|
+| **Class name** | Start with an uppercase letter. Use a noun. | `String`, `Color`, `Button`, `System` |
+| **Interface name** | Start with an uppercase letter. Often use an adjective. | `Runnable`, `Remote`, `ActionListener` |
+| **Method name** | Start with a lowercase letter. Use a verb. | `actionPerformed()`, `main()`, `print()`, `println()` |
+| **Variable name** | Start with a lowercase letter. Use descriptive names. | `firstName`, `orderNumber` |
+| **Package name** | Use lowercase letters. | `java.lang`, `java.util`, `java.sql` |
+| **Constant name** | Use uppercase letters. Separate words with underscores (`_`). | `RED`, `YELLOW`, `MAX_PRIORITY` |
 
 
 ### Review Questions
