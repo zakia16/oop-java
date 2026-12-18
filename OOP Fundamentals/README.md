@@ -3,6 +3,7 @@
 
 This chapter introduces classes, objects, fields, constructors, and object references. Examples compare Java with Python to help you understand the differences.
 
+
 ## 1. Introduction to Object-Oriented Programming
 
 ### 1.1 Challenges as Programs Grow
@@ -338,37 +339,8 @@ Student student2 = new Student("Sam", 1002, 3.20);
 
 Each object receives its own initial values.
 
-### 3.5 The `this` Keyword
-
-In the constructor above, `this` refers to the current object. It distinguishes an object's field from a parameter with the same name.
-
-For example:
-
-- `this.name` refers to the object's field.
-- `name` refers to the constructor parameter.
-
-**Output Example:**
-
-```java
-System.out.println(student1.name);
-System.out.println(student1.studentId);
-System.out.println(student1.gpa);
-
-System.out.println(student2.name);
-System.out.println(student2.studentId);
-System.out.println(student2.gpa);
-```
-
-```text
-Alex
-1001
-3.85
-Sam
-1002
-3.2
-```
-
 ---
+
 
 ## 4. Complete Example: Student Class
 
