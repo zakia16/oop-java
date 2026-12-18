@@ -257,6 +257,8 @@ Java follows standard naming conventions to make code readable, consistent, and 
 | **Package name** | Use lowercase letters. | `java.lang`, `java.util`, `java.sql` |
 | **Constant name** | Use uppercase letters. Separate words with underscores (`_`). | `RED`, `YELLOW`, `MAX_PRIORITY` |
 
+---
+
 
 ### Review Questions
 
