@@ -178,44 +178,86 @@ Each object has its own fields. Changing `student1.name` does not change `studen
 
 ---
 
-## 1.4 The `this` Keyword
+## 4.1 Constructors
 
-The **`this` keyword refers to the current object**. It is commonly used when constructor or method parameters have the same names as instance fields.
+Imagine you are building a student management system. Every time a new student joins the university, you need to create a `Student` object and assign values to its fields.
 
-Let's look at one line:
+For example:
 
 ```java
-this.name = name;
+Student student1 = new Student();
+
+student1.name = "Alex";
+student1.studentId = 1001;
+student1.gpa = 3.85;
 ```
 
-- `this.name` refers to the instance field belonging to the current object.
-- `name` refers to the constructor parameter.
+Imagine doing this for 100 students! That's a lot of extra code: 100 * 3 = 300 lines.
 
-The parameter name is the same as the field name, so the parameter shadows the field. Using `this` makes it clear which one we mean.
+Wouldn't it be easier if we could create an object and initialize all its fields in one step?
 
-### What Happens If We Omit `this`?
+That's exactly what **constructors** are for!
 
-Consider this constructor:
+A **constructor** is a special member of a class that runs automatically when an object is created using the `new` keyword. It initializes the object's fields.
+
+### Constructor Rules
+
+- The constructor name must match the class name.
+- A constructor does not have a return type, not even `void`.
+- Java provides a default no-argument constructor only if no constructor is declared in the class.
+- A class can have multiple constructors with different parameter lists.
+
+### 4.1.1 Default (No-Argument) Constructor
+
+A **no-argument constructor** is a constructor that does not take any parameters.
+
+If you do not write any constructor yourself, Java automatically provides a default no-argument constructor.
+
+Consider the following class:
 
 ```java
 public class Student {
     String name;
     int studentId;
-
-    public Student(String name, int studentId) {
-        name = name;
-        studentId = studentId;
-    }
+    double gpa;
+    boolean enrolled;
 }
 ```
 
-What happens when we create an object?
+We can create an object without explicitly writing a constructor:
 
 ```java
-Student student1 = new Student("Alex", 1001);
+Student student1 = new Student();
+```
 
-System.out.println(student1.name);
-System.out.println(student1.studentId);
+Java automatically initializes instance fields to their default values.
+
+| Data Type | Default Value |
+|---|---|
+| `int` | `0` |
+| `double` | `0.0` |
+| `boolean` | `false` |
+| `String` | `null` |
+| Other object references | `null` |
+
+**Example:**
+
+```java
+public class Student {
+    String name;
+    int studentId;
+    double gpa;
+    boolean enrolled;
+
+    public static void main(String[] args) {
+        Student student1 = new Student();
+
+        System.out.println(student1.name);
+        System.out.println(student1.studentId);
+        System.out.println(student1.gpa);
+        System.out.println(student1.enrolled);
+    }
+}
 ```
 
 **Output:**
@@ -223,21 +265,98 @@ System.out.println(student1.studentId);
 ```text
 null
 0
+0.0
+false
 ```
 
-Why?
+Notice that Java assigns default values to the instance fields even though we did not initialize them ourselves.
 
-Without `this`, Java treats both sides of the assignments as the constructor parameters. The instance fields are never initialized, so they keep their default values.
+**Important:** Local variables inside methods do not automatically receive default values. They must be initialized before they are used.
 
-**Try it yourself:**
+#### Writing Your Own No-Argument Constructor
 
-[▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/java.html)
+We can also write our own no-argument constructor to assign custom initial values.
 
-Remove `this` from the constructor and observe what happens.
+```java
+public class Student {
+    String name;
+    int studentId;
+    double gpa;
 
-**Remember:** When a parameter and an instance field have the same name, use `this` to refer to the instance field.
+    // Explicit no-argument constructor
+    public Student() {
+        name = "Unknown";
+        studentId = 0;
+        gpa = 0.0;
+    }
+}
+```
 
----
+Now, when we create an object:
+
+```java
+Student student1 = new Student();
+```
+
+The constructor automatically assigns the values `"Unknown"`, `0`, and `0.0` to the object's fields.
+
+**Note:** If you declare any constructor yourself, Java will no longer automatically provide a default no-argument constructor.
+
+### 4.1.2 Parameterized Constructor
+
+A **parameterized constructor** takes one or more parameters, allowing us to pass initial values when creating an object.
+
+Instead of creating an empty object and assigning values afterward, we can initialize the object in one step.
+
+**Example:**
+
+```java
+public class Student {
+    String name;
+    int studentId;
+    double gpa;
+
+    // Parameterized constructor
+    public Student(String name, int studentId, double gpa) {
+        this.name = name;
+        this.studentId = studentId;
+        this.gpa = gpa;
+    }
+}
+```
+
+Now we can create objects and initialize their fields directly:
+
+```java
+Student student1 = new Student("Alex", 1001, 3.85);
+Student student2 = new Student("Sam", 1002, 3.20);
+```
+
+Each object receives its own initial values.
+
+**Output Example:**
+
+```java
+System.out.println(student1.name);
+System.out.println(student1.studentId);
+System.out.println(student1.gpa);
+
+System.out.println(student2.name);
+System.out.println(student2.studentId);
+System.out.println(student2.gpa);
+```
+
+```text
+Alex
+1001
+3.85
+Sam
+1002
+3.2
+```
+
+----
+
 
 ## 1.5 Complete Example: Student Class
 
