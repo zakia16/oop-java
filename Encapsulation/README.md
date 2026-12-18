@@ -345,6 +345,54 @@ No `getter` is provided because passwords are sensitive information. Other class
 - **Data Integrity:** Methods can validate input and help prevent invalid values.
 - **Increased Flexibility**: By controlling access to the fields of a class, you can change the internal implementation without affecting the external code using the class.
 - **Improved Maintainability**: Encapsulation helps in maintaining the code by keeping the fields private and providing public getter and setter methods to modify and view the fields.
+--
+
+
+## 3.7 UML Class Diagrams
+
+A **Unified Modeling Language (UML) class diagram** is a visual representation of a class. It shows the class name, attributes (fields), and methods (including constructors).
+
+UML diagrams help us visualize the structure of a class before or while writing Java code.
+
+### Example: Student Class
+
+The following diagram represents the `Student` class from our previous example.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f5438109-74fc-4731-8fe0-1d1ce5e56c68" />
+
+
+**Understanding a UML Class Diagram:**
+
+A UML class diagram has three main sections:
+
+1. **Class Name:** The name of the class (`Student`).
+2. **Attributes:** The fields and their data types (`name`, `studentId`, and `gpa`).
+3. **Methods:** The constructors and methods, including their parameters and return types.
+
+**Access Modifiers in UML:**
+
+| Symbol | Meaning | Java |
+|---|---|---|
+| `+` | Public | `public` |
+| `-` | Private | `private` |
+| `#` | Protected | `protected` |
+
+### Creating UML Class Diagrams
+
+You can use [draw.io (diagrams.net)](https://app.diagrams.net/) to create UML class diagrams and other types of diagrams.
+
+**Steps:**
+
+1. Open [draw.io](https://app.diagrams.net/).
+2. Create a new blank diagram.
+3. Expand **UML** in the left panel.
+4. Select the **Class** shape.
+5. Add the class name, attributes, and methods.
+6. Customize and arrange your diagram.
+
+**Practice:** Create a UML class diagram for the `Student` class using the Java example above.
+
+**Additional Resource:** [draw.io – UML Diagrams](https://www.drawio.com/blog/uml-diagrams)
 
 ---
 
