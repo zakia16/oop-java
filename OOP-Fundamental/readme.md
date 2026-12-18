@@ -35,7 +35,7 @@ For example: Designing Amazon - Online Shopping System
 <img width="1024" height="1164" alt="image" src="https://github.com/user-attachments/assets/2c9098b4-b3e9-4ce5-81f5-c4e5975c5ad0" />
 
 
-### 3.2 The Object-Oriented Approach
+### 1. The Object-Oriented Approach
 
 **Object-Oriented Programming (OOP)** combines data and the methods that operate on that data into a single unit called an **object**.
 
@@ -48,7 +48,7 @@ OOP introduces four fundamental features that help organize and manage complex p
 3. **Polymorphism**
 4. **Abstraction**
 
-## 3.3 Classes and Objects
+## 1.1 Classes and Objects
 
 A **class** is a blueprint that defines the data and behavior its objects can have.
 
@@ -67,7 +67,7 @@ Class (Blueprint)                 Object (Instance)
 
 Think of a class as a blueprint for a house. The blueprint describes the structure, while each house built from it is an individual object.
 
-## 3.4 Declaring Classes
+## 1.2 Declaring Classes
 
 A **class declaration** defines a class and specifies its structure. In Java, a class is declared using the `class` keyword, followed by the class name and a pair of curly braces.
 
@@ -136,7 +136,7 @@ public class Student {
 
 
 
-## 3.5 Creating Objects & Calling Methods
+## 1.3 Creating Objects & Calling Methods
 
 Now that the Student blueprint has both fields and methods, use the **new** keyword to create objects and the **dot operator (.)** to access their data and methods.
 
@@ -176,9 +176,70 @@ Each object has its own fields. Changing `student1.name` does not change `studen
 
 [▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/visualize.html#code=class%20Student%20%7B%0A%20%20%20%20String%20name%3B%0A%20%20%20%20int%20studentId%3B%0A%20%20%20%20double%20gpa%3B%0A%20%20%20%20%0A%20%20%20%20public%20boolean%20isHonorRoll%28%29%20%7B%0A%20%20%20%20%20%20%20%20return%20gpa%20%3E%3D%203.5%3B%0A%20%20%20%20%7D%0A%20%20%20%20%0A%20%20%20%20public%20void%20displayProfile%28%29%20%7B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Name%3A%20%22%20%2B%20name%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Student%20ID%3A%20%22%20%2B%20studentId%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22GPA%3A%20%22%20%2B%20gpa%29%3B%0A%20%20%20%20%20%20%20%20System.out.println%28%22Honor%20Roll%3A%20%22%20%2B%20isHonorRoll%28%29%29%3B%0A%20%20%20%20%7D%0A%7D%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%20%20%20%20//%20Create%20two%20separate%20Student%20objects%0A%20%20%20%20%20%20%20%20Student%20student1%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20Student%20student2%20%3D%20new%20Student%28%29%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Assign%20data%20to%20student1's%20fields%0A%20%20%20%20%20%20%20%20student1.name%20%3D%20%22Alex%22%3B%0A%20%20%20%20%20%20%20%20student1.studentId%20%3D%201001%3B%0A%20%20%20%20%20%20%20%20student1.gpa%20%3D%203.85%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Assign%20data%20to%20student2's%20fields%20independently%0A%20%20%20%20%20%20%20%20student2.name%20%3D%20%22Sam%22%3B%0A%20%20%20%20%20%20%20%20student2.studentId%20%3D%201002%3B%0A%20%20%20%20%20%20%20%20student2.gpa%20%3D%203.20%3B%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20//%20Print%20out%20names%20to%20show%20they%20maintain%20independent%20values%0A%20%20%20%20%20%20%20%20System.out.println%28student1.name%29%3B%20//%20Prints%20Alex%0A%20%20%20%20%20%20%20%20System.out.println%28student2.name%29%3B%20//%20Prints%20Sam%0A%20%20%20%20%7D%0A%7D%0A%0A&curInstr=0&mode=display&origin=opt-frontend.js&py=java25)
 
+---
 
+## 1.4 The `this` Keyword
 
-## 3.6 Complete Example: Student Class
+The **`this` keyword refers to the current object**. It is commonly used when constructor or method parameters have the same names as instance fields.
+
+Let's look at one line:
+
+```java
+this.name = name;
+```
+
+- `this.name` refers to the instance field belonging to the current object.
+- `name` refers to the constructor parameter.
+
+The parameter name is the same as the field name, so the parameter shadows the field. Using `this` makes it clear which one we mean.
+
+### What Happens If We Omit `this`?
+
+Consider this constructor:
+
+```java
+public class Student {
+    String name;
+    int studentId;
+
+    public Student(String name, int studentId) {
+        name = name;
+        studentId = studentId;
+    }
+}
+```
+
+What happens when we create an object?
+
+```java
+Student student1 = new Student("Alex", 1001);
+
+System.out.println(student1.name);
+System.out.println(student1.studentId);
+```
+
+**Output:**
+
+```text
+null
+0
+```
+
+Why?
+
+Without `this`, Java treats both sides of the assignments as the constructor parameters. The instance fields are never initialized, so they keep their default values.
+
+**Try it yourself:**
+
+[▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/java.html)
+
+Remove `this` from the constructor and observe what happens.
+
+**Remember:** When a parameter and an instance field have the same name, use `this` to refer to the instance field.
+
+---
+
+## 1.5 Complete Example: Student Class
 
 The following program combines fields, constructors, `this`, instance methods, and object creation.
 
