@@ -358,7 +358,8 @@ UML diagrams help us visualize the structure of a class before or while writing 
 
 The following diagram represents the `Student` class from our previous example.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f5438109-74fc-4731-8fe0-1d1ce5e56c68" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/60941b9d-c5a3-4364-bb10-a7944c0e3e69" />
+
 
 
 **Understanding a UML Class Diagram:**
