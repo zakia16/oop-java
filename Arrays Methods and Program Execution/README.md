@@ -175,9 +175,13 @@ modifier returnType methodName(parameterType parameterName){
 | **With parameters, with return (method that returns a value)** | `def add(a, b):`<br/> `    return a + b` | `public static int add(int a, int b) {`<br/> `    return a + b;`<br/> `}` |
 
 
-
 Let's break down the method:
 <img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/1965ef48-c2cb-4fd3-a7ec-c4baafa4fa98" />
+
+
+**Are There Functions in Java?**
+
+In Python, we use the term **functions**, while in Java, we call them **methods** because they must be declared inside a class. A `static` method can be called without creating an object, making it similar to a standalone function in Python. However, it is still a method because it belongs to a class.
 
 
 ### Understanding Static and Non-Static Methods:
