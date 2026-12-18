@@ -180,15 +180,10 @@ Let's break down the method:
 <img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/1965ef48-c2cb-4fd3-a7ec-c4baafa4fa98" />
 
 
-**Note:** 
-- Python uses `def`; Java uses a return type and method name.
-- Java requires declared data types for parameters.
-- Java uses `void` when a method does not return a value.
-- Java methods must belong to a `class`.
-- `static` means that the method belongs to the Main class and not an object of the Main class. We use it in our examples so that main() can call methods directly without creating objects. 
-
 ### Understanding Static and Non-Static Methods:
-A static method can be called directly from main(). However, a non-static method requires an object.  You will learn more about objects and how to access methods through objects in later lectures.
+
+`static` means that the method belongs to the Main class and not to an object of the Main class. We use it in our examples so that main() can call methods directly without creating objects. 
+However, a non-static method requires an object.  You will learn more about objects and how to access methods through objects in later lectures.
 
 
 ### 2.2 Java Methods Practice
