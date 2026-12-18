@@ -163,7 +163,10 @@ modifier returnType methodName(parameterType parameterName){
 - `methodName` – The name of the method.
 - `parameterType parameterName` – Optional parameters that allow a method to receive information.
 - `return value` – Sends a value back to the code that called the method. Required when the return type is not `void`.
+
   
+<img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/1965ef48-c2cb-4fd3-a7ec-c4baafa4fa98" />
+
 
 
 ### 2.1 Python vs. Java: Methods and Functions
@@ -174,9 +177,6 @@ modifier returnType methodName(parameterType parameterName){
 | **With parameters, no return (`void` method)** | `def greet(name):`<br/> `    print("Hello", name)` | `public static void greet(String name) {`<br/> `    System.out.println("Hello " + name);`<br/> `}` |
 | **With parameters, with return (method that returns a value)** | `def add(a, b):`<br/> `    return a + b` | `public static int add(int a, int b) {`<br/> `    return a + b;`<br/> `}` |
 
-
-Let's break down the method:
-<img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/1965ef48-c2cb-4fd3-a7ec-c4baafa4fa98" />
 
 
 ### Are There Functions in Java?
