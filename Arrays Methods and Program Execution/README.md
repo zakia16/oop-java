@@ -147,15 +147,6 @@ A **method** is a named block of code that performs a specific task. Methods hel
 
 In Python, functions are defined using `def` and can exist outside a class. In Java, methods must be declared inside a class.
 
-kjokl,;==================================================================
-
-## 2. Java Methods: The Building Blocks
-
-So far, we have written most of our code inside the `main()` method. As programs become larger, putting all the code in one method can make programs difficult to read, understand, and maintain.
-
-A **method** is a named block of code that performs a specific task. Methods help us organize programs, reuse code, and break complex problems into smaller steps.
-
-In Python, functions are defined using `def` and can exist outside a class. In Java, methods must be declared inside a class.
 
 ### General Method Syntax
 
@@ -167,7 +158,6 @@ modifier returnType methodName(parameterType parameterName){
 ```
 
 **Understanding the Syntax:**
-
 - `modifier` – Optional keywords such as `public`, `private`, `static`, `final`, or `abstract` that control how a method can be accessed or used.
 - `returnType` – The type of value the method returns, such as `int`, `double`, or `String`. Use `void` if the method does not return a value.
 - `methodName` – The name of the method.
