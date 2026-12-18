@@ -179,7 +179,7 @@ Let's break down the method:
 <img width="1535" height="1024" alt="image" src="https://github.com/user-attachments/assets/1965ef48-c2cb-4fd3-a7ec-c4baafa4fa98" />
 
 
-**Are There Functions in Java?**
+### Are There Functions in Java?
 
 In Python, we use the term **functions**, while in Java, we call them **methods** because they must be declared inside a class. A `static` method can be called without creating an object, making it similar to a standalone function in Python. However, it is still a method because it belongs to a class.
 
