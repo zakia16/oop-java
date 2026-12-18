@@ -315,8 +315,3 @@ Every Java object is an instance of a class. Objects are typically created using
 Yes. An object reference can be assigned `null`, which means it does not currently refer to any object.
 
 </details>
-
-
-
-
-**The big idea:** A class defines what an object has and does. An object is a specific instance with its own state.
