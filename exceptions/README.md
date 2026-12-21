@@ -25,6 +25,11 @@ In Java:
 
 https://pythontutor.com/visualize.html#code=public%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20//int%20result%20%3D%205%20/%200%3B%0A%20%20%0A%20%20%20%20try%7B%0A%20%20%20%20%20%20int%20result%20%3D%205%20/%200%3B%0A%20%20%20%20%7D%0A%20%20%20%20catch%20%28ArithmeticException%20e%29%7B%0A%20%20%20%20%20%20System.out.println%28%22Error%3A%20Division%20by%20zero%20is%20not%20allowed.%22%29%3B%0A%20%20%20%20%7D%0A%0A%20%20%7D%0A%7D&curInstr=0&mode=display&origin=opt-frontend.js&py=java25
 
+More:
+
+https://pythontutor.com/visualize.html#code=import%20java.util.Scanner%3B%0Aimport%20java.util.InputMismatchException%3B%0A%0Apublic%20class%20MainClass%20%7B%0A%20%20public%20static%20void%20main%28String%5B%5D%20args%29%20%7B%0A%20%20%20%20%0A%20%20%20%20Scanner%20s%20%3D%20new%20Scanner%28System.in%29%3B%0A%20%20%20%20int%20input%3B%0A%20%20%0A%20%20%20%20try%7B%0A%20%20%20%20%20%20input%20%3D%20s.nextInt%28%29%3B%0A%20%20%20%20%7D%0A%20%20%20%20catch%20%28InputMismatchException%20ime%29%7B%0A%20%20%20%20%20%20System.out.println%28%22Bad%20input%22%29%3B%0A%20%20%20%20%7D%0A%0A%20%20%7D%0A%7D&curInstr=4&mode=display&origin=opt-frontend.js&py=java25&rawInputLstJSON=%5B%22gggf%22%5D
+
+
 ## Exception Example Situations :
 
 **ArithmeticException**
