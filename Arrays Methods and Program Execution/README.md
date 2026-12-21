@@ -270,11 +270,6 @@ You may have seen/heard the terms JDK, JRE, and JVM when setting up Java. These 
 | JRE | Java Runtime Environment | Provides the runtime components needed to run Java applications. |
 | JVM | Java Virtual Machine | Executes Java bytecode. |
 
-**How are they related?**
-
-- The JDK provides the tools needed to develop Java programs.
-- The JRE provides the runtime environment.
-- The JVM executes the bytecode.
 
 **Remember:** In modern Java distributions, the JRE is not always provided as a separate installation. The JDK includes the components needed to run Java applications.
 
