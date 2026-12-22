@@ -32,9 +32,11 @@ Think about real-world objects, such as people and cars. Every object has:
 
 It makes sense to organize related data and behaviors together.  
 
-For example: Designing Amazon - Online Shopping System
 
-<img width="1024" height="1164" alt="image" src="https://github.com/user-attachments/assets/2c9098b4-b3e9-4ce5-81f5-c4e5975c5ad0" />
+**OOP is your first step toward designing and building real-world software systems.** It helps you organize code, model real-world entities, and build applications that are easier to maintain, reuse, and expand.
+
+To explore how OOP concepts are applied to larger software systems, see [Grokking the Object-Oriented Design Interview](https://github.com/tssovi/grokking-the-object-oriented-design-interview/tree/master).
+
 
 
 ### 1. The Object-Oriented Approach
