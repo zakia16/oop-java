@@ -1,4 +1,4 @@
-# Week 4: Object-Oriented Programming (OOP) Fundamentals
+# Nodule 4: Object-Oriented Programming (OOP) Fundamentals
 
 This chapter introduces classes, objects, fields, constructors, and object references. Examples compare Java with Python to help you understand the differences.
 
