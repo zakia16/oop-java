@@ -33,12 +33,6 @@ Think about real-world objects, such as people and cars. Every object has:
 It makes sense to organize related data and behaviors together.  
 
 
-**OOP is your first step toward designing and building real-world software systems.** It helps you organize code, model real-world entities, and build applications that are easier to maintain, reuse, and expand.
-
-To explore how OOP concepts are applied to larger software systems, see [Grokking the Object-Oriented Design Interview](https://github.com/tssovi/grokking-the-object-oriented-design-interview/tree/master).
-
-
-
 ### 1. The Object-Oriented Approach
 
 **Object-Oriented Programming (OOP)** combines data and the methods that operate on that data into a single unit called an **object**.
@@ -51,6 +45,12 @@ OOP introduces four fundamental features that help organize and manage complex p
 2. **Inheritance**
 3. **Polymorphism**
 4. **Abstraction**
+
+
+**OOP is your first step toward designing and building real-world software systems.** It helps you organize code, model real-world entities, and build applications that are easier to maintain, reuse, and expand.
+To explore how OOP concepts are applied to larger software systems, see [Grokking the Object-Oriented Design Interview](https://github.com/tssovi/grokking-the-object-oriented-design-interview/tree/master).
+
+
 
 ## 1.1 Classes and Objects
 
