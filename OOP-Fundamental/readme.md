@@ -321,10 +321,10 @@ public class Student {
     double gpa;
 
     // Parameterized constructor
-    public Student(String name, int studentId, double gpa) {
-        this.name = name;
-        this.studentId = studentId;
-        this.gpa = gpa;
+    public Student(String n, int Id, double g) {
+        name = n;
+        studentId = Id;
+        gpa = g;
     }
 }
 ```
@@ -374,10 +374,10 @@ class Student {
     int studentId;
     double gpa;
 
-    public Student(String name, int studentId, double gpa) {
-        this.name = name;
-        this.studentId = studentId;
-        this.gpa = gpa;
+    public Student(String n, int Id, double g) {
+        name = n;
+        studentId = Id;
+        gpa = g;
     }
 
     public boolean isHonorRoll() {
@@ -423,9 +423,8 @@ Honor Roll: false
 
 1. `Student` defines the fields and methods its objects have.
 2. Each constructor call initializes a different object.
-3. `this` distinguishes fields from parameters.
-4. `displayProfile()` displays information for the object on which it is called.
-5. Both students use the same class but store different data.
+3. `displayProfile()` displays information for the object on which it is called.
+4. Both students use the same class but store different data.
 
 
 ## Misc. : Java Naming Conventions
