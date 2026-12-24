@@ -364,7 +364,7 @@ Sam
 
 ## 1.5 Complete Example: Student Class
 
-The following program combines fields, constructors, `this`, instance methods, and object creation.
+The following program combines fields, constructors, instance methods, and object creation.
 
 Save the code in a file named `Main.java`.
 
