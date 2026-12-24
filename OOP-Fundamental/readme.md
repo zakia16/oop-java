@@ -487,9 +487,7 @@ Yes. A class can be used to create multiple objects, each with its own instance 
 <details>
 <summary>Show Answer</summary>
 
-Every Java object is an instance of a class. Objects are typically created using the `new` keyword.
+No, an object cannot exist without a class in Java. Every Java object is an instance of a class. Objects are typically created using the `new` keyword.
 
 </details>
 
-
-</details>
