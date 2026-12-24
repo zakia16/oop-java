@@ -491,11 +491,5 @@ Every Java object is an instance of a class. Objects are typically created using
 
 </details>
 
-**6. Can an object reference be `null`?**
-
-<details>
-<summary>Show Answer</summary>
-
-Yes. An object reference can be assigned `null`, which means it does not currently refer to any object.
 
 </details>
