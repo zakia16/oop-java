@@ -6,7 +6,7 @@ This chapter explores constructors, the `this` keyword, object references, and h
 ---
 
 
-### 4.1.3 Constructor Overloading
+### 1.1 Constructor Overloading
 
 Imagine you are building a student registration system. Not every student has the same information available when they register.
 
@@ -70,7 +70,7 @@ Java automatically selects the matching constructor based on the number and type
 ---
 
 
-## 1.4 The `this` Keyword
+## 1.2 The `this` Keyword
 
 The **`this` keyword refers to the current object**. It is commonly used when constructor or method parameters have the same names as instance fields.
 
@@ -132,7 +132,7 @@ Remove `this` from the constructor and observe what happens.
 ---
 
 
-## 4.3 Primitive Variables vs. Object References
+## 2. Primitive Variables vs. Object References
 
 Now that we understand how constructors initialize objects, let's look at how Java variables store values and refer to objects.
 
@@ -163,7 +163,7 @@ Here:
 
 Let's explore what happens when we copy and change object references.
 
-### 4.3.1 Reassigning a Reference (String Example)
+### 2.1.1 Reassigning a Reference (String Example)
 
 Consider what happens when we copy a String reference and then reassign one of the variables:
 
@@ -194,7 +194,7 @@ Remember that String objects are immutable, meaning their contents cannot be cha
 
 [▶ Visualize this Java code step-by-step in Python Tutor](https://pythontutor.com/java.html)
 
-### 4.3.2 Two References, One Shared Object (Student Example)
+### 2.2.2 Two References, One Shared Object (Student Example)
 
 Now compare that with changing a field inside an object when two reference variables point to the same Student object.
 
@@ -308,7 +308,7 @@ Although `s1` and `s2` contain the same student information, they are separate o
 
 ---
 
-## 4.4 Organizing Classes and Files in Java
+## 3. Organizing Classes and Files in Java
 
 
 As a Java program grows, keeping all the code in one file can make it difficult to read and maintain. How do we organize a Java project when it contains multiple classes?
@@ -324,7 +324,7 @@ Instead of putting all these classes in one file, Java allows us to organize the
 
 Let's explore how Java organizes classes and files.
 
-### 4.4.1 Organizing Classes into Multiple Java Files
+### 3.1.1 Organizing Classes into Multiple Java Files
 
 In Java, we can create a separate `.java` file for each class. This makes our code easier to organize, read, and maintain.
 
@@ -405,7 +405,7 @@ Student.java  →  public class Student
 Main.java     →  public class Main
 ```
 
-### 4.4.2 Understanding Project Folder Structure
+### 3.1.2 Understanding Project Folder Structure
 
 When a Java project contains several files, it is helpful to organize them into folders.
 
@@ -433,7 +433,7 @@ StudentManagement/
 
 As projects grow, we can organize related classes into packages.
 
-### 4.4.3 Introduction to Packages
+### 3.3.3 Introduction to Packages
 
 A **package** is a way to organize related Java classes into groups.
 
@@ -495,7 +495,7 @@ tells Java that the `Student` class belongs to the `school` package.
 - The folder structure should match the package name.
 - Classes in the same package do not need an import statement to refer to one another, subject to access rules.
 
-### 4.4.4 Import Statements
+### 3.1.4 Import Statements
 
 What if we want to use a class from another package?
 
@@ -589,11 +589,10 @@ The fully qualified class name includes the package name followed by the class n
 
 ---
 
-## 4.5 Chapter Review
+## Review Questions
 
-Test your understanding of the concepts covered in this chapter.
 
-### Question 1: Constructors
+### 1: Constructors
 
 What is the main purpose of a constructor in Java?
 
@@ -604,7 +603,7 @@ A constructor initializes an object's fields when the object is created.
 
 </details>
 
-### Question 2: Default Constructor
+### 2: Default Constructor
 
 When does Java automatically provide a default no-argument constructor?
 
@@ -615,7 +614,7 @@ Java provides a default no-argument constructor only when the programmer does no
 
 </details>
 
-### Question 3: Constructor Overloading
+### 3: Constructor Overloading
 
 Can a Java class have multiple constructors?
 
@@ -626,7 +625,7 @@ Yes. A class can have multiple constructors with different parameter lists. This
 
 </details>
 
-### Question 4: The `this` Keyword
+### 4: The `this` Keyword
 
 What does `this` refer to in Java?
 
@@ -637,7 +636,7 @@ What does `this` refer to in Java?
 
 </details>
 
-### Question 5: Object References
+### 5: Object References
 
 What happens when we assign one object reference variable to another?
 
@@ -648,7 +647,7 @@ The reference is copied, not the object. Both variables can refer to the same ob
 
 </details>
 
-### Question 6: `==` vs. `.equals()`
+### 6: `==` vs. `.equals()`
 
 What is the difference between `==` and `.equals()` when comparing objects?
 
@@ -659,7 +658,7 @@ What is the difference between `==` and `.equals()` when comparing objects?
 
 </details>
 
-### Question 7: Java Files
+### 7: Java Files
 
 If a Java file contains a public class named `Student`, what must the filename be?
 
@@ -670,7 +669,7 @@ If a Java file contains a public class named `Student`, what must the filename b
 
 </details>
 
-### Question 8: Packages
+### 8: Packages
 
 What is the purpose of a package in Java?
 
