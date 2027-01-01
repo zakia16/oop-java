@@ -1,20 +1,7 @@
 
-# Week 5: Constructors, Object References, and Organizing Classes in Java
-
-In the previous chapter, we learned how to create classes and objects in Java. But how do we initialize an object's data when it is created? What happens when two variables refer to the same object? And how do we organize a Java project when it contains multiple classes?
+# Module 5: Constructors, Object References, and Organizing Classes in Java
 
 This chapter explores constructors, the `this` keyword, object references, and how to organize Java classes into separate files and packages.
-
-By the end of this chapter, you should be able to:
-
-- Explain what a constructor is and why it is used.
-- Create no-argument and parameterized constructors.
-- Use constructor overloading.
-- Understand the purpose of the `this` keyword.
-- Explain the difference between primitive variables and object references.
-- Compare object references using `==` and `.equals()`.
-- Organize Java classes into multiple files.
-- Understand packages and import statements.
 
 ---
 
@@ -323,7 +310,8 @@ Although `s1` and `s2` contain the same student information, they are separate o
 
 ## 4.4 Organizing Classes and Files in Java
 
-As a Java program grows, keeping all the code in one file can make it difficult to read and maintain.
+
+As a Java program grows, keeping all the code in one file can make it difficult to read and maintain. How do we organize a Java project when it contains multiple classes?
 
 Imagine building a Student Management System. The program might need several classes:
 
