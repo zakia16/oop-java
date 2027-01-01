@@ -182,7 +182,7 @@ Each object has its own fields. Changing `student1.name` does not change `studen
 
 ---
 
-## 4.1 Constructors
+## 2.1 Constructors
 
 Imagine you are building a student management system. Every time a new student joins the university, you need to create a `Student` object and assign values to its fields.
 
@@ -211,7 +211,7 @@ A **constructor** is a special member of a class that runs automatically when an
 - Java provides a default no-argument constructor only if no constructor is declared in the class.
 - A class can have multiple constructors with different parameter lists.
 
-### 4.1.1 Default (No-Argument) Constructor
+### 2.1.1 Default (No-Argument) Constructor
 
 A **no-argument constructor** is a constructor that does not take any parameters.
 
@@ -306,7 +306,7 @@ The constructor automatically assigns the values `"Unknown"`, `0`, and `0.0` to 
 
 **Note:** If you declare any constructor yourself, Java will no longer automatically provide a default no-argument constructor.
 
-### 4.1.2 Parameterized Constructor
+### 2.1.2 Parameterized Constructor
 
 A **parameterized constructor** takes one or more parameters, allowing us to pass initial values when creating an object.
 
@@ -362,7 +362,7 @@ Sam
 ----
 
 
-## 1.5 Complete Example: Student Class
+## 2.1.3 Complete Example: Student Class
 
 The following program combines fields, constructors, instance methods, and object creation.
 
@@ -425,6 +425,14 @@ Honor Roll: false
 2. Each constructor call initializes a different object.
 3. `displayProfile()` displays information for the object on which it is called.
 4. Both students use the same class but store different data.
+
+
+**Important: Why is `public` not used before the `Student` class?**
+
+A Java file can contain multiple classes, but only one top-level class can be `public`. The filename must match the public class name.
+
+- `Main` is `public` because the file is named `Main.java`.
+- `Student` does not need to be `public` because both classes are in the same package. We will learn about package in next chapter.
 
 
 ## Misc. : Java Naming Conventions
