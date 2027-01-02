@@ -14,9 +14,11 @@ Imagine you are building a student registration system. Not every student has th
 - Sometimes, we know the student's name and ID, but the GPA is not available.
 - Sometimes, we have all the information, including the GPA.
 
-Do we need to create a different class for each situation?
+**Do we need to create a different class for each situation?**
 
-No! Java allows a class to have multiple constructors with different parameter lists. This is called **constructor overloading**.
+No! 
+Java allows a class to have multiple constructors with different parameter lists. This is called **constructor overloading**.
+
 
 Let's update our `Student` class:
 
