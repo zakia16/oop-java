@@ -246,7 +246,7 @@ The following diagram illustrates this concept:
 
 Understanding object references helps prevent accidental shared-state bugs when copying or passing references.
 
-### 4.3.3 Comparing Object References (`==` vs. `.equals()`)
+### 2.3.3 Comparing Object References (`==` vs. `.equals()`)
 
 Now that we understand object references, let's see how Java compares objects.
 
