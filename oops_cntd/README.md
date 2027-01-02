@@ -1,5 +1,5 @@
 
-# Module 5: Constructors, Object References, and Organizing Classes
+# Module 5: Constructors, `this` Keyword, Object References, and Packages
 
 This chapter explores constructors, the `this` keyword, object references, and how to organize Java classes into separate files and packages.
 
